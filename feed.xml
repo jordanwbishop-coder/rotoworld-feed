@@ -4,7 +4,20 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 11:34:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:34:55 +0000</lastBuildDate>
+    <item>
+      <title>ESPN’s Jordan Raanan reports Jameis Winston is dealing with a hamstring injury.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:1937629eca529871258269a7b76c4d47543c7d59c09ec2cbb3f167ecae5705a7</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jameis Winston NYG Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Though Winston is “expected to be OK,” per Raanan, it’s a potentially significant development for JJ McCarthy, whose fantasy upside has been capped thanks to Winston’s role in short-yardage tush push situations. Winston has three rushing touchdowns and one passing score in McCarthy’s Giants starts this season. The Giants activating QB Jake Haener to the active roster on Tuesday could mean Winston will miss this week’s game against the 49ers. That could boost McCarthy’s prospects. McCarthy is QB31 in expected fantasy points per game and QB24 in actual points since week 9.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jordan Raanan&lt;/p&gt;</description>
+      <rw:player>Jameis Winston</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Jordan Raanan</rw:source>
+      <rw:author />
+      <rw:date>Dec 2, 2026</rw:date>
+    </item>
     <item>
       <title>Trey Smith (ankle) did not practice Tuesday.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
@@ -6489,19 +6502,6 @@
       <rw:team>TB</rw:team>
       <rw:position>Wide Receiver</rw:position>
       <rw:source>Greg Auman</rw:source>
-      <rw:author />
-      <rw:date>Nov 25, 2026</rw:date>
-    </item>
-    <item>
-      <title>ESPN’s Jeremy Fowler said he expected the Bills offense to be “more complex” in Week 12 against the Chiefs.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:919cf67de8f2806eae0fadaac4f50cb78cbf0062c5613ed9cfbaff946e2560cb</guid>
-      <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Josh Allen BUF Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Fowler suggested the Bills kept the game plan as simple as possible last week against the inferior Dolphins, with Josh Allen throwing 45 passes from the pocket and failing to log a single rushing attempt after averaging 7.1 rushes per game coming into Week 11. Fowler said the Bills might have wanted to hide offensive wrinkles ahead of their Thanksgiving night matchup against Patrick Mahomes and the Chiefs. The Bills-Chiefs game offers a good fantasy environment and should feature plenty of scoring, though the KC defense allows the second lowest rate of fantasy points per drop back on the season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; NFL Network&lt;/p&gt;</description>
-      <rw:player>Josh Allen</rw:player>
-      <rw:team>BUF</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>NFL Network</rw:source>
       <rw:author />
       <rw:date>Nov 25, 2026</rw:date>
     </item>

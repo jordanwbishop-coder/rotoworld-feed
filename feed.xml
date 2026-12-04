@@ -4,7 +4,33 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 10:55:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:28:25 +0000</lastBuildDate>
+    <item>
+      <title>Myles Garrett said he plays to play in Week 14 against the 49ers despite injuries to both hamstrings.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:aa532bae312ea6fa146489c3e7270b1c39c531e0a2d7f89cfb5dcc29ce814973</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Myles Garrett&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Garrett injured both of his hamstrings in the Rams’ Week 13 loss to the Chiefs, but after the game, he said it was a “tweak” and that he doesn’t expect it to sideline him for next week’s pivotal NFC West tilt against the Niners. Garrett has totaled three sacks in five games with the Rams this season, with all three of his sacks coming in Week 9’s game against the Commanders. It’s been a challenging year for Garrett during his first season with the Rams. The star pass rusher missed seven games after undergoing knee surgery ahead of Week 2 and will be needed down the stretch as the Rams hope to secure a wild card spot with the Niners likely to take the division.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Eric Williams&lt;/p&gt;</description>
+      <rw:player>Myles Garrett</rw:player>
+      <rw:team />
+      <rw:position />
+      <rw:source>Eric Williams</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Rams head coach Sean McVay said Matthew Stafford will likely have imaging on his injured shoulder after Week 13’s loss to the Chiefs.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:cf661f860533437764fdecb460969230696ab19642c572b3d555484c35135ace</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Matthew Stafford&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Stafford suffered his injury in the second quarter of Thursday’s loss, but played through the remainder of the game and downplayed the severity of it afterward. Assuming things don’t feel worse after the adrenaline has worn off, it sounds like Stafford will be good to go for Week 14’s game against the 49ers, but this is looking like something that will need to be monitored ahead of next week. We’ll likely get more updates on Stafford’s status in the coming days, but in the event he is unable to go, the Rams could be forced to start Stetson Bennett, who is listed as second on the team’s depth chart.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ian Rapoport&lt;/p&gt;</description>
+      <rw:player>Matthew Stafford</rw:player>
+      <rw:team />
+      <rw:position />
+      <rw:source>Ian Rapoport</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
     <item>
       <title>Max Klare caught 1-of-2 targets for 14 yards and a touchdown in the Rams’ Week 13 loss to the Chiefs.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
@@ -6477,32 +6503,6 @@
       <rw:position>Tight End</rw:position>
       <rw:source>Sam Warren</rw:source>
       <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Jahdae Walker caught 0-of-1 targets in the Bears’ Week 12 win over the Lions.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:1103c8f6769b90b699651aa95d3b2056f2c3fcc8f7511f61c6f3a1a9d68ce745</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jahdae Walker CHI Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Walker did not do himself any favors in this one. He got open on the Bears’ 10th drive, and Caleb Williams heaved a well-placed, desperate pass his way while evading pressure way downfield. Walker bobbled it, giving Lions S Kerby Joseph the chance to punch the ball out of his possession, resulting in a turnover on downs. Walker does not need to be rostered in 12-team leagues.&lt;/p&gt;</description>
-      <rw:player>Jahdae Walker</rw:player>
-      <rw:team>CHI</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Kalif Raymond caught 3-of-5 targets for 20 yards in the Bears’ Week 12 win over the Lions.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:306021cbd799b1a70ef0e9694c8130b1389ef7313a05b60751ecfaf495aff346</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Kalif Raymond CHI Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Raymond chipped in as needed in the Bears’ win. On his best play, he snagged a play-action pass and ran upfield for a first down on the Bears’ first drive. Raymond does not need to be rostered in 12-team leagues.&lt;/p&gt;</description>
-      <rw:player>Kalif Raymond</rw:player>
-      <rw:team>CHI</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
       <rw:date>Nov 26, 2026</rw:date>
     </item>
   </channel>

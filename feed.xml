@@ -4,7 +4,761 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 15:28:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:22:14 +0000</lastBuildDate>
+    <item>
+      <title>Jameis Winston (hamstring) is not on New York’s final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:68be24858b9ec8ef5235baaca00d40a40115429c50daeb50a0be2b436058e9e6</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jameis Winston NYG Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Winston practiced in full today and it seems the Giants will wind up elevating Jake Haener to the active roster only out of caution here. Winston’s return is bad news for those of you who hate tush-pushes and those of you rooting for Giants backs or J.J. McCarthy to score rushing touchdowns.&lt;/p&gt;</description>
+      <rw:player>Jameis Winston</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Abdul Carter (neck) is questionable for New York’s Week 13 game against the 49ers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:6898cb087d06db5d6d3782db04190030d41eef048f98405a44ffd9a45f25005c</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Abdul Carter NYG Outside Linebacker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;As with teammate Malik Nabers, Carter is questionable after missing all three practices this week. We wouldn’t be surprised if he were active, but he’ll probably need some major improvement over the weekend to get there.&lt;/p&gt;</description>
+      <rw:player>Abdul Carter</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Outside Linebacker</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Cam Skattebo (calf) will not play in New York’s Week 13 game against the 49ers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:b7f366a5287284025d74a65fcaee6716919bfed8be5f8cbc5d666ec46cb44d87</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Cam Skattebo NYG Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;With Tyrone Tracy (hamstring) officially doubtful following John Harbaugh’s verbal ruleout, New York’s running backs against the 49ers will be Devin Singletary and Gregory Desrosiers, with perhaps a Phil Mafah or Grant Finley practice squad cameo. Singletary should handle the majority of the load and be a volume-dependent RB3/FLEX play.&lt;/p&gt;</description>
+      <rw:player>Cam Skattebo</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Christian Watson (concussion/ribs) is questionable to play in Week 13 against the Saints.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:5012e0f4abce6cbff6a6391ee12a57de5d55e9ea39d072d754be68ae12043c59</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Christian Watson GB Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The write-up on the Packers’ team website indicates Watson’s ribs injury would not keep him from playing this weekend. Clearing the NFL’s concussion protocol is the issue. Watson remained limited all week after suffering a concussion in last week’s Wednesday night game. The fact that he is still working through the protocol’s five phases despite the extra time off is a little concerning. Hopefully, we get an update tomorrow. Stay tuned.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Green Bay Packers&lt;/p&gt;</description>
+      <rw:player>Christian Watson</rw:player>
+      <rw:team>GB</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Green Bay Packers</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Malik Nabers (heel) is questionable for New York’s Week 13 game against the 49ers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:1e3074a11fcdd2ac1fba41868c52537416cf1222e7e7bdc9186c25851e96dd9f</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Malik Nabers NYG Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Nabers officially did not practice all week, so this appears to be either an extremely generous questionable or an injury that is simply about pain tolerance. Either way, expectations should be lowered for Week 13 based on missing three practices. Nabers is probably more of a WR2 stab if he plays.&lt;/p&gt;</description>
+      <rw:player>Malik Nabers</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>DeForest Buckner (stinger) is questionable for Week 13 against the Giants.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:debeffd6bdd2fc055a06435cee1b14e4da3677b7020533bb4176f490ee13fb2d</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;DeForest Buckner SF Defensive Lineman&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Buckner has a chance to face the Giants this week, but his availability is still in jeopardy at this time. He’s provided a helpful boost to the 49ers’ defensive front since returning to the team via an in-season trade this year.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Cam Inman&lt;/p&gt;</description>
+      <rw:player>DeForest Buckner</rw:player>
+      <rw:team>SF</rw:team>
+      <rw:position>Defensive Lineman</rw:position>
+      <rw:source>Cam Inman</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Tank Bigsby (core/IR) is doubtful for Philadelphia’s Week 13 game against the Cardinals.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:b34c90f9e8c34dc195fe71dc06385797b10321295c76a341f1fb59c1fcc595d7</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tank Bigsby PHI Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He did get in a full session on Friday, so it’s a bit surprising the Eagles went with doubtful, but it does give us some clarity for the backfield that he won’t be involved with this week. Next week? Next week is anybody’s guess. Bigsby is a worthwhile stash if you can spare the roster spot.&lt;/p&gt;</description>
+      <rw:player>Tank Bigsby</rw:player>
+      <rw:team>PHI</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Will Shipley (foot) is not on Philadelphia’s final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:8c3114ecafc828c654a41539a1e50490c41db668cc782b7187c6357b136d976c</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Will Shipley PHI Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;With Tank Bigsby popping up as doubtful on Friday, Shipley should have some appeal this week given the limited Saquon Barkley workloads of late. It’s probably not enough to get him past a deep-league FLEX, but it’s something.&lt;/p&gt;</description>
+      <rw:player>Will Shipley</rw:player>
+      <rw:team>PHI</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Mac Jones (ankle) is questionable to play in Week 13 against the Giants.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:bebe687b8cf44252b19e1421523e3c99d1e6f8b3aec06f03c1dc22b092b42d50</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Mac Jones SF Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Brock Purdy (ankle) was cleared to play, so if Jones is active, he will return to the backup role. Jones is probably still worth stashing in 12-team leagues, having once again proved last week that he is QB1-viable when active.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Cam Inman&lt;/p&gt;</description>
+      <rw:player>Mac Jones</rw:player>
+      <rw:team>SF</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Cam Inman</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Saquon Barkley (neck) is not on Philadelphia’s final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:3a563e57f7715e800527360f736f5d1688c6b2559291ed6ae8a4db67c85592c4</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Saquon Barkley PHI Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Hard to trust as he may be following Thanksgiving’s rug pull, Barkley probably clears the RB2 bar for one more week against a rough Cardinals defense. His workload is the main question, not the matchup or the player skill.&lt;/p&gt;</description>
+      <rw:player>Saquon Barkley</rw:player>
+      <rw:team>PHI</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>49ers ruled out Deebo Samuel (shoulder) for Week 13 against the Giants.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:cb7598829e46f59b257dd56197fd13b6f89f9a08c44b21463f901edba6f6f81a</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Deebo Samuel SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Samuel missed all three practices this week, so this result is unsurprising. Samuel was reportedly considered day-to-day earlier this week, so he might have a chance to play in Week 14 against the Rams. Jordan Watkins (groin) has been cleared to play, though, so the 49ers are at least getting one contributor back.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Cam Inman&lt;/p&gt;</description>
+      <rw:player>Deebo Samuel</rw:player>
+      <rw:team>SF</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Cam Inman</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>DeVonta Smith (glute/elbow) is questionable for Philadelphia’s Week 13 game against the Cardinals.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:2dcaee8fbff16a89785af5a4bd26a545426ffaa417d386dcfd1048061b43cbc3</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;DeVonta Smith PHI Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Smith got in a second limited session on Friday, and was optimistic when talking to reporters on Friday. He did give a bit of a buyer beware quote when he said “we’ll see Sunday” after asked if he’d have any limitations. Still, against the Cardinals, Smith probably should be fired up as a WR1.&lt;/p&gt;</description>
+      <rw:player>DeVonta Smith</rw:player>
+      <rw:team>PHI</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Carnell Tate (shoulder/neck) is questionable for Tennessee’s Week 13 game against the Commanders.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:12c8469903ff31d852956a075a8cd24d8e387974fe78056b759c8edb2632e24f</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Carnell Tate TEN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He got in a full session on Friday and appears to be on the optimistic side of questionable. Current weather projections have a downpour hitting this game, so while Tate remains a WR2 play, he does carry a little more risk than we might have thought earlier this week.&lt;/p&gt;</description>
+      <rw:player>Carnell Tate</rw:player>
+      <rw:team>TEN</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Mike Evans (Achilles) is questionable to play in Week 13 against the Giants.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:499418624f5c4e1ca677368f77aee25cf9eebbc8304dc0b9e107f3e9112a2020</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Mike Evans SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Evans resumed practicing on Friday after taking Wednesday and Thursday off. If he’s active, Evans will likely handle his normal workload, but we won’t know if he’s playing until Sunday. If Evans cannot play, George Kittle could operate as the team’s No. 1 pass catcher.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; San Francisco 49ers&lt;/p&gt;</description>
+      <rw:player>Mike Evans</rw:player>
+      <rw:team>SF</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>San Francisco 49ers</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Brock Purdy (ankle) is not on the 49ers’ injury report and will start in Week 13 against the Giants.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:6efb8992ad593297b9c856683f6176f772b97d4a800247feaf1d2658c76bf298</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Brock Purdy SF Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;49ers coach Kyle Shanahan said Purdy “looked good” in practice this week, which is encouraging. Purdy missed the 49ers’ Week 12 win over the Seahawks after injuring his ankle the week prior. Purdy might be a little limited as a scrambler this week, but he was playing exceptionally well pre-injury and can be started as a QB1 this week.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Cam Inman&lt;/p&gt;</description>
+      <rw:player>Brock Purdy</rw:player>
+      <rw:team>SF</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Cam Inman</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Tate Ratledge (knee) is questionable for Detroit’s Week 13 game against the Falcons.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:699721bdc9720d064f7cec3e0c3a26f6d05bbf6d557529a27a26c4dec2e46b46</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tate Ratledge DET Offensive Lineman&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Ratledge has a 76.3 PFF blocking grade and would be a major loss for Detroit if he weren’t able to go. S Brian Branch (shoulder) was also given a questionable tag, and LB Malcolm Rodriguez (ankle) was ruled out.&lt;/p&gt;</description>
+      <rw:player>Tate Ratledge</rw:player>
+      <rw:team>DET</rw:team>
+      <rw:position>Offensive Lineman</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Isiah Pacheco (back) is questionable for Detroit’s Week 13 game against the Falcons.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:44579b40429437bb9bc356267a9aedd1a1480f88e0bf98ddbd3ee35086fc890a</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Isiah Pacheco DET Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Even if he returns here — and it seems likely he will since he was practicing in full — he’ll likely be brought along slowly next to Sione Vaki and doesn’t need to be forced into fantasy football lineups. Pacheco has missed the entire season up to this point with his back injury.&lt;/p&gt;</description>
+      <rw:player>Isiah Pacheco</rw:player>
+      <rw:team>DET</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Pat Freiermuth (illness) is questionable for Pittsburgh’s Week 13 game against the Texans.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:2ca984b3031d75355ab040858e8f216b372f0d77ff4ee9eca5ce0cd66b8daa28</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Pat Freiermuth PIT Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He practiced in full on Friday and we’d be surprised if he were a real threat to miss the game, but officially he is questionable after missing Thursday’s practice. With Darnell Washington getting a share of the workload, it’s the back of the TE2 ranks for Muth.&lt;/p&gt;</description>
+      <rw:player>Pat Freiermuth</rw:player>
+      <rw:team>PIT</rw:team>
+      <rw:position>Tight End</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Tee Higgins (hamstring) is questionable to play in Week 13 against the Browns.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:8b59894fcf41d2939d5f4d33dbc23111719324914fd517cfb18b00d9b556e6ea</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tee Higgins CIN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Bengals coach Zac Taylor said he felt “good” about Higgins’ Week 13 availability earlier today. Higgins resumed practicing yesterday as a limited participant. If active, he probably needs to be in fantasy lineups because of his high-end per-play efficiency. The Bengals have allowed him to suit up on game day with hamstring injuries in the past, and limited his in-game usage though. This situation is worth monitoring closely throughout the weekend.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Cincinnati Bengals&lt;/p&gt;</description>
+      <rw:player>Tee Higgins</rw:player>
+      <rw:team>CIN</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Cincinnati Bengals</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>DK Metcalf (groin) is not on Pittsburgh’s final Week 13 injury report against the Texans.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:b0ffb994522b1fa4f0b29aa78d0dd68162665d5921edcb0ab0bf1f9b849efa43</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;DK Metcalf PIT Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He got in a full session on Friday after a surprise limited session on Thursday. Whether you should actually start Metcalf is perhaps another question — he’s probably more of a WR4 than a WR3 at this point, even with a matchup against the surprisingly flammable Texans on Sunday Night.&lt;/p&gt;</description>
+      <rw:player>DK Metcalf</rw:player>
+      <rw:team>PIT</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Mason Graham (shoulder) is not on Cleveland’s final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:8d1da63df34ac72663f15210b26813c1d14e5f0625213f7018a97a749cb6fe42</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Mason Graham CLE Defensive Tackle&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Graham, who has taken a step forward in run defense this year, will try to help limit Chase Brown and Samaje Perine in Week 13. The 23-year-old 2025 fifth overall pick has a 64.3 PFF grade in 360 total snaps.&lt;/p&gt;</description>
+      <rw:player>Mason Graham</rw:player>
+      <rw:team>CLE</rw:team>
+      <rw:position>Defensive Tackle</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Jerry Jeudy (hip) is not on Cleveland’s final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:1acec676ae5beae01e4a5d2c8f473a14038e58f84ebb598ef9f5da3d9d35a31c</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jerry Jeudy CLE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Assuming Denzel Boston again remains sidelined with his questionable tag after three missed practices, Jeudy figures to be a low-end WR4 against the Bengals in an elevated role. Shedeur Sanders will take over under center, but looked reasonable enough against the Saints that we’re not scared of Jeudy getting goose-egged.&lt;/p&gt;</description>
+      <rw:player>Jerry Jeudy</rw:player>
+      <rw:team>CLE</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>KC Concepcion (hamstring) is not on Cleveland’s final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:dd35c5420b5e316ad060249eef3e295b7b39e8053919e09bbfe43880870b3cd8</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;KC Concepcion KC Concepcion (hamstring) is not on Cleveland’s final Week 13 injury report.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;With Denzel Boston assumedly out again (though the Browns have claimed he’s closer this week) after missing another week of practice and getting a pity questionable tag, Concepcion once again figures to be a high-volume target against the Bengals. He’s probably a top-30 play once it is all said and done at wideout, even with Shedeur Sanders under center.&lt;/p&gt;</description>
+      <rw:player>KC Concepcion</rw:player>
+      <rw:team>KC</rw:team>
+      <rw:position>Concepcion (hamstring) is not on Cleveland’s final Week 13 injury report.</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Joe Burrow (ankle) is questionable for Week 13 against the Browns.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:f531afda78b41bf8def21d159df9c96b4e4253d55d52384e80ee942d3b4eaa81</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Joe Burrow CIN Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Bengals coach Zac Taylor told reporters earlier today that he feels “good” about Burrow playing this week. The Bengals’ franchise quarterback upgraded to full participation on Thursday and didn’t even have his ankle taped today. Although it’s possible something bad happened during practice, this might just be a procedural move on the Bengals’ part. We expect Burrow to play. He should be treated as a high-end QB1 as usual.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Cincinnati Bengals&lt;/p&gt;</description>
+      <rw:player>Joe Burrow</rw:player>
+      <rw:team>CIN</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Cincinnati Bengals</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Will Campbell (knee) is questionable for New England’s Week 13 game against the Bills.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:8fed8705caf132c8bdaa82afaee26229f6a02e29b5084f9785005f6bc18e714e</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Will Campbell NE OFFENSIVE TACKLE (SUB)&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He got in two limited sessions after a Wednesday DNP and we’d regard him as on the optimistic side of questionable given how linemen often trend more positively than skill position players. Joining Campbell on the questionable line is Alijah Vera-Tucker (hamstring), who got in three limited sessions this week. Morgan Moses was cleared off the report after a full session on Friday.&lt;/p&gt;</description>
+      <rw:player>Will Campbell</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>OFFENSIVE TACKLE (SUB)</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Mack Hollins (ankle) is not on New England’s final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:5d1aad916e4bd022bdf7209dc75c9540c61e4b06a901ef254a88249b249f8de4</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Mack Hollins NE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He got in a full session on Friday and should be good for his normal workload against the Bills. Hollins made as much of the circumstances as anyone last week with a 3/32/1 game against the Chargers and is a usable FLEX on volume despite Buffalo’s defensive surge.&lt;/p&gt;</description>
+      <rw:player>Mack Hollins</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Dalton Kincaid (thumb/ankle) is not on Buffalo’s final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:427adc25220490ec24d787f45b4175cb39b9de4accd3b569c7fb9ab449dc8089</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Dalton Kincaid BUF Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He practiced in full all three days this week and should see his normal workload against the Patriots — though given how much time he spends on the injury report and how important Kincaid is, he could be rested if the Bills blow out Tommy DeVito and company.&lt;/p&gt;</description>
+      <rw:player>Dalton Kincaid</rw:player>
+      <rw:team>BUF</rw:team>
+      <rw:position>Tight End</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>James Cook (illness) is not on Buffalo’s final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:57d3de6616ea027b7ab7c2a356dcef99c2ff35140835f3af1bda4c4d2fb9b404</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;James Cook BUF Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He quickly dealt with illness and practiced in full today. Cook is in line for a battering ram workload against a Patriots outfit starting Tommy DeVito and belongs on the RB1 line as usual.&lt;/p&gt;</description>
+      <rw:player>James Cook</rw:player>
+      <rw:team>BUF</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Mike Evans (Achilles) resumed practicing on Friday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:8f6c5710790a04b2c5deca21efa184dfd473becc6df0e6080ed2ee5e3b819d49</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Mike Evans SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;There’s a decent chance that Evans’ absences on Wednesday and Thursday were just extra rehab days for his Achilles tendinitis. We’ll know more later today, when the official injury report is released. Evans is tentatively on track to play in Week 13 against the Giants.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Matt Barrows&lt;/p&gt;</description>
+      <rw:player>Mike Evans</rw:player>
+      <rw:team>SF</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Matt Barrows</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Jalen McMillan (knee/calf) is questionable for Tampa Bay’s Week 13 game against the Chargers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:927f8541dcce29d10897e36d6f54b93cb04d1b3651314daa0428479d3f2bda07</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jalen McMillan TB Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The subtext is that he practiced in full all week and most players coming off injured reserve do get dubbed questionable regardless of how likely they actually are to play. McMillan’s return could make it harder to start Tampa’s ancillary options against a Chargers defense that has been picked on through the air this year.&lt;/p&gt;</description>
+      <rw:player>Jalen McMillan</rw:player>
+      <rw:team>TB</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>NFL Network’s Ian Rapoport reports Drew Lock (elbow) will have tendon repair surgery and is expected to be ready to throw at OTAs.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:7a443523bf2080210b023cbca1a63bba7841683a830c2aa878398626d89902b6</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Drew Lock SEA Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lock will miss the remainder of the 2026 season, enters free agency in March, and could be a reasonable bridge or high-level backup quarterback for some team at that point. The surgery makes it clear that he wants to be ready to go for whoever that team is.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ian Rapoport&lt;/p&gt;</description>
+      <rw:player>Drew Lock</rw:player>
+      <rw:team>SEA</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Ian Rapoport</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Kyler Gordon (shoulder) is questionable to play in Week 13 against the Jaguars.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:dd87310192ff0d00f73e9d1883dc36b59cf6a036565a778cad80738f7f0faf39</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Kyler Gordon CHI Defensive Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Gordon got in two limited practices to close the week. He might need more time to rehab the shoulder issue. Bears RT Darnell Wright did not practice today after injuring his calf on Thursday. He is questionable as well, though that might be an optimistic listing. Bears C Garrett Bradbury (elbow) is good to go.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Kevin Fishbain&lt;/p&gt;</description>
+      <rw:player>Kyler Gordon</rw:player>
+      <rw:team>CHI</rw:team>
+      <rw:position>Defensive Back</rw:position>
+      <rw:source>Kevin Fishbain</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Darren Waller (knee) is not on Carolina’s final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:52f65577aca4118f59c8081b303503faef9c384115088f6948121725f6929e49</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Darren Waller CAR Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;It’s clear that Waller is just going to tough this knee out despite missing loads of practice time. He doesn’t have much more than TE2 viability at this point in a room that splits a lot of production and has Mitchell Evans surging over the last two weeks.&lt;/p&gt;</description>
+      <rw:player>Darren Waller</rw:player>
+      <rw:team>CAR</rw:team>
+      <rw:position>Tight End</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Daiyan Henley (knee) will not play in Los Angeles’ Week 13 game against the Buccaneers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:63d1cfeb790879b27c6e4b36daa84952b1e8b5534ae12be83b2990e12130c427</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Daiyan Henley LAC Linebacker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;While Jim Harbaugh complained heavily about the Henley trade to the Broncos being revoked due to medical concerns, he played in Week 10 and has now missed three weeks in a row with the knee. Seems like the Broncos were right to be concerned. Tarheeb Still (ankle) is questionable and OLB Akheem Mesidor (ankle) was removed from the injury report ahead of Sunday’s latest attempt for the Chargers to find their second win of the season.&lt;/p&gt;</description>
+      <rw:player>Daiyan Henley</rw:player>
+      <rw:team>LAC</rw:team>
+      <rw:position>Linebacker</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Keaton Mitchell (knee) is not on Los Angeles’ final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:ef11d5080516426f6f9e3c4d5f1bcd8cb094bf070710a0f6802ac2ea08479c26</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Keaton Mitchell LAC Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He has revived surprisingly quickly after returning to practice on Thursday. Mitchell will likely take only a 30 percent-ish snap load behind Omarion Hampton against Tampa Bay. He’ll be deep-league viable if Justin Herbert starts.&lt;/p&gt;</description>
+      <rw:player>Keaton Mitchell</rw:player>
+      <rw:team>LAC</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Christian Darrisaw (shoulder) is questionable to play in Week 13 against the Panthers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:bcf03634fd2be6b98f103287d057fc7500b9ff393a50096f9552519b6f3b699b</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Christian Darrisaw MIN Tackle&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Darrisaw has been dealing with this shoulder issue since early in November, but he managed to play through it up until last week. The Vikings’ offense is obviously better with him on the field. Hopefully, he can face the Panthers this weekend.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Christian Darrisaw</rw:player>
+      <rw:team>MIN</rw:team>
+      <rw:position>Tackle</rw:position>
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>David Njoku (shoulder) is questionable for Los Angeles’ Week 13 game against the Buccaneers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:a5465c58881d6b81cc8e789e3fc99ca00fee0663a2241fcc8e6e7b302bf4a6a9</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;David Njoku LAC Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He didn’t practice Wednesday, but has a chance to go against Tampa Bay after two limited sessions. Los Angeles has split the tight end snaps up enough that nobody has really gained a fantasy foothold this year, and it would be surprising if Njoku did so in Week 13.&lt;/p&gt;</description>
+      <rw:player>David Njoku</rw:player>
+      <rw:team>LAC</rw:team>
+      <rw:position>Tight End</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Myles Price (groin) is questionable to play in Week 13 against the Panthers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:01e382d8ee15084b129b5c63f8005ee570de6ff3a9f9cf5ef8c1d73aba81c310</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Myles Price MIN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Price resumed practicing today after sitting out on Thursday. He was limited on Wednesday, which is presumably when he injured his groin. He does not need to be rostered in 12-team leagues, but he would give Kirk Cousins a small boost if active.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Myles Price</rw:player>
+      <rw:team>MIN</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Tre’ Harris (back) is questionable for Los Angeles’ Week 13 game against the Buccaneers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:9ff10e07b112d30630bee7a368449fc33a869ba5be40eee7bc88a049c4dd31fc</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tre&amp;#x27; Harris LAC Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We’re assuming he got in a third limited session with his back injury, which he apparently picked up in Week 12 against the Patriots. Harris should be on the optimistic side of questionable given how important he is to the Chargers offense and how much he’s been cooking relative to the surrounding parts.&lt;/p&gt;</description>
+      <rw:player>Tre' Harris</rw:player>
+      <rw:team>LAC</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Jordan Addison (thumb) is questionable to play in Week 13 against the Panthers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:f4dfa0967cad927039017f1f0b580211cd0b46e61ece5115c032eef7c9cd1e9a</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jordan Addison MIN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Addison has a chance to return from the injury he suffered during a Week 10 practice, but things are still up in the air right now. He was limited on Wednesday and Thursday. We do not yet know his Friday participation level. Addison is probably only a boom-bust FLEX in his first game back, if that is indeed this weekend.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Jordan Addison</rw:player>
+      <rw:team>MIN</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Justin Herbert (concussion) is questionable for Los Angeles’ Week 13 game against Tampa Bay.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:a814f5a4921650e59c6a15e5f8d6c61a452636a3d90bb034220618dc909ba678</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Justin Herbert LAC Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Herbert practiced in full each of the last two days of the practice week, but has yet to fully clear concussion protocol. Should he not clear it, more DJ Uiagalelei reps are in store for all of us. Herbert would only make for a QB2 against a Bucs defense that has done a great job in spots against opposing passers. The Athletic’s Noah Furtado believes that Herbert is “trending toward” a return on Sunday.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Athletic&lt;/p&gt;</description>
+      <rw:player>Justin Herbert</rw:player>
+      <rw:team>LAC</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>The Athletic</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Noah Fant (calf) is not on New Orleans’ final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:0a98f8c954270a5dc8d006c29c8f2e1e4d74164b372b7b24165c8e31f4dfb42d</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Noah Fant NO Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;With Juwan Johnson also back, Fant is likely off the fantasy radar against the Packers.&lt;/p&gt;</description>
+      <rw:player>Noah Fant</rw:player>
+      <rw:team>NO</rw:team>
+      <rw:position>Tight End</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Juwan Johnson (wrist/hamstring) is not on New Orleans’ final Week 13 injury report.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:6a9c107e139cbf16b04552402888736361a0d4e7c7750c801f631194b93f3f64</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Juwan Johnson NO Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Though he returns, he’s slated for just regular TE2 work against the Packers with backup quarterback Spencer Rattler set to play. Johnson isn’t a must-hold in most leagues given Jordyn Tyson’s emergence in the pecking order.&lt;/p&gt;</description>
+      <rw:player>Juwan Johnson</rw:player>
+      <rw:team>NO</rw:team>
+      <rw:position>Tight End</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Jahan Dotson (hamstring) will not play in Atlanta’s Week 13 game against the Lions.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:c22f6b24e4ef4553fbc2a8ff67100bbc283877154760d2d5fbbfc36fe7547c98</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jahan Dotson ATL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He didn’t practice all week for the second straight week since sustaining this injury either in Week 10 or over Atlanta’s Week 11 bye. Dotson can be dropped in most leagues if you need the roster space.&lt;/p&gt;</description>
+      <rw:player>Jahan Dotson</rw:player>
+      <rw:team>ATL</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Zachariah Branch (hamstring) is questionable for Atlanta’s Week 13 game against the Lions.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:69cf7c86e1b58391a85ebd796c72fb37195c14ce8f42bf7a2f08d17dfbcc101b</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Zachariah Branch ATL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Branch was downgraded on Thursday and stayed limited on Friday after a full practice on Wednesday. He’d probably get a small package of plays if active, but with the threat of Andy Dalton going under center, this probably is not the deep-league play you’re looking for.&lt;/p&gt;</description>
+      <rw:player>Zachariah Branch</rw:player>
+      <rw:team>ATL</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Michael Penix (back) is questionable to play in Week 13 against the Lions.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:865de6caa04832f25fde0edd69f35bd94355503764d8dfa2407573d00ea5928e</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Michael Penix ATL Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Penix was not seen throwing during the portion of practice that was opened to the media on Friday and is a surprise addition to the team’s injury report. If Penix is unable to go, Andy Dalton would get the start in his place against a Lions defense that has allowed the 12th fewest fantasy points per game to opposing QBs over the last four weeks. Dalton would be hard to trust as anything more than a dart throw QB in 2QB/superflex leagues, and has thrown for 1,282-8-8 on 198 passes since 2024.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Michael Penix</rw:player>
+      <rw:team>ATL</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Giants head coach John Harbaugh said Tyrone Tracy (hamstring) will not play in Week 13 against the 49ers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:5bddb8ed6a6e2ee63ef7b80529f428e158fecd59f425aab37f816a7f497cca98</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tyrone Tracy NYG Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;With Cam Skattebo (calf) being a DNP all week, the Giants could be forced to turn to Devin Singletary in Week 13’s game against the Niners. Singletary, along with rookie Greg Desrosiers, would serve as the Giants’ top two backs if Skattebo is sidelined, but Singletary is the only back we can trust for any sort of fantasy production. Even with decent volume, the veteran running back would be hard to trust as anything more than a boom-or-bust RB3 against a Niners defense that ranks second in rushing yards allowed and yards per carry allowed. Tracy, who was limited in practice all week, will have a chance to be activated next week against the Seahawks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jordan Raanan&lt;/p&gt;</description>
+      <rw:player>Tyrone Tracy</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Jordan Raanan</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Denzel Boston (quad) is questionable for Cleveland’s Week 13 game against the Bengals.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:418f758a200bb5c0a9b16abfcbdf5f72dcda03a6fdeb8de3a69c27b22e0f8302</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Denzel Boston CLE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;It’s the same situation as last week for Boston: He didn’t practice at any point and the questionable tag feels more like a doubtful one. If Boston sits again, Jerry Jeudy will get some extra volume against the Bengals and be a reasonable deep-league play.&lt;/p&gt;</description>
+      <rw:player>Denzel Boston</rw:player>
+      <rw:team>CLE</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Christian Barmore (knee) won’t play in New England’s Week 13 game against the Bills.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:8ed921e42c7d0dc6cbe21a510b9af0469d75dcde66b7cb93b3b20361a98a27ae</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Christian Barmore NE Defensive Tackle&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Barmore didn’t practice on Wednesday or Thursday with a knee issue he apparently picked up in Week 12’s win over the Chargers. It’s a small boost for Buffalo’s passing game as Barmore has been disruptive on passing downs this year.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Mike Reiss&lt;/p&gt;</description>
+      <rw:player>Christian Barmore</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Defensive Tackle</rw:position>
+      <rw:source>Mike Reiss</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Romeo Doubs (shoulder) is questionable for Week 13’s game against the Bills.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:b0d1041e141bb0664ac482641f12146b5c09fd603213f315a73078c4368f59dd</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Romeo Doubs NE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Doubs hasn’t played since Week 6 and has now logged back-to-back weeks of limited practices. The 26-year-old receiver has caught 14 passes for 261 yards and three touchdowns this season and could serve as the Patriots’ No. 1 receiver against the Bills if active. If activated from injured reserve, Doubs could have some value as a WR4/Flex play in deeper leagues.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Mike Reiss&lt;/p&gt;</description>
+      <rw:player>Romeo Doubs</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Mike Reiss</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Michael Pittman Jr. (foot) said he “feels great” and will be good to go for Week 13’s game against the Texans.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:2d9fe424330e66991f1e43e0fa98e535b44dd26096a09062119cc0064a5c18b8</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Michael Pittman PIT Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He was officially given a questionable tag. Pittman was listed as limited in Thursday’s practice, but went full on Friday and the veteran receiver sounds ready to go for Sunday’s game against the Texans. Pittman caught one pass for seven yards in the Steelers’ Week 12 win over the Broncos and will be hard to trust as anything more than a WR4 despite facing a Texans defense that has been vulnerable against the pass the season. In his last three games, Pittman has totaled five receptions for 38 scoreless yards on 11 targets.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Chris Adamski&lt;/p&gt;</description>
+      <rw:player>Michael Pittman</rw:player>
+      <rw:team>PIT</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Chris Adamski</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Cardinals head coach Mike LaFleur said Carson Beck (back) will not play in Week 13 against the Eagles.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:871463dd320d33b149b805ac92c5e96fa64516e9c557e896ae8fcf57ffdb90d0</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Carson Beck ARI Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Beck will miss a third straight game with the back injury that flared up on him after Week 10’s loss to the Rams. With the Cardinals set to head into a Week 14 bye, we’ll see if the rookie can get back on the field when they return in Week 15 to take on the Jets.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Darren Urban&lt;/p&gt;</description>
+      <rw:player>Carson Beck</rw:player>
+      <rw:team>ARI</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Darren Urban</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Cardinals head coach Mike LaFleur said Kedon Slovis will start in Week 13 against the Eagles.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:350adcb52c16459ee46c6c382625212b0ed6dda8f59377a573ab52661f5e4e64</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Kedon Slovis ARI Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Slovis will become the fifth QB to start for the Cardinals over the last six weeks and draws a tough home matchup against a stout Eagles defense. Slovis has attempted 13 passes since entering the league in 2024 and can be left on waivers this week. Outside of Trey McBride, the Cardinals’ passing game can be treated as a full fade vs. the Eagles.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Darren Urban&lt;/p&gt;</description>
+      <rw:player>Kedon Slovis</rw:player>
+      <rw:team>ARI</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Darren Urban</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Malik Nabers (heel) did not practice on Friday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:e80296d37529035ec1c363743c4fdecea381406b34101f1d0c7c56a060a7daa5</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Malik Nabers NYG Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Both Nabers and Cam Skattebo (calf), along with OLB Abdul Carter (neck) were DNPs throughout the week, putting all three players on the wrong side of playing in Week 13’s game against the Niners. We will get a final word on their availability shortly, but the Giants could be without several top weapons heading into the weekend as they aim to hold the lead in the NFC East with the Commanders and Cowboys both on their heels.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jordan Raanan&lt;/p&gt;</description>
+      <rw:player>Malik Nabers</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Jordan Raanan</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>The NFLPA and NFL announced they have “launched an independent review of the events surrounding Jalen Hurts’ medical diagnosis leading up to and following the Philadelphia Eagles’ Week 5 game.”</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:1fa3c1a4810f8a7c8ccad8404ca8c3305e5ad65f08a7d16c104723108d448041</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jalen Hurts PHI Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;There was some belief this could happen after we learned that Hurts was cleared to travel overseas and play in Week 5 in London despite an ultrasound revealing a blood clot in his calf earlier. In a statement released by the NFLPA, it was announced on Friday that “three independent medical experts, jointly selected by the NFLPA and NFL, will conduct the review with access to relevant medical records and personnel” with a “focus on understanding the timeline surrounding Hurts’ diagnosis, his participation level in football activities, and any potential impact associated with travel.” The league has declined to comment on the review while it is ongoing, but it wouldn’t be surprising if it led to changes in procedures for these types of diagnoses. Hurts was ruled out for the season after it was announced he would be placed on blood thinners to correct the issue in hopes that he would be cleared for the 2027 season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Tom Pelissero&lt;/p&gt;</description>
+      <rw:player>Jalen Hurts</rw:player>
+      <rw:team>PHI</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Tom Pelissero</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Titans head coach Robert Saleh said Chimere Dike will undergo season-ending shoulder surgery.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:ad99f00142e00181eee0e4284eb73fea3e3f58b5bd33ebe5cbfb3bc7d24fc31a</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Chimere Dike TEN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;What was once thought to be more of a shoulder strain for Dike has now turned into a season-ending issue for the second-year receiver. Dike has caught 25 passes for 236 yards and one touchdown this season, with nearly all of his production coming over the last four weeks. Since Week 8, Dike has posted a 19-183-1 line on 24 targets while serving as the Titans’ No. 2 option behind rookie Carnell Tate. With both Dike and Wan’Dale Robinson (ankle) out for the season, Elic Ayomanor becomes an intriguing stash in deeper leagues as he’ll likely be the next man up to replace Dike. The Titans will host the Commanders in Week 13.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Turron Davenport&lt;/p&gt;</description>
+      <rw:player>Chimere Dike</rw:player>
+      <rw:team>TEN</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Turron Davenport</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Giants offensive coordinator Brian Callahan said Jaxson Dart is getting “back to normalish” as he continues to recover from knee surgery.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:c837272c74f3ac1718f8fabe702dbaafe79d4e6627254740929d64e3038e0320</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jaxson Dart NYG Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Dart still has a long way to go before he can consider returning to football action, but Callahan said the 23-year-old QB is “getting better” and has been walking around the facilities and been with teammates more. Dart could find himself in a bit of a crowded QB room in 2027 after J.J. McCarthy has stepped in to fill his spot this season while he is sidelined, and has performed adequately at times while going 4-1 in his starts. There was some hope that Dart could possibly return this year if the Giants were to make the postseason, but head coach John Harbaugh said in late September that could be “a bit ambitious.” At this point, we don’t expect to see Dart return to the field until the 2027 season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jordan Raanan&lt;/p&gt;</description>
+      <rw:player>Jaxson Dart</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Jordan Raanan</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
+    <item>
+      <title>Speaking on 106.7 The Fans’ The Sports Junkies, Commanders GM Adam Peters said “I don’t think it’ll be long” until Brandon Aiyuk plays his first game of the season.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:117ed2770e0e5acc2a866965a36069d6b08b082a42dc2871c7dfe89bd94329ff</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Brandon Aiyuk WAS Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;During Peters’ weekly segment, the Commanders GM acknowledged that the veteran receiver still had certain benchmarks to clear to be active on game day, but suggested his return was nearing. Peters declined to say whether Aiyuk could be called up ahead of Week 13’s game against the Titans to help a banged-up Commanders receiving room, but his refusal to rule it out suggests it is still a possibility. If Aiyuk does get the nod, fantasy managers shouldn’t rush to start him in his first game in nearly two years. In addition to his extended time away from the field, Aiyuk would also be playing in less-than-ideal conditions, as current forecasts suggest wind and rain in Tennessee for Sunday’s game.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; John Keim&lt;/p&gt;</description>
+      <rw:player>Brandon Aiyuk</rw:player>
+      <rw:team>WAS</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>John Keim</rw:source>
+      <rw:author />
+      <rw:date>Dec 4, 2026</rw:date>
+    </item>
     <item>
       <title>Myles Garrett said he plays to play in Week 14 against the 49ers despite injuries to both hamstrings.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
@@ -5750,760 +6504,6 @@
       <rw:source>Jeff Zrebiec</rw:source>
       <rw:author />
       <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Woody Marks cleared the NFL’s concussion protocol and will play in Week 12 against the Ravens.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:167aa0a3b6690aade28b9fbc8c37345652469af7012787c0eb3396ab9015f966</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Woody Marks HOU Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Marks will return for No. 2 running back duties after a one-game absence. With zero teams on bye, Marks makes for a shaky FLEX option. He was unable to produce reliably while operating as the team’s starter, and should mostly be viewed as a bench stash at this time.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Aaron Wilson&lt;/p&gt;</description>
-      <rw:player>Woody Marks</rw:player>
-      <rw:team>HOU</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Aaron Wilson</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Commanders coach Dan Quinn said Brandon Aiyuk will not be elevated from the practice squad for Washington’s Week 12 game against the Cardinals.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:f7d10ab22f0887b61dab73b1c5cc1b37d5394d9cf83296f140048097bfc97ff3</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Brandon Aiyuk WAS Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;No surprise or shame there — Aiyuk literally just signed on Wednesday. We are curious to see if he’ll be able to get active for Week 13, when the Commanders have a tasty matchup against the Jeffrey Simmons-less Titans.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; John Keim&lt;/p&gt;</description>
-      <rw:player>Brandon Aiyuk</rw:player>
-      <rw:team>WAS</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>John Keim</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Brock Bowers (ankle) was not seen practicing on Friday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:759173c81fc98f9b87c57745432a58d86bbcdcfbcd168ec0d4e40e7a3faeae7d</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Brock Bowers LV Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Bowers was limited on Wednesday and Thursday. ESPN’s Ryan McFadden noted yesterday that Bowers’ right ankle was “heavily wrapped up” yesterday, which wasn’t the case on Wednesday. Hopefully, today’s absence during the portion of practice open to the media is only a precautionary, rest-related move. We should know more when the official injury report drops later. Stay tuned.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ryan McFadden&lt;/p&gt;</description>
-      <rw:player>Brock Bowers</rw:player>
-      <rw:team>LV</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source>Ryan McFadden</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>ESPN’s Todd Archer reports Jake Ferguson has partial tears in his MCL and PCL.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:d522a1e7a8f1f83292c17aa388dafcd452034481b5c148d88df312b6d80e8ef9</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jake Ferguson DAL Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;That explains why Cowboys coach Brian Schottenheimer said Ferguson would likely be out “multiple weeks” after injuring his knee in Week 9 against the Colts. We haven’t had an official update in a while, but the Cowboys are on bye in Week 14. Perhaps a Week 15 return is possible.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Todd Archer&lt;/p&gt;</description>
-      <rw:player>Jake Ferguson</rw:player>
-      <rw:team>DAL</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source>Todd Archer</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Cole Holcomb (heel) will not play in the Steelers’ Week 12 game against the Broncos.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:dacf28c77af0b98f78a9a4b39464904e9d30d805a047f8dc7891f197bc7be663</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Cole Holcomb PIT Linebacker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Holcomb was the only player listed as questionable entering the weekend, but the team has opted to sit him for this one after he suffered a heel injury in the previous week’s loss to the Eagles. In addition to Holcomb, the Steelers also declared WR Kaden Weten, QB Drew Allar, CB Sean Murphy-Bunting, RB Eli Heidenreich, LB Alex Highsmith, and DT Gabe Rubio inactive for this week. Will Howard will serve as the backup for starting QB Mason Rudolph.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Nick Farbaugh&lt;/p&gt;</description>
-      <rw:player>Cole Holcomb</rw:player>
-      <rw:team>PIT</rw:team>
-      <rw:position>Linebacker</rw:position>
-      <rw:source>Nick Farbaugh</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>49ers ruled out Brock Purdy (ankle) for Week 12 against the Seahawks.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:384385721d1f20970191751966f9552d7fab34f810f7c789b67cd0b906d22776</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Brock Purdy SF Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Mac Jones will start in Purdy’s stead. 49ers coach Kyle Shanahan said Purdy is dealing with a mid-ankle sprain, and the team is optimistic about his availability for Week 13 against the Giants. Jones piloted the offense efficiently last year and should be expected to do so again, albeit in a tough matchup this week.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Nick Wagoner&lt;/p&gt;</description>
-      <rw:player>Brock Purdy</rw:player>
-      <rw:team>SF</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Nick Wagoner</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Broncos declared QB Sam Ehlinger, WR Lil’Jordan Humphrey S Taylor Rapp, OL Gavin Ortega, OL Kage Casey, and TE Dallen Bentley inactive for Week 12 against the Steelers.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:d1c2c3d13bb7936a4f3c269ee7ce317220498c27e5c5727424cd41742fa17ba4</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Sam Ehlinger DEN Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Broncos will be operating at close to full strength against the Steelers in a game that could feature some inclement weather and low temperatures. Rookie running back Jonah Coleman could be in line for a busy day, with J.K. Dobbins suspended by the team for this week. Coleman rushed 24 times for 111 yards and three touchdowns in last week’s win over the Raiders.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Denver Broncos&lt;/p&gt;</description>
-      <rw:player>Sam Ehlinger</rw:player>
-      <rw:team>DEN</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Denver Broncos</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Zachariah Branch (hamstring) will not play in Atlanta’s Week 12 game against the Vikings.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:fd7f431c32e209425ca518f09c54f97eb32b57085d8da5a932a70833bf5839b2</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Zachariah Branch ATL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Branch has now been sidelined each of the last four weeks, missing Week 9 and 10 before their Week 11 bye, and did not practice at any point this week. If only there were some sort of “injured reserve” list for players who weren’t close to playing.&lt;/p&gt;</description>
-      <rw:player>Zachariah Branch</rw:player>
-      <rw:team>ATL</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Jahan Dotson (hamstring) won’t play in Atlanta’s Week 12 game against the Vikings.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:8c81d129a9dcb45bc4d3ed8eb74dee5eb530a564d0ea8f5d89998f6c4b18eb34</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jahan Dotson ATL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Olmaide Zachcheaus will be Atlanta’s No. 2 receiver behind Drake London, and after that it turns to Chris Blair and Beaux Collins with Zachariah Branch also hurt. This will likely be a situation that forces the Falcons to condense the target tree and throw at their main three of Drake London, Bijan Robinson, and Kyle Pitts.&lt;/p&gt;</description>
-      <rw:player>Jahan Dotson</rw:player>
-      <rw:team>ATL</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Denzel Boston (quad) is questionable for the Browns’ Week 12 game against the Raiders.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:2587f5919afcce8a6b6e467ba94380744a9edf501f8eb541b802c393d686e59a</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Denzel Boston CLE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;According to Cabot, Boston was a DNP all week but still managed to draw the questionable tag. Given his week’s worth of DNPs, it’s hard to imagine the rookie suiting up on Sunday night, but it sounds like the Browns will give him some additional time to try and heal up before ruling him out. Fantasy managers planning to hold out until a decision is made would be wise to stash Jerry Jeudy or another player from Sunday or Monday night’s games as a pivot off Boston in the event he is ruled out.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Mary kay Cabot&lt;/p&gt;</description>
-      <rw:player>Denzel Boston</rw:player>
-      <rw:team>CLE</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Mary kay Cabot</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Patriots coach Mike Vrabel said he “wouldn’t anticipate” Romeo Doubs (shoulder) being ready for action yet.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:ae2a6b8e294b0e74cd8c4bf3bd419b4ff478c090a5c0de533a4bbc0c36c05e72</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Romeo Doubs NE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Doubs was ruled out when official designations come out. Most players on IR will get a questionable tag on their chances to return regardless of the surrounding data, so it’s not a great sign that Doubs couldn’t even muster that. He remains week-to-week and has little fantasy relevancy unless Drake Maye can muster a comeback.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Mike Reiss&lt;/p&gt;</description>
-      <rw:player>Romeo Doubs</rw:player>
-      <rw:team>NE</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Mike Reiss</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Carson Beck (back) will not play in Week 12 against the Commanders.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:066534c1beae2beddf8e523bf60acbbc13dc82cb2694aeaaf10b063b3cf1f52e</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Carson Beck ARI Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Beck will miss a second straight game with his back injury after missing all of practice this week. The rookie QB has dealt with back issues for the majority of the year, but will now set his sights on returning in Week 13 against the Eagles. That said, the Cardinals have a Week 14 bye, which could give them a reason to sideline Beck for at least one more week and let him heal up before returning for the final four games of the regular season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Darren Urban&lt;/p&gt;</description>
-      <rw:player>Carson Beck</rw:player>
-      <rw:team>ARI</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Darren Urban</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Josh Johnson will start for the Cardinals in Week 12 against the Commanders.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:2ab62222f72ca956084baebdb1040d2f18e33fea0384425141a1bab1089ff8f4</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Josh Johnson ARI Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Johnson will get the start on Sunday against the Commanders in what will be a “revenge” game for the 40-year-old vet. Although, in fairness to Johnson, a lot of games are revenge games for the well-traveled vet. Things didn’t fare too well for Johnson in his first start of the season against the Chiefs, as he threw for 155 yards and one touchdown on the road, but did a good job of limiting turnovers. He’s nothing more than a QB3/desperation play in 2QB and superflex leagues.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Darren Urban&lt;/p&gt;</description>
-      <rw:player>Josh Johnson</rw:player>
-      <rw:team>ARI</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Darren Urban</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Rams TE Tyler Higbee is considered week-to-week with a chest injury he suffered in Week 12’s win over the Packers.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:d8b9c05e5862f1100e9329daa1063be75c4e4da648d83a66e439c329217548e9</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Tyler Higbee&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;ESPN’s Adam Schefter was the first to report the news on Higbee. Higbee will reportedly have “a chance” to play in Week 13 against the Chiefs, but as Schefter reported, that decision will be based on “how he heals over the next week.” Where things stand right now, the Rams are currently down three tight ends, with Terrance Ferguson (ankle) out for the season and Davis Allen (ankle) also considered week-to-week after going down in Week 12. Colby Parkinson and Max Klare are expected to serve as the top two tight ends in Sean McVay’s 12-heavy personnel, but the team could look to add a free agent tight end or two in the days ahead.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
-      <rw:player>Tyler Higbee</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source>Adam Schefter</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Rams TE Davis Allen is considered week-to-week after suffering a high-ankle sprain in Week 12’s win over the Packers.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:fbeb03d53aa164fe40891daa0e51f5fddc1694cea525993b717c3620a99dac8c</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Davis Allen&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;NFL Network’s Ian Rapoport was the first to report the news. Allen will reportedly go to the Rams’ facilities today for a full evaluation to determine the approximate length of his absence, but with Terrance Ferguson (ankle) out for the season and Tyler Higbee (chest) also considered week-to-week, the Rams are suddenly very thin at tight end. Rookie second-rounder Max Klare and veteran Colby Parkinson are the only healthy tight ends currently on the roster, but it’s possible the Rams will look to add one or two more free agents to fill their needs at the position. It’s hard to imagine either Parkinson or Klare seeing enough of a role in the Rams’ passing game to become fantasy-viable players in the weeks ahead.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ian Rapoport&lt;/p&gt;</description>
-      <rw:player>Davis Allen</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source>Ian Rapoport</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Omar Cooper Jr. (ankle/groin) will not play in Week 12 against the Dolphins.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:644da40b2130172130bc7dd80f8d06588fef4104f459cfda576aa620ffb9ee62</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Omar Cooper NYJ Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;With a Week 13 bye on tap for the Jets, the team is hoping two extra weeks of rest will be more than enough for Cooper to play in Week 14 against the Broncos. Cooper has not played since re-injuring his ankle in Week 10 against the Bills and has now missed six of a possible 12 games in his rookie season. It’s possible this is the last update we receive on Cooper until the Jets return from their bye week, but fantasy managers in need of help over the next two weeks can safely drop him where needed.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Rich Cimini&lt;/p&gt;</description>
-      <rw:player>Omar Cooper</rw:player>
-      <rw:team>NYJ</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Rich Cimini</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Jaguars head coach Liam Coen said he’s “not sure yet” if Bhayshul Tuten (foot/ankle) will play in Week 12 against the Titans.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:ea502f00747c63cb38e219c45be703ed35dfceca18f8f5be5a22f34b5ed81ba6</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Bhayshul Tuten&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Fantasy managers don’t need to panic just yet. The Jaguars have not taken the field for their Friday practice, and Coen said the team will assess how he looks on Friday before making any further decisions on his availability. Tuten has not practiced in either of the first two practices of the week, so a limited practice would be a slight upgrade for him heading into the weekend. We will check back in with a final update on his availability when the team announces it, but backup Chris Rodriguez could be in line for a busy week if Tuten were to be sidelined.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Mike Garafolo&lt;/p&gt;</description>
-      <rw:player>Bhayshul Tuten</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source>Mike Garafolo</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Parker Washington (shoulder) will not play in the Jaguars’ Week 12 game against the Titans.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:958a56c5c37a001298792183447274aa571c02db3e55c70c45f53c45f89a2fc7</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Parker Washington&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;According to head coach Liam Coen, Washington aggravated an AC joint injury in Thursday’s practice that will sideline him for at least one week. Speaking with the media on Friday, Coen said the team hopes to have him back “ASAP” but noted that it is a “week-to-week injury.” Jakobi Meyers could be first in line to benefit from Washington’s absence, but this certainly isn’t an ideal situation for fantasy managers with the fantasy playoffs just weeks away.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; John Shipley&lt;/p&gt;</description>
-      <rw:player>Parker Washington</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source>John Shipley</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Dallas Goedert (shoulder) was spotted in a sling after the Eagles’ Week 12 win over the Cowboys.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:62beae75bfcaa0954422060bcc1d046020b227ffdb00ad1d9c05c96e9cf0c1f0</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Dallas Goedert PHI Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Goedert exited Week 12’s win over the Cowboys with a shoulder injury on the first drive of the game. The veteran tight end did not return to the game, and the fact that he was wearing a sling after the game suggests this could be somewhat of a serious injury. Head coach Nick Sirianni did not comment on his injury after the game, so it’s possible we won’t learn until later next week what he’s dealing with and how much time he could miss, if any. Goedert has caught 33 passes for 355 yards and two touchdowns this season, with both of his scores coming in Week 1against the Commanders. Zach Ertz’s 39 offensive snaps and 19 routes run both led the Eagles’ tight end room on the day, and could point to him operating as Philly’s TE1 if Goedert were to miss any time.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Zach Berman&lt;/p&gt;</description>
-      <rw:player>Dallas Goedert</rw:player>
-      <rw:team>PHI</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source>Zach Berman</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Rashee Rice caught 2-of-5 targets for 19 yards in the Chiefs’ Week 12 loss to the Bills.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:de581456b8345bfc84b39402ba9a699192caa63b74fca5319feb5f62a70afa5f</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Rashee Rice KC Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Rice’s quiet day was made all the worse by the refs when they overturned his third catch to an incomplete pass after replay showed the ball hitting the ground. While the tip of the ball did touch the turf, the ball didn’t appear to move. While the controversial call eventually led to a Buffalo victory, calling it a catch would have changed little for fantasy managers. Rice has played five games since returning from his early-season hamstring injury. He had more than 53 yards in just one of them. Rice will get one final week in the WR2 ranks when the Chiefs take on the Rams next week. Another quiet performance will send him tumbling down the rankings.&lt;/p&gt;</description>
-      <rw:player>Rashee Rice</rw:player>
-      <rw:team>KC</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Travis Kelce caught 4-of-7 targets for 71 yards in the Chiefs’ Week 12 loss to the Bills.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:d7bbf3fb58420d3d88484b908c54e3f906898925e5b60166007abef1777b0225</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Travis Kelce KC Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Kelce was the only member of the Chiefs’ passing attack to find any success in this game. Being battered by the elements, Patrick Mahomes relied on his trusted tight end for a handful of big plays throughout the contest. One of them was a 21-yard toss to the nine-yard line at the end of the first half that set up a short field goal. Kelce, however, paid the price with a helmet to the back that left him on the ground in pain for a while. He ultimately played through the issue, though we expect to see him on the injury report next week. Kelce, unfortunately, did not go out on a high note, dropping a long pass that would have at least pushed the game into overtime. With a potential shootout on tap versus the Rams, Kelce will remain inside the top 12 fantasy tight ends next week.&lt;/p&gt;</description>
-      <rw:player>Travis Kelce</rw:player>
-      <rw:team>KC</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Ty Johnson caught both of his targets for 12 yards in the Bills’ Week 12 win over the Chiefs.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:1871a5eec67300b793157f48c989dbb76afc94b805eca08d2689bf333958c6de</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Ty Johnson BUF Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Johnson spiked for 55 yards on seven catches last week. That usage was nowhere to be found on Thanksgiving. It was a rain-soaked rock-fight of a game in which the Bills barely even tried to pass. Josh Allen threw the ball 21 times and only 10 were caught. The low volume axed any chance Johnson had of an encore. Facing a lowly Patriots team in Week 13, we don’t expect much work for Buffalo’s third-down back next week. Johnson will be buried in the RB5 ranks.&lt;/p&gt;</description>
-      <rw:player>Ty Johnson</rw:player>
-      <rw:team>BUF</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Khalil Shakir caught 3-of-6 targets for 33 yards in the Bills’ Week 12 win over the Chiefs.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:2f5b47a9810daab6575e6f86f2bce96bc21a7f6ba1e41741239a5ae160fd3b7a</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Khalil Shakir BUF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Shakir led the Bills in targets, catches, and yards, but it was a memorable Thanksgiving for the worst kind of reason. Josh Allen tossed him a simple screen pass in the red zone late in the third quarter, but Shakir failed to corral the ball and bobbled it right into the hands of Chiefs corner Nohl Williams. The good news for Shakir is that the blunder didn’t land him in the doghouse. Allen’s very next attempt went to Shakir for a six-yard gain. Shakir has been a steady option out of the slot this year, but the spike weeks have been nonexistent. He has one touchdown and a single 100-yard game through 11 appearances. He will be stuck in the WR4 ranks when the Bills take on the Patriots next week.&lt;/p&gt;</description>
-      <rw:player>Khalil Shakir</rw:player>
-      <rw:team>BUF</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Josh Downs caught 1-of-4 targets for 13 yards in the Chiefs’ Week 12 loss to the Bills.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:4e5c6cd104c13a63113c8462dfbaebb9b24b357c58816f2c20278f59ece10c74</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Josh Downs KC Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;This was by far Downs’ quietest game as a Chief, though his second half special teams play was rather loud. Downs made a pair of questionable decisions on fourth quarter punts, twice fielding the ball near the Chiefs’ own goal line. Neither gamble came close to working. The only good news was Downs did not cough the ball up. Downs’ snaps once again didn’t really kick up on offense, as he was on the field for just 16 plays. Perhaps that will finally, finally change in Week 13 against the Rams. For now, Downs is a boom/bust WR3 in fantasy football.&lt;/p&gt;</description>
-      <rw:player>Josh Downs</rw:player>
-      <rw:team>KC</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Xavier Worthy was held without a catch on three targets in the Chiefs’ Week 12 loss to the Bills.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:360194c498b36ebfe19eac5f13d461e1193451c8857f59e9be43afe24d9e32d8</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Xavier Worthy KC Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;It was a rainy, wind-swept night in Buffalo, but Patrick Mahomes still managed to have a decent evening. The same was not true for his former No. 2 receiver, who “zero balled” even as also-rans like Cyrus Allen and Jalen Royals caught passes. Held to just two catches in three games since Josh Downs’ Kansas City arrival, Worthy is turning into a tough hold even in 14-team leagues.&lt;/p&gt;</description>
-      <rw:player>Xavier Worthy</rw:player>
-      <rw:team>KC</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Dalton Kincaid caught 2-of-2 targets for 13 yards in the Bills’ Week 12 win over the Chiefs.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:f875a7fb7a55fcc17e7c43e70082918b616b69a6f28e1f000eb5bb20b2500926</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Dalton Kincaid BUF Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Two catches looks bad until you realize Josh Allen completed only 10 throws in a rain-marred affair. It’s still sadly unsurprising Kincaid was one of the biggest victims of a run-heavy game environment. Rather amazingly, tonight was the fifth time in 10 2026 appearances Kincaid was held to three-or-fewer targets. He’s becoming more of a fringe TE1 than locked-in option, though the return of byes for Week 13 means he will probably still crack the top 12 against the Patriots.&lt;/p&gt;</description>
-      <rw:player>Dalton Kincaid</rw:player>
-      <rw:team>BUF</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Emmett Johnson rushed 17 times for 72 yards and a touchdown in the Chiefs’ Week 12 loss to the Bills, adding four catches for 24 yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:f60f8c3197ed3c66f8123353cbe445b57e9c7c2cd02f0515150781090b602f0e</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Emmett Johnson KC Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Johnson made his third start in place of an injured Kenneth Walker this week. While the Bills did a far better job of bottling up the rookie than either of Johnson’s previous opponents, they still couldn’t shut him down entirely. After a quiet first half, Johnson punched in a goal line touchdown on the Chiefs’ opening drive of the third quarter. Johnson still managed 96 yards from scrimmage and what will almost certainly be another RB1 weekly finish, even with the Chiefs’ offense amounting to little in a torrential downpour. Walker practiced this week, but the Chiefs didn’t want to rush him back for a short turnaround to Thanksgiving. He now has seven days to get ready for the Chiefs’ Week 13 game against the Rams. We suspect he’ll be active, which will relegate Johnson to a change-of-pace role. Fantasy managers, however, won’t want to cut one of the league’s most valuable backups loose, even if his role is set to decline.&lt;/p&gt;</description>
-      <rw:player>Emmett Johnson</rw:player>
-      <rw:team>KC</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>James Cook rushed 32 times for 117 yards and a touchdown in the Bills’ Week 12 win over the Chiefs.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:b0e539e32cf66fa13bf059e398faa88da8e4db9397fb3a6132a8b1d4f0d86aa1</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;James Cook BUF Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Sportsbooks correctly cratered the total of this game throughout the week to account for gusting winds, pouring rain, and a chilly temperature. Joe Brady’s response to these miserable conditions was to feed his top back for all four quarters. Cook set a season-high in carries and scored his 10th straight rushing touchdown. Buffalo’s lead back didn’t score in Week 1 and has found the end zone in every subsequent game. Cook will be a good bet to find the end zone at least once when he takes on the downtrodden Patriots next week. Per usual, Cook will be a top-five fantasy option.&lt;/p&gt;</description>
-      <rw:player>James Cook</rw:player>
-      <rw:team>BUF</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>DJ Moore caught 2-of-6 targets for 15 yards in the Bills’ Week 12 win over the Chiefs.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:a59b17c9d3abd40d680a73c19b8c0bf8f541a1f15307db1fe36a89abef3d334f</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;DJ Moore BUF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;On a rain-drenched, run-heavy night in Buffalo, Josh Allen completed only 10 passes. Translation, there wasn’t a whole lot for Moore to do even as he tied for the team lead in looks. That being said, volume has not been Moore’s strong suit this season, as he’s averaging just six targets. Although that number is skewed a bit by an injury-shortened Week 2, Moore hasn’t quite had the alpha role fantasy managers had in mind. He is still pacing as a solid option on the WR2/3 borderline, one whose best football could arguably still be ahead of him. The Patriots could go either way as a Week 13 road matchup.&lt;/p&gt;</description>
-      <rw:player>DJ Moore</rw:player>
-      <rw:team>BUF</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Josh Allen completed 10-of-21 passes for 81 yards and two interceptions in the Bills’ 13-10, Week 12 win over the Chiefs, adding seven carries for 43 yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:11047cf3f71a11ee927037564459dd667eafea66984206d1bd2f8d6bb5ca4f72</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Josh Allen BUF Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Playing in a cold downpour in Buffalo, it was a sloppy mess of a game for Allen, who posted his worst passing line of the year by every metric. The two interceptions, however, can’t be put entirely on him. The first was a tipped pass in the red zone that fell into the hands of a Chiefs defensive back. The second was a screen to Khalil Shakir, which was bobbled directly into the hands of Chiefs corner Nohl Williams. Even if you toss out the interceptions as bad luck, Week 12 was still the lowlight of his season and then some. The last time Allen completed fewer than half of his passes was Week 5 of the 2024 season. He averaged fewer than four yards per attempt for the first time since 2019. For fantasy purposes, Allen’s issues were compounded by a lack of volume, which has been a recurring theme for the Buffalo offense this year. While we aren’t expecting the team to air it out versus the struggling Patriots next week, Allen should at least be far more efficient in Week 13. He remains the QB1 overall with ease despite the Thanksgiving bust.&lt;/p&gt;</description>
-      <rw:player>Josh Allen</rw:player>
-      <rw:team>BUF</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Patrick Mahomes completed 16-of-29 passes for 174 yards in the Chiefs’ 13-10, Week 12 loss to the Bills.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:1f45105c54f533f69c6663ae51dc9f126c7180ec15b60dcce6dd70460a237606</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Patrick Mahomes KC Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Neither Mahomes nor Josh Allen was able to get much going in what was supposed to be the game of the season. With rain drenching the field and pelting players, there was simply no way for either team to consistently string together successful passes. The Chiefs also committed several special teams blunders, including but not limited to a botched snap and subsequent shank by punter Matt Araiza, a tipped punt, and yet another missed field goal by Harrison Butker. Not to be outdone, Mahomes bungled multiple snaps of his own. The elements and Buffalo’s resurgent defense combined to shut down Mahomes, who entered the week riding a two-game molten hot streak. The best he could do was avoid negative plays and live to fight another day. Mahomes was sacked just once and did not turn the ball over, though he had a close call in the fourth quarter with a throw-away gone awry. This game and its ugly conditions will ultimately go down as a write-off for fantasy managers who started either quarterback. Mahomes will get a QB1 redo in a week when he takes on the Rams.&lt;/p&gt;</description>
-      <rw:player>Patrick Mahomes</rw:player>
-      <rw:team>KC</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Cowboys owner Jerry Jones said he is still confident in head coach Brian Schottenheimer.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:ba400b4921d861304e6284400f79674ad23d649f9af33b5264f4f0524e3a635a</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Brian Schottenheimer DAL Head Coach&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Jones said he is not considering a head coaching change. This came just minutes after the Cowboys’ catastrophic meltdown against the Eagles on Thanksgiving. Dallas gave up 22 points in the fourth quarter and lost on a last-second field goal. Schottenheimer stripped DC Christian Parker of play-calling duties two weeks ago. The Cowboys gave up 79 points to Cam Ward and Joe Milton in senior defensive assistant Mike Pettine’s first two games calling plays on defense. Schottenheimer has had no issues getting points on the board, but his Cowboys have routinely found spectacular ways to snatch defeat from the jaws of victory. He is now 12-16-1 as the team’s head coach. He will need to turn things around in the final quarter of this season if he wants to keep his job beyond 2026.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jon Machota&lt;/p&gt;</description>
-      <rw:player>Brian Schottenheimer</rw:player>
-      <rw:team>DAL</rw:team>
-      <rw:position>Head Coach</rw:position>
-      <rw:source>Jon Machota</rw:source>
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Elijah Moore caught 3-of-5 targets for 57 yards in the Eagles’ Week 12 win over the Cowboys.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:7a7a29829469f9e5f9bcbd34524163e3f65f1fbd2936814f4322f5f3aa893dd1</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Elijah Moore PHI Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Elijah Moore catching passes from Joe Milton makes a lot of sense on August 19, but is a little more surprising on Thanksgiving. Still, the 26-year-old was able to put together a solid day and helped set up the game-winning field goal with a couple of catches on the final drive. It’s hard to imagine Moore is fantasy relevant in Week 13 against the Cardinals, but he and Milton did appear to be on the same page.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Elijah Moore</rw:player>
-      <rw:team>PHI</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Makai Lemon caught 5-of-6 targets for 51 yards and a touchdown in the Eagles’ Week 12 win over the Cowboys.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:44f40d08efcc4cee675ec7223e874e601fbfee4165389275cfa0a70fa472250c</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Makai Lemon PHI Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lemon was vastly improved from his disappointing one-catch against the Steelers the previous week. He brought in his first touchdown since Week 7 — also against the Cowboys — and it got the Eagles to within two points with just over two minutes left. The Eagles weren’t able to convert the two-point conversion, but still came up with the improbable victory. Lemon will try and build on this effort against the Cardinals in Week 13.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Makai Lemon</rw:player>
-      <rw:team>PHI</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Will Shipley rushed 10 times for 46 yards in the Eagles’ Week 12 loss to the Cowboys.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:cb1c5f2add6f8344b4ff735957074e1553a67a9b47909e33583be5c07f87e97e</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Will Shipley PHI Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Shipley took over after Saquon Barkley suffered a stinger, and while the Eagles were mostly in pass-mode because they fall behind 31-0, Shipley did a decent job in his limited touches. If Barkley can’t go in Week 13 against the Cardinals, Shipley is an interesting fill-in for that contest.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Will Shipley</rw:player>
-      <rw:team>PHI</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>KaVontae Turpin caught 1-of-3 targets for a 31-yard touchdown while adding a 10-yard rush in the Cowboys’ Week 12 win over the Eagles.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:80aac997cf36458643e01921fb9375716ae918b8af6e246c921401dadfa71379</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;KaVontae Turpin DAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Turpin did most of the work on a dump-off from Dak Prescott. The 30-year-old remains an impact player on special teams, but despite the score, he offers very little fantasy upside for the remainder of the season. Or next season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>KaVontae Turpin</rw:player>
-      <rw:team>DAL</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>George Pickens caught five-of-nine targets for 67 yards in the Cowboys’ Week 12 loss to the Eagles.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:20a8a5d85ff0c2e7258762202837cb8e7aecb5881abff37a1cc2cf7b6c57838f</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;George Pickens DAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Pickens dropped what would have likely been a touchdown from Dak Prescott early in the game. He also had a catch that would have resulted in a first down, but after being hit hard, he went nine yards backwards and wasn’t given forward progress. After impressing the previous two weeks, this was a disappointing effort. He’ll get a chance to rebound in Week 13 against the Seahawks in a Monday Night Football showdown.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>George Pickens</rw:player>
-      <rw:team>DAL</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>CeeDee Lamb caught 7-of-11 targets for 134 yards in the Cowboys’ Week 12 loss to the Eagles.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:200d2769fbf9d49e81a016911541d75d1a09771b09947adfcf0dbfc894603a0e</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;CeeDee Lamb DAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lamb also committed two pass interference penalties; one that wiped a touchdown off the board, although the Cowboys would end up scoring a few plays later. The 27-year-old was still able to fantasy day while going over 100 yards for the sixth time in the 2026 season. Lamb will remain a WR1 even with a tough matchup coming in Week 13 against the Seahawks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>CeeDee Lamb</rw:player>
-      <rw:team>DAL</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>DeVonta Smith caught 11-of-14 targets for 200 yards and two touchdowns in the Eagles’ Week 12 win over the Cowboys.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:6c66255ddf074b47d0efeb8152d37cf3c39d450df46057a27e172d3a0ad5a7d4</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;DeVonta Smith PHI Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Smith was able to bring down an impressive 50-yard touchdown throw from Joe Milton to get the Eagles within two scores. He did the same on a 45-yarder a quarter later in what was easily his best game of the 2026 season. The hamstring issue that has limited Smith as of late did not appear to be an issue Thursday, and he appeared to have some quality chemistry with Milton. Smith is a WR2 on paper for a showdown in Week 13 against the Cardinals, but this effort shows the WR1 upside is palpable.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>DeVonta Smith</rw:player>
-      <rw:team>PHI</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Javonte Williams rushed 28 times for 101 yards and two touchdowns in the Cowboys’ Week 12 loss to the Eagles while adding three receptions for 22 yards and a receiving score.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:3c776e50b64460a259073f0a6c498a706ef5493a4d14100fa1aa7e85992fcb18</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Javonte Williams DAL Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Williams ran in for two scores in the first half, and then was able to just get into the end zone on a connection with Dak Prescott for his third score of the first half. The second-half was quiet for the tailback, but the damage was done while reaching 15 total scores on the season. Williams will be in the RB1 conversation, even with the sledding likely significantly tougher against the Seahawks in Week 13.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Javonte Williams</rw:player>
-      <rw:team>DAL</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Joe Milton completed 21of-31 passes for 331 yards with three touchdowns and an interception in the Eagles’ 39-38, Week 12 win over the Cowboys while adding 15 yards and a touchdown on the ground.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:775239c90b76a8e746dc59731e2b3696ca8c0799c22d8e5c2c461aa767169c37</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Joe Milton PHI Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Milton certainly isn’t boring. He even showed off some impressive touch at times, but the most impressive throw was a bomb that went 58 yards in the air for a score to DaVonta Smith. He nearly matched that dart with another 45-yarder to Smith in the third quarter as he lived up to the Bazooka Joe nickname. He even showed off some scrambling ability, particularly on a 15-yard scrambling into the end zone in the middle of the fourth quarter. The only real mistake was a forced throw with the Eagles down eight on the next possession, but he followed that up with a brilliant 24-yard throwing score to Makai Lemon. He made enough plays on the final drive to get the Eagles into field-goal range, and complete a three-touchdown comeback win. It was a vastly improved effort for Milton over the Week 11 contest versus the Steelers, albeit it against a significantly worse defense. Milton will likely get the start in Week 13 against the Cardinals, and offers a wide range of potential fantasy outcomes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Joe Milton</rw:player>
-      <rw:team>PHI</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Dak Prescott completed 19-of-27 passes for 291 yards and two touchdowns in the Cowboys’ 38-36, Week 12 win over the Eagles, adding 19 yards on the ground with a rushing score.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:d1ce5afa55c9f28d5f395f09726a3d6cec28d06926c555d44837ce3c13b60628</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Dak Prescott DAL Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The NFC East is something, folks. Prescott had a big day even with a couple of long runs overturned due to penalty, and some “hidden yardage” due to pass interference that put the Cowboys into scoring position. He fired a pair of touchdowns to running backs in the first half and helped Dallas build a 28-10 lead going into the half. The Cowboys would blow that lead in spectacular fashion, and Prescott took a horrific sack to set up good field position before the game-winning field goal for Philadelphia. He will try and keep the good statistical run going in Week 13 against the Seahawks in a Monday Night Football matchup.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Dak Prescott</rw:player>
-      <rw:team>DAL</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Chiefs declared RB Kenneth Walker, QB Garrett Nussmeier, CB Melvin Smith, DT Omarr Norman-Lott, T Diego Pounds, OL Jaylon Moore and DT Marcus Harris inactive for Week 13 against the Bills.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:08f382cff7cf42a3f689362fce317a970a8370b8d8d2b4a13aa6460e7515d7b7</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Kenneth Walker KC Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Walker will miss at least one more game while dealing with his groin strain, meaning Emmett Johnson should be the workhorse against the Buffalo defense. Nussmeier will be the emergency third quarterback.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Kenneth Walker</rw:player>
-      <rw:team>KC</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Dalton Kincaid (thumb/ankle) is active for Week 12 against the Chiefs.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:eac050df130389519b1a3d854cee7e6fe67e753e57dad05ef3df2f0242830818</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Dalton Kincaid BUF Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;As expected, Kincaid will play after getting in a couple of limited practices ahead of the Thanksgiving showdown with the Chiefs. He should be treated as a lower-end TE1 for the contest. The Bills inactives versus Kansas City will be CB Christian Benford, WR Skyler Bell, S Jalon Kilgore, OLB Mike Danna, OT Jude Bowry and DL Greg Gaines.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Dalton Kincaid</rw:player>
-      <rw:team>BUF</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source />
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Jahmyr Gibbs rushed 21 times for 205 yards and three touchdowns in the Lions’ Week 12 loss to the Bears, adding five receptions for 47 yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:73b60240773178f434804fd5f76c9b8dba1c15837482d742570061ee698b97c2</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jahmyr Gibbs DET Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Gibbs is the most valuable player in fantasy football, regardless of format. Since scoring twice from one yard out isn’t enough for him, Gibbs ripped off a clean 70-yard touchdown run on the Lions’ ninth drive — and that probably wasn’t his most impressive play. One drive earlier, Gibbs took a run to the right side, and multiple Bears defenders broke past the offensive line. One got a hand on him, but he changed direction and took off for a 32-yard gain down the sideline. The impending 2026 league-winner should be treated as the overall RB1 in Week 13 against the Falcons’ beatable run defense.&lt;/p&gt;</description>
-      <rw:player>Jahmyr Gibbs</rw:player>
-      <rw:team>DET</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Sam LaPorta caught 4-of-5 targets for 44 yards and one touchdown in the Lions’ Week 12 loss to the Bears.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:1c2092fc7f8ae3412257eebd14c5d1ee618beff0c1d896ea574174443ae4cc33</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Sam LaPorta DET Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Lions’ No. 1 tight end generated multiple double-digit gains today, including an 11-yard touchdown on a hitch-and-go just before halftime. He played through his ankle injury without issue after beginning the week limited in practice, notably diving to make a 17-yard catch. LaPorta is a TE1 against the Falcons next week.&lt;/p&gt;</description>
-      <rw:player>Sam LaPorta</rw:player>
-      <rw:team>DET</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Jameson Williams caught 6-of-9 targets for 68 yards in the Lions’ Week 12 loss to the Bears, adding one rush for 12 yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:551ed408821381291c63b5a94f1d34f4eb496fce374f31cd7f95e31df88567f5</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jameson Williams DET Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Lions got Williams involved on crossers, corners and screen passes today, but a few missed connections proved costly. Jared Goff targeted Williams in the end zone on the opening drive, but the pass fell incomplete. On the Lions’ fifth drive, Williams got behind the defense, but stumbled slightly, resulting in an overthrow instead of a long score. On the Lions’ 10th drive, Williams was unable to secure a third-down target at the Bears’ 25-yard line and accidentally tipped the pass to a Bears safety instead. That said, Williams deserves credit for generating a 39-yard gain on a corner route that helped set up Sam LaPorta’s touchdown just before halftime. Williams remains a volatile WR2 in Week 13 against the Jaguars.&lt;/p&gt;</description>
-      <rw:player>Jameson Williams</rw:player>
-      <rw:team>DET</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Amon-Ra St. Brown caught 7-of-10 targets for 146 yards in the Lions’ Week 12 loss to the Bears.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:cde2631efc85351bbc9dcdc6c527d0c5af07db73135f904e17ef6c065955ef8b</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Amon-Ra St. Brown DET Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;St. Brown shot out of the gates in this one, generating two explosive plays on the Lions’ opening drive. He needed a breather after being sandwiched between two Bears defenders on a deep completion on the Lions’ third drive. He played through a ribs issue a couple of weeks ago, and may reappear on the injury report with the same issue next week. Despite the hard hit, St. Brown stayed hot and continued ripping off long gains. A Bears defensive back committed pass interference against him on a target thrown to St. Brown right at the goal line. The ball fell incomplete, but the penalty setup one of Jahmyr Gibbs’ rushing touchdowns. St. Brown remains an elite WR1 against the Falcons in Week 13.&lt;/p&gt;</description>
-      <rw:player>Amon-Ra St. Brown</rw:player>
-      <rw:team>DET</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Dallas Goedert (shoulder) has been ruled out for the remainder of Week 12 against the Cowboys.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:328676aac27502687b3d4d2e40f2413c80a2018d9bd4e6b44c93ee957a6d8378</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Dallas Goedert PHI Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Goedert suffered a shoulder injury on the first drive of the game and was ruled out a quarter later. The 31-year-old will get a week-plus to get healthy for Week 13 against the Cardinals, but for now Zach Ertz and Johnny Mundt will be the uninspiring tight end options.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Philadelphia Eagles&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Dallas Goedert</rw:player>
-      <rw:team>PHI</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source>Philadelphia Eagles</rw:source>
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Jared Goff completed 25-of-36 passes for 313 yards, one touchdown and one interception in the Lions’ 35-39, Week 12 loss to the Bears, adding three rushes for 10 yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:515525d5374016d7ce36f47ae514182901b8a50741d634d4ed7e55a2803eac6a</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jared Goff DET Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Goff’s first career Thanksgiving interception was not his fault. Jameson Williams tipped the pass right into Bears S Dillon Thieneman’s hands. Goff played very well on the day, and looked unstoppable whenever he targeted Amon-Ra St. Brown. Goff nearly tacked on a second passing touchdown on a trick-play pass to OL Larry Borom in the end zone, but the pass unfortunately fell incomplete. Goff remains a locked-in QB1 next week against the Falcons.&lt;/p&gt;</description>
-      <rw:player>Jared Goff</rw:player>
-      <rw:team>DET</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Salvon Ahmed rushed three times for 50 yards in the Bears’ Week 12 win over the Lions, adding two receptions for 17 yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:f3b551ff3f149a46cfbc500418373f121dd6633e39a8509c6ebda10b68d3a769</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Salvon Ahmed CHI Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Ahmed provided the Bears with needed sparks on more than one occasion today, using his speed to initially rip off a 46-yard run on the Bears’ third drive. He later made a slick diving catch for a first down on the Bears’ 10th drive. He can be picked up in 14-team leagues at this time, though he is only a bench stash.&lt;/p&gt;</description>
-      <rw:player>Salvon Ahmed</rw:player>
-      <rw:team>CHI</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Kyle Monangai rushed eight times for 15 yards and two touchdowns in the Bears’ Week 12 win over the Lions, adding one reception for 14 yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:cd2443e48a8704afe3257b1ef99df0a61e25fcf39d7c4210350e841fc3629c89</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Kyle Monangai CHI Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Monangai ran inefficiently this week, but that did not stop him from bullying his way into the end zone for a pair of short touchdowns. The burly back may still be rounding into form after his lengthy turf toe-related absence, but he remains a featured player in the Bears’ elite offense. Monangai is an RB2/FLEX against the Jaguars next week.&lt;/p&gt;</description>
-      <rw:player>Kyle Monangai</rw:player>
-      <rw:team>CHI</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>D’Andre Swift rushed nine times for 65 yards and one touchdown in the Bears’ Week 12 win over the Lions, adding seven receptions for 97 yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:8624d49320e691cf23c38182b9bd67a6de008da8c6d00365cdce44a34c4484ac</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;D&amp;#x27;Andre Swift CHI Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Swift was extremely efficient on his touches against the Lions, which was good because the Bears got Kyle Monangai and Salvon Ahmed going in this one as well. Swift had two 30-plus-yard gains today. His first was a catch in the flats, which he took down the right sideline after juking two Lions defenders. The second was a clean touchdown run in which he faked right before cutting back to the left and outrunning the defense. He regularly operated as a needed checkdown option for Caleb Williams today. Swift is a borderline RB1/2 against the Jaguars next week.&lt;/p&gt;</description>
-      <rw:player>D'Andre Swift</rw:player>
-      <rw:team>CHI</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Caleb WIlliams told reporters that he was “fine” after undergoing X-rays following the Week 12 win over the Lions.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:ab34dac08516f3365205606985392c059640ac30f1b642dcc626a337760a2c1d</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Caleb Williams CHI Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Williams said that he thought there was just a bruise on his abdomen after taking a fall. The signal-caller will get a mini-bye before the Bears take on the Jaguars in Week 13, and should be good to go for that contest.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jason Lieser&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Caleb Williams</rw:player>
-      <rw:team>CHI</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Jason Lieser</rw:source>
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Denzel Boston (quad) was listed as a non-participant for Thursday’s practice.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:98ef3bd67aeeda6a5bdf4e6b76df6b234f39e1e27ff599b071ff315de69d9282</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Denzel Boston CLE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;That’s back-to-back missed practices for Boston. The 22-year-old still could be a go for Week 12 against the Raiders, but he’ll need to get in at least a limited session, and he doesn’t provide a ton of fantasy upside even if he does play for that matchup.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Sam Warren&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Denzel Boston</rw:player>
-      <rw:team>CLE</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Sam Warren</rw:source>
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Dallas Goedert (shoulder) is questionable to return in Week 12 against the Cowboys.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:51336efd3336cec606548ccf7470f39f76100e4096e6bd65043182dbf548fba1</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Dallas Goedert PHI Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Goedert was injured on the first drive of the game and headed to the locker room. Zack Ertz and Johnny Mundt will likely see the majority of the snaps if Goedert can’t return.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jeff McLane&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Dallas Goedert</rw:player>
-      <rw:team>PHI</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source>Jeff McLane</rw:source>
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Zay Flowers (ankle) was a full participant during Thursday’s practice.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:39f13f1b085a984ac0e50897b7c6e400101b021dacbd16934a785126aa304bef</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Zay Flowers BAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Flowers was limited Wednesday but was upgraded to a full-go a day later. He’ll be a WR2 for the showdown against the Texans in Week 12.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Baltimore Ravens&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Zay Flowers</rw:player>
-      <rw:team>BAL</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Baltimore Ravens</rw:source>
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
-    </item>
-    <item>
-      <title>Brock Bowers (ankle) was listed as a limited participant during Thursday’s practice.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:ade02da84302235a2b759e57b086c47751e718ab64cf93c0c97d021494ce0ee3</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Brock Bowers LV Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Bowers was also limited during Wednesday’s session. The team remains optimistic that their star tight end will play in Week 12 against the Browns, but fantasy managers should be prepared to turn to another option.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Sam Warren&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Rotoworld Author:&lt;/strong&gt; Christopher Crawford&lt;/p&gt;</description>
-      <rw:player>Brock Bowers</rw:player>
-      <rw:team>LV</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source>Sam Warren</rw:source>
-      <rw:author>Christopher Crawford</rw:author>
-      <rw:date>Nov 26, 2026</rw:date>
     </item>
   </channel>
 </rss>

@@ -4,7 +4,46 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 03:20:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:58:45 +0000</lastBuildDate>
+    <item>
+      <title>ESPN’s Adam Schefter reports the Jaguars have signed S Jessie Bates to a three-year, $66 million contract extension.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:442e8841c8630e6811e843e78baf39b3a03f089f928261077333bf7906611215</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jessie Bates&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The deal includes $36.25 million in guarantees, according to Schefter. Bates was acquired by the Jaguars earlier this season for a 2027 second-round pick. Now the Jaguars have locked up Bates, who turns 30 in February, for the next three seasons. His 80.5 overall PFF grade ranks sixth out of 101 safeties this year and in the past he’s been a second-team All-Pro three times.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Jessie Bates</rw:player>
+      <rw:team />
+      <rw:position />
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 5, 2026</rw:date>
+    </item>
+    <item>
+      <title>The Ringer’s Tom Pelissero reports Browns QB Deshaun Watson (knee) is expected to miss the entire 2027 season.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:3657f8ca182fdb414bd742d7f7e13fb2fc26b3d0e6c6f5312550ebdc49d67c43</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Deshaun Watson CLE Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Watson suffered a significant knee injury towards the end of the Browns’ Week 12 loss to the Raiders. The 31-year-old quarterback has already had surgery on his fractured left tibial plateau and ligament damage. Watson also tore his ACL and will have another surgery in the coming months. Pelissero had previously reported that Watson had a chance to return sometime during the 2027, but now he’s expected to miss all of next season. Watson is in the final year of his contract with the Browns and isn’t expected to return to the organization, according to Pelissero. Shedeur Sanders now has the opportunity to finish out the season as the Browns starting quarterback, though he isn’t a priority outside of super-flex leagues.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Tom Pelissero&lt;/p&gt;</description>
+      <rw:player>Deshaun Watson</rw:player>
+      <rw:team>CLE</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Tom Pelissero</rw:source>
+      <rw:author />
+      <rw:date>Dec 5, 2026</rw:date>
+    </item>
+    <item>
+      <title>The Ringer’s Tom Pelissero reports multiple NFL teams have reached out to Bill Belichick about returning to the league next year.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:980a47946d0c8b1c076f5e8390afb4e0d1c377e3ac2675c0dce6d411d8736f89</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Bill Belichick&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Belichick, who was snubbed in his first chance to make the Pro Football Hall of Fame, hasn’t coached in the NFL since 2023, when the Patriots went 4-13. Since then, he’s 10-14 over two seasons with the North Carolina Tar Heels. While Belichick will turn 75 next April, the possibility of him landing an NFL head coaching job in the next cycle is very real, according to Pelissero. Previous reports have indicated Belichick is expected to return to UNC for a third season, though there has been recent speculation that he would accept the Cowboys job if it became available. Stay tuned.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Tom Pelissero&lt;/p&gt;</description>
+      <rw:player>Bill Belichick</rw:player>
+      <rw:team />
+      <rw:position />
+      <rw:source>Tom Pelissero</rw:source>
+      <rw:author />
+      <rw:date>Dec 5, 2026</rw:date>
+    </item>
     <item>
       <title>The Athletic’s Dan Wiederer and Kevin Fishbain believe Caleb Williams and the Bears could agree to a “historic contract” in the 2027 offseason.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
@@ -6463,45 +6502,6 @@
       <rw:team>SEA</rw:team>
       <rw:position>Wide Receiver</rw:position>
       <rw:source>John P. Boyle</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Sam Darnold (quad) is not on the Seahawks’ final injury report and will play in Week 12 against the 49ers.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:41f7a3080072063b0d2ce0a9da195b5b8e0602f8680a53161eadf329d5c001be</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Sam Darnold SEA Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Seahawks’ starting quarterback will make his return for a divisional showdown against the 49ers. Darnold has been fairly banged up this year, but hopefully the time off was good for him. He is a QB2 in Week 12.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; John P. Boyle&lt;/p&gt;</description>
-      <rw:player>Sam Darnold</rw:player>
-      <rw:team>SEA</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>John P. Boyle</rw:source>
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Jackson Powers-Johnson (Achilles) will not play in Las Vegas’ Week 12 game against the Browns.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:568f1a823acbcaa0d7dac3b08c730bc8af144247c320767c5e10e6a0c4bf698c</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jackson Powers-Johnson LV Offensive Lineman&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The instant rule-out and talk of a potentially serious injury has us believing Powers-Johnson will hit IR ahead of Sunday Night Football. Caleb Rogers and Trey Zuhn have played in Powers-Johnson’s absence this year and one of them will likely start against the Browns.&lt;/p&gt;</description>
-      <rw:player>Jackson Powers-Johnson</rw:player>
-      <rw:team>LV</rw:team>
-      <rw:position>Offensive Lineman</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Nov 27, 2026</rw:date>
-    </item>
-    <item>
-      <title>Raheim Sanders (hip) is questionable for Cleveland’s Week 12 game against the Raiders.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:5a66be520d29720d2a0181698dcfa7cf796a90aae37f4fb3f2ee0c556421d195</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Raheim Sanders CLE Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Todd Monken said he’s “hoping” to activate Sanders, who has only gotten in limited practices this week. He sounds truly questionable for Sunday Night Football. If active, Sanders will cut into Dylan Sampson’s backup workload a bit.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Zac Jackson&lt;/p&gt;</description>
-      <rw:player>Raheim Sanders</rw:player>
-      <rw:team>CLE</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Zac Jackson</rw:source>
       <rw:author />
       <rw:date>Nov 27, 2026</rw:date>
     </item>

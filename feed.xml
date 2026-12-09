@@ -4,52 +4,611 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 14:17:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:52:44 +0000</lastBuildDate>
     <item>
-      <title>Seahawks signed Joe Mixon to the practice squad.</title>
+      <title>Chris Godwin (shoulder) did not practice Wednesday.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:3e8a185545a126b54acd1e132d37205f2597bbcf715c6e5417a21a72eaf662c9</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Joe Mixon SEA Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Mixon first worked out for the Seahawks earlier this season but left without a deal as his foot injury was speculatively an issue. He returned to work out for Seattle on Tuesday and seemingly passed a physical this time around, signing to the team’s practice squad. With Jadarian Price (ACL) out for the season, we could see the veteran Mixon get some reps in the backfield behind Zach Charbonnet and Emmanuel Wilson as the Seahawks make a playoff push.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
-      <rw:player>Joe Mixon</rw:player>
+      <guid isPermaLink="false">urn:sha256:979be4021e193df91de4911a3893e2548ed78daf7df24ba09babca80255fa166</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Chris Godwin TB Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Godwin suffered the shoulder injury in the first half of the Bucs’ Week 13 win over the Chargers. He managed to play through it after halftime, but it’s possible the adrenaline was enough to keep him going for two quarters but nothing more. His status for Week 14 is now up in the air. Godwin was already off the fantasy radar entirely, but any fantasy managers holding on to him should use this injury as an excuse to send him to waivers.&lt;/p&gt;</description>
+      <rw:player>Chris Godwin</rw:player>
+      <rw:team>TB</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Carnell Tate (shoulder) is practicing in full for Week 14 against the Lions.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:87505cf2a1fd6d7ca905916bd3f9028c9cfce49483c5b651721655809cb110f0</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Carnell Tate TEN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Tate certainly looked healthy last week, ripping the Commanders for 187 yards and a score. He missed time earlier in the season because of the shoulder injury but has been on fire since returning in Week 11. He is pushing for a WR1 ranking headed into a dream matchup with the Lions.&lt;/p&gt;</description>
+      <rw:player>Carnell Tate</rw:player>
+      <rw:team>TEN</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Dan Moore (bicep) did not practice Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:33fbb6e1849d31b40369ce6944b729f0fc640c665a5702e896292eaf45a74689</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Dan Moore TEN Tackle&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Titans’ left tackle missed Week 13 with the arm injury and appears to be on track for another absence. James Hudson took his place in the lineup last week. Luckily for Titans fans, they get a fairly easy matchup versus the Lions on Sunday. You never want to be without your left tackle, but there are plenty worse matchups for it to happen.&lt;/p&gt;</description>
+      <rw:player>Dan Moore</rw:player>
+      <rw:team>TEN</rw:team>
+      <rw:position>Tackle</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Maxx Crosby (back) did not practice on Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:d7a086119a59274c361e82e356ad756659afcd8eda3ae09cd231282d5a8f6d69</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Maxx Crosby LV Defensive End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Raiders coach Klint Kubiak told reporters that he expects Crosby to resume practicing tomorrow. Crosby is known for playing through injuries, so he seemingly has a decent chance of suiting up in Week 14 against the Chargers. Were he to sit out this weekend, it would make things easier on Justin Herbert.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ryan McFadden&lt;/p&gt;</description>
+      <rw:player>Maxx Crosby</rw:player>
+      <rw:team>LV</rw:team>
+      <rw:position>Defensive End</rw:position>
+      <rw:source>Ryan McFadden</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Tyrone Tracy (hamstring) was limited in Wednesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:4bd11062e4f9cf3d6ef9bdf2eee1b4259ad03ea933205208cb6300474ef8cd2b</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tyrone Tracy NYG Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Tracy is on injured reserve and is eligible to return at any time. He was back at practice last week for a handful of limited sessions. With Cam Skattebo still banged up, Tracy could return to an RB1 role if he’s cleared for action before Sunday. Facing a tough Seattle defense, he would likely slide into the RB3 fantasy ranks if he’s good to go.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jordan Raanan&lt;/p&gt;</description>
+      <rw:player>Tyrone Tracy</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Jordan Raanan</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Malik Nabers (heel) was limited in Wednesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:14035d0f4b4c1f74b744fcf16206acc529a594f3a9d73c611e8ff19016405576</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Malik Nabers NYG Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Nabers played last week despite not practicing once, so a limited session to open this week’s proceedings is actually a massive improvement. Giants head coach John Harbaugh also said after Nabers’ quiet Week 13 that they need to get Nabers the ball more. Hopefully getting healthier this week, Nabers should see plenty of targets on Sunday. A nightmare matchup with the Seahawks puts a damper on the squeaky wheel spot, but Nabers remains a low-end WR1 for Week 14.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jordan Raanan&lt;/p&gt;</description>
+      <rw:player>Malik Nabers</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Jordan Raanan</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Abdul Carter (neck) was limited in Wednesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:1c57bb1e3d7204d76f851a2655521b5de68e70292c0141bc559d6d8ace525761</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Abdul Carter NYG Outside Linebacker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Carter missed Week 13 with the neck issue. He did not practice at all leading up to the game, so his absence wasn’t much of a surprise. A limited session today puts him on track to play in Week 14 against the Seahawks. Carter has four sacks and one forced fumble this year.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jordan Raanan&lt;/p&gt;</description>
+      <rw:player>Abdul Carter</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Outside Linebacker</rw:position>
+      <rw:source>Jordan Raanan</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Brock Bowers (ankle) was limited on Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:f4cafe462f073f8b9c51fd820f6d270211689fc782821a9a2c11dd3ffd3be658</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Brock Bowers LV Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We had hoped to see Bowers practice in full today, following the team’s Week 13 bye, but Raiders coach Klint Kubiak did say he expects Bowers to play in Week 14 against the Chargers. Ideally, Bowers will resume practicing in full by the end of the week. He is an elite TE1 whenever he is active.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ryan McFadden&lt;/p&gt;</description>
+      <rw:player>Brock Bowers</rw:player>
+      <rw:team>LV</rw:team>
+      <rw:position>Tight End</rw:position>
+      <rw:source>Ryan McFadden</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Cam Skattebo (calf) did not practice Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:0217d72b305678943228bdf339fcf842accc582d5238a55d4d63eccf07715167</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Cam Skattebo NYG Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Skattebo has been unable to stay healthy in the second half of the season, most recently injuring his calf in Week 12. He sat out last week’s game and looks likely to miss another week because of the injury. Tyrone Tracy is eligible to come off IR and would likely take on lead back duties if he’s ready to return. If he isn’t, Devin Singletary will again be mired in a no-value committee.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jordan Raanan&lt;/p&gt;</description>
+      <rw:player>Cam Skattebo</rw:player>
+      <rw:team>NYG</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Jordan Raanan</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>ESPN’s Adam Schefter reports that Tyreek Hill “is suspended for the remainder of the 2026 season, including all regular season and postseason games.”</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:f1359833124cbc0b7c6dd632756ff22803efbaf214a4c3f02500b541136284a7</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tyreek Hill&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Earlier this year, Hill was found “liable for two of 10 counts related to domestic violence and awarded his estranged wife $500,000 in compensatory damages.” Hill was thought to be at risk of a suspension if he signed with a new team, so it’s unclear if today’s suspension, which was due to a Personal Conduct Policy violation, is in relation to the past ruling or a new issue. He has not yet signed with a new team. Regardless, Hill isn’t playing this season. Per Schefter, Hill can still sign with a team, but he “is ineligible to participate in any team activity until after the conclusion of the postseason, including the Super Bowl.” Another violation could result in banishment from the league.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Tyreek Hill</rw:player>
+      <rw:team />
+      <rw:position />
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Zachariah Branch (hamstring) was limited on Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:3f47488c81f26df06a198025de34d9f71843547a032dacdd8ee1db6400962ed4</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Zachariah Branch ATL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Branch made it back onto the field last week, totaling five targets and two carries. Today’s abbreviated practice is likely just maintenance. Jahan Dotson (hamstring) was also limited today. His return could hurt Branch’s mild FLEX viability in Week 14 against the Browns.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Josh Kendall&lt;/p&gt;</description>
+      <rw:player>Zachariah Branch</rw:player>
+      <rw:team>ATL</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Josh Kendall</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Kyle Pitts (foot) was limited on Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:7aab3f00c2a2d33e86e2e2af3eab0877a9cdfe2764737d3014fcf34894b6bb93</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Kyle Pitts ATL Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;This is a new injury for Pitts, and we do not know when it occurred. If he suffered it in-game on Sunday, he should be on track to play in Week 14 against the Browns. Unfortunately, Pitts’ poor play and new injury keep him in the TE2 ranks this week, if active.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Josh Kendall&lt;/p&gt;</description>
+      <rw:player>Kyle Pitts</rw:player>
+      <rw:team>ATL</rw:team>
+      <rw:position>Tight End</rw:position>
+      <rw:source>Josh Kendall</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Isiah Pacheco (back) is practicing in full for Week 14 against the Titans.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:5513c58f0f7b9ca626a193cdb1b6b2279c9557c020dcc4a0783a2cba324c53d7</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Isiah Pacheco DET Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Pacheco also practiced in full last week, but the Lions chose not to activate him ahead of Sunday’s game. Dan Campbell said earlier this week that Jahmyr Gibbs’ health will determine whether or not the team activates Pacheco. We expect Sione Vaki to get first crack at the starting job, even if Pacheco is activated.&lt;/p&gt;</description>
+      <rw:player>Isiah Pacheco</rw:player>
+      <rw:team>DET</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>DeMario Douglas (ankle) was removed from the injury report and will play in Week 14 against the Vikings.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:38d52daac62b64f42a067ccab37621847492d03cfb15b98b7501a69c4de82b44</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;DeMario Douglas NE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Douglas upgraded to full participation today after practicing in a limited capacity on Monday and Tuesday. Douglas’ performances have been erratic over the last four games, sandwiching two duds with a pair of decent outings. Given the tough matchup, he can only be viewed as a boom-bust FLEX this week.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ben Goessling&lt;/p&gt;</description>
+      <rw:player>DeMario Douglas</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Ben Goessling</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Tommy DeVito (chest) was removed from the injury report and will play in Week 14 against the Vikings.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:ba380e69d4ec1ffe3838382539eb3c517965a917d194bb1c0f408e3b7f49442a</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tommy DeVito NE Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;DeVito has played fairly well over the last two weeks, but he faces an extremely tough matchup in Week 14 against the Vikings’ elite defense. He must be viewed as a mid-to-low QB2 in this week’s Thursday Night Football game. DeVito’s play could keep one or two Patriots pass catchers in the FLEX conversation though.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ben Goessling&lt;/p&gt;</description>
+      <rw:player>Tommy DeVito</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Ben Goessling</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Seth McGowan (hamstring) was limited in Wednesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:65f88e0340f6cd8ea07b97cc9b091166ad565ea4d49c408fff082170564ef413</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Seth McGowan IND Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;McGowan injured his hamstring in Week 11 and was held out the next week. The Colts’ Week 13 bye couldn’t have come at a better time for the rookie. He was stealing a handful of touches from Jonathan Taylor every week before going down. Even if he isn’t on the fantasy radar for Week 14, it’s good to see the rookie close to a return after missing just one game.&lt;/p&gt;</description>
+      <rw:player>Seth McGowan</rw:player>
+      <rw:team>IND</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>49ers promoted Brandin Cooks to the active roster.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:5375d6f66737d64b22552e36a4befe044cc64eb0bca098e0db197ca8bba6db4b</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Brandin Cooks SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Both Mike Evans (Achilles) and Deebo Samuel (shoulder) missed practice today. Evans has been on a restricted practice plan over the last two weeks, and it has not impacted his game-day availability. This transaction could be tied to Samuel, who was unable to practice and play last week. Cooks is a low-floor FLEX if he plays this week.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Brandin Cooks</rw:player>
+      <rw:team>SF</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Myles Price (groin) will not play in Week 14 against the Patriots.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:2527a8ce5904b63d1a9e0cb54e90c0ae067e4e34a93593f6e45606b0c784fae0</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Myles Price MIN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Price will miss his second game because of the groin issue. He was unable to practice in any capacity this week. Tai Felton will operate as Minnesota’s No. 3 receiver on Thursday, though we don’t expect much fantasy production to come of it.&lt;/p&gt;</description>
+      <rw:player>Myles Price</rw:player>
+      <rw:team>MIN</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>49ers placed CJ West on injured reserve with a knee injury.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:b81841edfe0b6565d7b70f14578c8b1b28d0336f27efa8dd6bac9826f654fe2b</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;CJ West SF Defensive Tackle&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;This is West’s second injured reserve placement this season. He landed there earlier with a bone chip in his knee. This time, it’s an MCL sprain. He will be eligible to return after missing four games. The 49ers have managed defensive line losses well this season thanks to DC Raheem Morris’ scheming.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Nick Wagoner&lt;/p&gt;</description>
+      <rw:player>CJ West</rw:player>
+      <rw:team>SF</rw:team>
+      <rw:position>Defensive Tackle</rw:position>
+      <rw:source>Nick Wagoner</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Jordan Addison (thumb) was removed from the injury report and will play in Week 14 against the Patriots.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:7842642d120d5e41ef233c9ba8a0138ee6743ad4f9a1b8f3c25d6ba2e5ea194f</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jordan Addison MIN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Addison got upgraded to a full practice on Tuesday. It was his first full practice since October 22nd. Addison was on the field for less than half of the Vikings’ snaps last week. He should get close to his normal allotment of snaps this time around, putting him back in the FLEX mix for Week 14.&lt;/p&gt;</description>
+      <rw:player>Jordan Addison</rw:player>
+      <rw:team>MIN</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Carlton Davis (knee) is questionable for Week 14 against the Vikings.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:936d7f92b42aa7870046aa8c7a294730b6829cc12bf514756947143e2562677c</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Carlton Davis NE Cornerback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Christian Barmore is questionable with a knee injury of his own that sidelined him last week. Davis, meanwhile, hasn’t played in just over a month because of his knee injury. Getting one or both defenders back would be good news for a Pats defense that is about to take on a Minnesota offense that just scorched the Panthers.&lt;/p&gt;</description>
+      <rw:player>Carlton Davis</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Cornerback</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Panthers coach Dave Canales said Pat Jones (ankle) aggravated his preexisting ankle injury in Week 13 against the Vikings.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:dcef8b371745874df1fc656a865a76194fe0038ceb21448237624457a5f4e1d0</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Patrick Jones CAR Outside Linebacker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The ankle injury sidelined for the Panthers’ Week 12 game against the Buccaneers. Jones did not practice today and might miss this week’s game against the Saints. The Panthers lost Nic Scourton earlier this year, potentially leaving Jaelan Phillips as the Panthers’ lone decent pass rusher this weekend.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Joe Person&lt;/p&gt;</description>
+      <rw:player>Patrick Jones</rw:player>
+      <rw:team>CAR</rw:team>
+      <rw:position>Outside Linebacker</rw:position>
+      <rw:source>Joe Person</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Patriots coach Mike Vrabel said Drake Maye (fibula) is “quite a ways away” from returning.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:84f70e6d36bd44355b81e5f746aaef238b6f1e636004bb16ec0dc9f0e9313a39</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Drake Maye NE Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Pats didn’t place Maye on injured reserve when he went down with a fractured fibula, but he’s nowhere near returning to the lineup. He’s out for Week 14 and we’d be surprised if he plays again in the regular season. The hope will be that the Pats can make the playoffs without him and get him back for the Wild Card Round. Even that is far from a certainty. Tommy DeVito will remain under center for the foreseeable future.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Chad Graff&lt;/p&gt;</description>
+      <rw:player>Drake Maye</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Chad Graff</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Trey Hendrickson (elbow) did not practice Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:0678951f858cbaaaaf606293fbbd3b214dbde9fd9aa419c3659718dd22dbd3be</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Trey Hendrickson BAL Outside Linebacker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Hendrickson told reporters the Ravens are “trying to manage” the injury. It sounds like his status for Week 14 is very much in doubt. Hendrickson has just three sacks in 10 games. His 36 pressures rank 22nd among all EDGE defenders this year.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jamison Hensley&lt;/p&gt;</description>
+      <rw:player>Trey Hendrickson</rw:player>
+      <rw:team>BAL</rw:team>
+      <rw:position>Outside Linebacker</rw:position>
+      <rw:source>Jamison Hensley</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Rashod Bateman (illness) did not practice Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:987ea8c9a2fac05421b62513bd9704454fedc7f949ec95b66c8fc448e8a43ad4</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Rashod Bateman BAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Players tend to play through illnesses, especially when they crop up this early in the week. We’ll assume the same for Bateman until further notice. Bateman has made the occasional splash play this year, but he’s too inconsistent for fantasy managers to rely on, even in the deepest of leagues.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jamison Hensley&lt;/p&gt;</description>
+      <rw:player>Rashod Bateman</rw:player>
+      <rw:team>BAL</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Jamison Hensley</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Darren Waller (knee) did not practice Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:9f2f5d607e643cb7b03c35887092fe89e0078e3a692c798b42a9e63ea9462a86</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Darren Waller CAR Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Waller missed last Wednesday’s practice with the same knee injury and was cleared from the injury report entirely on Friday. We’re expecting a similar runout this week. Coming off his fifth touchdown of the year, Waller has worked his way into the TE2 ranks ahead of his Week 14 date with the Saints.&lt;/p&gt;</description>
+      <rw:player>Darren Waller</rw:player>
+      <rw:team>CAR</rw:team>
+      <rw:position>Tight End</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Deebo Samuel (shoulder) did not practice on Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:e2d8bf71d0816e3672f9b378f8e1d2e47446fd49288a98fdf8e5cf0b08ae3eb8</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Deebo Samuel SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Samuel didn’t practice at all last week before being ruled out for Week 13’s game on Friday. He has a chance to get back on the practice field over the next two days, but fantasy managers should consider him unlikely to play in Week 14 as of right now. Keenan Allen stepped up with Samuel out on Sunday, racking up seven catches for 99 yards and a touchdown. He would be in line for another WR2 outing if Samuel remains out versus the Rams this week.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Deebo Samuel</rw:player>
+      <rw:team>SF</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Danielle Hunter (hamstring) returned to practice Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:505ae8e08b72b6069697add8feca1df38d9ebd38d59e3cfecf94f1747457e367</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Danielle Hunter HOU Defensive End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Hunter has missed the past month with the hamstring issue. Even a limited practice today is a big step in the right direction. He had four sacks in eight games before going down with the injury. His return would be a huge win for a Houston defense that has struggled this year and currently has them barely in the playoff hunt.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jonathan M Alexander&lt;/p&gt;</description>
+      <rw:player>Danielle Hunter</rw:player>
+      <rw:team>HOU</rw:team>
+      <rw:position>Defensive End</rw:position>
+      <rw:source>Jonathan M Alexander</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Tank Dell (shoulder) was not seen practicing on Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:9b615a14d4e0e36adc94bb5650781ef1e9de65c2ac3d3eeb2018d4d1d9f22d4a</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tank Dell HOU Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Dell will likely be listed as a non-participant on today’s injury report. The diminutive wide receiver has dealt with this shoulder issue for multiple weeks. He aggravated it during pre-game warm-ups on Sunday and missed snaps because of it. If he returns to practice on Thursday or Friday, he will likely be a WR4 for the Texans’ Week 14 game against the Commanders.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Aaron Wilson&lt;/p&gt;</description>
+      <rw:player>Tank Dell</rw:player>
+      <rw:team>HOU</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Aaron Wilson</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Falcons signed S Sydney Brown to a two-year, $10.2 million contract extension.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:8f1920fb7b5bd33391b61b26a83737c52d513d412525e6f7b617b04c46348e51</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Sydney Brown ATL Defensive Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Falcons acquired Brown from Philly for a handful of pick swaps in the offseason. He has one pass breakup and one forced fumble this year while playing a mix of defense and special teams. Brown is fifth on the Falcons in special teams snaps and second in special teams tackles.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ian Rapoport&lt;/p&gt;</description>
+      <rw:player>Sydney Brown</rw:player>
+      <rw:team>ATL</rw:team>
+      <rw:position>Defensive Back</rw:position>
+      <rw:source>Ian Rapoport</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Malik Willis (groin) returned to practice Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:09765de70c431e7015179f93d8b8309f31a34c79e00a49a1200f9dbeaf977923</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Malik Willis MIA Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;It’s presumably a limited session for his first practice back. This was expected after the team opened his 21-day practice window on Monday. He now has three weeks to be officially activated from injured reserve. Dolphins coach Jeff Hafley was non-committal when asked on Monday if Willis would play in Week 14. We’ll get a better idea about his availability later this week. Healthy or not, Willis isn’t a good fantasy bet for Week 14. He was averaging a measly 13.1 fantasy points per game before going down with the groin injury.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Joe Schad&lt;/p&gt;</description>
+      <rw:player>Malik Willis</rw:player>
+      <rw:team>MIA</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Joe Schad</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Commanders head coach Dan Quinn said Antonio Williams (knee) will not play in Week 14 against the Texans.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:47b1882d5b795d98c62a3bfbfc114f2595cf4ee2c8a0ce690432b282bc5af8d7</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Antonio Williams WAS Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;This is largely a formality as Williams is expected to miss multiple weeks after undergoing meniscus surgery. The good news is that Quinn said the team is optimistic about how he has approached rehab. They don’t plan to place him on IR at this time. Even with the light left on for him to play again this year, Williams is a hard stash in most fantasy formats. Fantasy managers can likely find better ways to use that last roster spot. For now, Stefon Diggs will operate as the team’s No. 1 receiver, with Brandon Aiyuk potentially stepping into the No. 2 role this week.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Zach Selby&lt;/p&gt;</description>
+      <rw:player>Antonio Williams</rw:player>
+      <rw:team>WAS</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Zach Selby</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Ollie Gordon (ankle) did not practice Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:76a1a17151e338b0ab600e7ba41eb8401455cd37679a04f1e1afe7cb20b36117</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Ollie Gordon MIA Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Dolphins coach Jeff Hafley simply called Gordon “sore” after Week 13’s loss to the Broncos. Gordon suffered the ankle injury early in the contest and played through it for a while before sitting out the entire second half. The team, however, never gave him an injury status despite Gordon functionally leaving the game. It sounds like he at least has a shot to play this week, but fantasy managers should have a backup plan in place. Jaylen Wright would be the next man up if Gordon can’t go, with Kaytron Allen likely pitching in for a few touches as well.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Marcel Louis-Jacques&lt;/p&gt;</description>
+      <rw:player>Ollie Gordon</rw:player>
+      <rw:team>MIA</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Marcel Louis-Jacques</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Joe Burrow (ankle) is practicing in full for Week 14 against the Chiefs.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:33705d2cb3d6578c5d02431b6ab1dbc876a88a253a495462a5d4ca297945952e</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Joe Burrow CIN Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Burrow played through his questionable tag last week and never seemed at much risk of missing Sunday’s game. He was, however, battered on five sacks in a blowout loss to the Browns. The good news is that the rough day didn’t have any effect on his injured ankle. A full practice today means he is good to go for Week 14 against the Chiefs. Burrow should get back to his QB1 ways in a fun game versus Kansas City.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jay Morrison&lt;/p&gt;</description>
+      <rw:player>Joe Burrow</rw:player>
+      <rw:team>CIN</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Jay Morrison</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Tee Higgins (hamstring) was limited in Wednesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:3a05cd9a95cc3f3863301564e857c10bb089e0d71c86a59dc4d4365496c5a0b4</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tee Higgins CIN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Higgins was a surprise inactive on Sunday, arguably for the second week in a row. He is reportedly set to return in Week 14, but we can’t take anything for granted after last week’s curveball. Higgins may need to get up to a full practice by Friday to be cleared for action. If he is good to go for Sunday’s game, he’ll be back on the WR1/2 border for a potential shootout with Kansas City.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jay Morrison&lt;/p&gt;</description>
+      <rw:player>Tee Higgins</rw:player>
+      <rw:team>CIN</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Jay Morrison</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Seahawks placed Jadarian Price (ACL) on injured reserve.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:841aa0ce7564ad7c765c4bdf2014c6895571d8517743b416164f8bc274ba189f</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jadarian Price SEA Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The move officially ends Price’s rookie season. The oft-injured Price ends the season with one touchdown and 235 yards while averaging 3.7 yards per carry on his 64 attempts. He had the second lowest EPA per rushing attempt among running backs who had at least 60 carries on the season. Zach Charbonnet will continue dominating touches in the Seattle backfield.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Jadarian Price</rw:player>
       <rw:team>SEA</rw:team>
       <rw:position>Running Back</rw:position>
       <rw:source>Adam Schefter</rw:source>
       <rw:author />
-      <rw:date>Dec 8, 2026</rw:date>
+      <rw:date>Dec 9, 2026</rw:date>
     </item>
     <item>
-      <title>DeMario Douglas (ankle) was limited in Tuesday’s practice.</title>
+      <title>Jayden Daniels (ankle) was limited at practice Wednesday.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:31931162f5882baa969c8d5194e4bab571b5ad7f23de761503647125c6698c07</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;DeMario Douglas NE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Douglas was listed as limited for the second straight day to open Week 14. He is still trending to play against the Vikings, though his usage is volatile week-to-week as a function of the Patriots’ offensive tendencies.&lt;/p&gt;</description>
-      <rw:player>DeMario Douglas</rw:player>
-      <rw:team>NE</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 8, 2026</rw:date>
-    </item>
-    <item>
-      <title>Tommy DeVito (chest) was a full participant in Tuesday’s practice.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:18732e47229cf579447478d102f74f949f0b1a377122a4ce3a8ef86234d5fe2a</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Tommy DeVito NE Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;DeVito is coming off back-to-back victories while keeping the Patriots in the playoff race. He now appears to be dealing with a chest injury, though he was still listed as a full participant in Tuesday’s practice. DeVito is not likely to miss Thursday’s game against the Vikings, but the new injury is one to monitor; he is in the low-end fantasy QB2 ranks for a Week 14 showdown against a tough Vikings defense.&lt;/p&gt;</description>
-      <rw:player>Tommy DeVito</rw:player>
-      <rw:team>NE</rw:team>
+      <guid isPermaLink="false">urn:sha256:84f6f2b2d7115979e0bc84d2462e8cddc6ed70c8cf90b5e7caf15222af51f380</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jayden Daniels WAS Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Commanders head coach Dan Quinn said he hopes Daniels, who missed most of last week’s loss to the Titans with an in-game ankle injury, would practice in a full capacity later in the week. Daniels would be in line to start for Washington this week against the Texans if he’s able to practice in full by Friday. Marcus Mariota would get the start in Week 14 if Daniels sits out with the ankle issue.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Nicki Jhabvala&lt;/p&gt;</description>
+      <rw:player>Jayden Daniels</rw:player>
+      <rw:team>WAS</rw:team>
       <rw:position>Quarterback</rw:position>
-      <rw:source />
+      <rw:source>Nicki Jhabvala</rw:source>
       <rw:author />
-      <rw:date>Dec 8, 2026</rw:date>
+      <rw:date>Dec 9, 2026</rw:date>
     </item>
     <item>
-      <title>ESPN’s Todd Archer reports CeeDee Lamb sustained an ankle injury in Week 13 but it should not be an issue for Week 15 against the Rams.</title>
+      <title>Commanders head coach Dan Quinn said Brandon Aiyuk would get more practice reps this week.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:88be5b2567b55eadd2cfe379c1f9c336a1e870154f4abab88be39f2d6596ba52</guid>
+      <guid isPermaLink="false">urn:sha256:b0a6b0f0b2a05b6bc01350b05d968b6982f7c6c1863deedaf0fead4d0489b0ef</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Brandon Aiyuk WAS Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Aiyuk has a real chance to suit up this week against the Texans if he sees increased practice involvement, though he would likely play a part-time role as Stefon Diggs, Treylon Burks, and Dyami Brown operate as the Commanders’ top three wideouts. Aiyuk can be rostered in deeper formats in case he emerges as a part of the Washington offense over the next few weeks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ben Standig&lt;/p&gt;</description>
+      <rw:player>Brandon Aiyuk</rw:player>
+      <rw:team>WAS</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Ben Standig</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Jahmyr Gibbs (ankle) did not participate in the Lions’ Wednesday walkthrough.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:ac56cd3811640ee6b7ba002489b4687b6077fc54f7162df57e8f25fbd3cc482a</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jahmyr Gibbs DET Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lions head coach Dan Campbell said Gibbs, who sustained an ankle injury in Week 13, felt better than he did earlier in the week but would sit out during the team’s walkthrough. If Gibbs can’t log at least a limited practice on Thursday or Friday, he could sit out Detroit’s Week 14 game against the Titans. Sione Vaki would likely operate as the team’s lead back in that case, with Isiah Pacheco mixing in as well. The Titans since Week 8 have allowed the NFL’s sixth highest fantasy points per touch to opposing running backs.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Detroit Lions&lt;/p&gt;</description>
+      <rw:player>Jahmyr Gibbs</rw:player>
+      <rw:team>DET</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Detroit Lions</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Texans activated Jawhar Jordan to the team’s practice squad.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:db1a9b51099d91d9008e804cdbc43d1d3276806553af65b90ed8b4ae6c447773</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jawhar Jordan HOU Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Jordan has been on IR since late October. His return to the team comes as the Texans place David Montgomery (foot) on injured reserve. Jordan, if he’s active for game days, would likely play behind Woody Marks and Emari Demercado. Jordan has six rushes for 43 yards and a touchdown on the season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Aaron Wilson&lt;/p&gt;</description>
+      <rw:player>Jawhar Jordan</rw:player>
+      <rw:team>HOU</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Aaron Wilson</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Andy Dalton will start for the Falcons in Week 14 against the Browns.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:3bb69a5acb51316e7f05b792a08342342cf43de2c3db2b22017da96601170450</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Andy Dalton ATL Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The team placed Michael Penix (shoulder) on injured reserve, meaning he’ll miss at least the next four games. Dalton will, for now, function as the Falcons’ starter after coming in for Penix last week against Detroit and throwing for 253 yards, one touchdown, and two interceptions. Dalton in Week 13 ranked 21st among all QBs in accuracy and 26th in adjusted yards per attempt. He’ll be a decent superflex option against the Browns. Daniel Jones, meanwhile, could take over for Dalton if he struggles in the next couple weeks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Atlanta Falcons&lt;/p&gt;</description>
+      <rw:player>Andy Dalton</rw:player>
+      <rw:team>ATL</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Atlanta Falcons</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Quinshon Judkins (concussion) did not practice Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:994abe2fb553f68fb086dd3f72c7428eaa93b56338b69600e7a524bf85b77d95</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Quinshon Judkins CLE Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Judkins will look to work his way through the league’s concussion protocol over the next few days ahead of Cleveland’s Week 14 game against the Falcons. If he can’t suit up, Dylan Sampson — who has been far more efficient than Judkins of late — would be a top-24 option against Atlanta. Sampson, who had 31 total yards and a touchdown last week against the Bengals, should be rostered in all formats.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Daniel Oyefusi&lt;/p&gt;</description>
+      <rw:player>Quinshon Judkins</rw:player>
+      <rw:team>CLE</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Daniel Oyefusi</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Texans placed David Montgomery (foot) on injured reserve.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:d8ceb4cd0acd56f3f78d94e1c217425108e1b89e45284b8bfa9045a5090ec4bb</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;David Montgomery HOU Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;ESPN’s Adam Schefter later confirmed that it’s a season-ending injury for Montgomery. That leaves Woody Marks as Houston’s lead back for the remainder of the regular season. Emari Demercado could mix in as the team’s RB2 in the coming weeks. Montgomery managed 290 yards and two touchdowns on 98 rushing attempts over eight games, averaging 2.96 yards per attempt. He ranked 51st out of 55 qualifying running backs in EPA per rush, while Marks ranked 36th. Montgomery, 29, is signed through the 2027 season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jonathan M. Alexander&lt;/p&gt;</description>
+      <rw:player>David Montgomery</rw:player>
+      <rw:team>HOU</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Jonathan M. Alexander</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>Falcons placed Michael Penix (shoulder) on injured reserve.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:9e320171af2fd5e37ad59cb6e998fb76df383a2d269d3e6f20d517ad256c9580</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Michael Penix ATL Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;ESPN’s Adam Schefter said there remained “a chance Penix could return [in Week 18], but the Falcons don’t want him to re-injure or make it worse, so his season could well be over.” Head coach Kevin Stefanski, meanwhile, indicated Penix could be back for the Falcons’ Week 18 matchup against the Saints. Penix picked up the injury early in the Falcons’ Week 13 loss to the Lions. He was seen later in the game with his throwing arm in a sling. Penix, 26, who entered the season coming off a torn ACL in 2025, had a disastrous campaign from start to finish — one that leaves his NFL future in question. Penix ranked 35th out of 43 qualifying QBs in accuracy, 26th in adjusted yards per attempt, and 36th in EPA per pass attempt, below the likes of Kyler Murray and Malik Willis. Next season will be the last of his rookie contract with Atlanta. Andy Dalton will take over as Atlanta’s starter for now.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Michael Penix</rw:player>
+      <rw:team>ATL</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>ESPN’s Adam Schefter said Bill Belichick would “make sense” as the next Cowboys head coach.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:fd84fbf4266bfec6e67ec7a67c2853382519ec34b2f3723d1856355e833754e5</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Bill Belichick&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;“The name Bill Belichick would make a lot of sense,” Schefter said when asked by ESPN’s Kevin Clark about potential changes for the Cowboys ahead of the 2027 season. “The name Sean McDermott would make a lot of sense. There are more names I could throw out there.” Several NFL teams are reportedly interested in talking to Belichick about returning to the league in 2027. That could include Dallas, which is on its way to another lost season. “I would think it will be really important to [Jerry Jones] to get this right,” Schefter said. Belichick was 29-38 in his final four years as Patriots head coach before taking the head coaching job at the University of North Carolina, where he has gone 10-14 over the past two seasons.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Kevin Clark&lt;/p&gt;</description>
+      <rw:player>Bill Belichick</rw:player>
+      <rw:team />
+      <rw:position />
+      <rw:source>Kevin Clark</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>The Athletic’s Dan Wiederer reports Caleb Williams will play through his finger injury for the rest of the season.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:eddf18ef453edd7ac2235663b1932ebbb2dc6e4c47b6b3ca7bb8a52619ece094</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Caleb Williams CHI Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Williams sustained the injury to his right middle finger in the Bears’ Thanksgiving win over the Lions. He played through it in Week 13 against the Jaguars, throwing for 243 yards and two touchdowns. Williams, according to Wiederer, “has no pain, full feeling and few if any limitations. The concern remains minimal for now.” Wiederer said Williams has “mallet finger, a condition characterized by tendon damage and including difficulties straightening the finger.” “I’ll just have to deal with it,” Williams said after the team’s win over Jacksonville. Hopefully the finger issue won’t affect the QB’s accuracy. After struggling with accuracy over this first two NFL seasons, Williams ranks fifth in completion rate over expected in 2026.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Athletic&lt;/p&gt;</description>
+      <rw:player>Caleb Williams</rw:player>
+      <rw:team>CHI</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>The Athletic</rw:source>
+      <rw:author />
+      <rw:date>Dec 9, 2026</rw:date>
+    </item>
+    <item>
+      <title>ESPN’s Todd Archer reports CeeDee Lamb sustained an ankle injury in Week 13, but it should not be an issue for Week 15 against the Rams.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:3e57bd2c1bf97a14ace5181c934acfb9e296dbf3439b221496c5df7684276830</guid>
       <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;CeeDee Lamb DAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lamb and Javonte Williams both sustained ankle injuries coming out of the Cowboys’ Week 13 loss to the Seahawks. The Cowboys have a Week 14 bye but Archer adds that head coach Brian Schottenheimer indicated neither player is a concern to miss Week 15 against the Rams. With the ankle issue seemingly miniscule, Lamb remains in the fantasy WR1 ranks the rest of the season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Todd Archer&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;CeeDee Lamb DAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lamb and Javonte Williams both sustained ankle injuries coming out of Dallas’ Week 13 loss to the Seahawks. The Cowboys have a Week 14 bye, but Archer adds that head coach Brian Schottenheimer indicated neither player is a concern to miss Week 15 against the Rams. With the ankle issue seemingly minuscule, Lamb remains in the fantasy WR1 ranks the rest of the season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Todd Archer&lt;/p&gt;</description>
       <rw:player>CeeDee Lamb</rw:player>
       <rw:team>DAL</rw:team>
       <rw:position>Wide Receiver</rw:position>
@@ -171,6 +730,58 @@
       <rw:team>MIA</rw:team>
       <rw:position>Cornerback</rw:position>
       <rw:source>Barry Jackson</rw:source>
+      <rw:author />
+      <rw:date>Dec 8, 2026</rw:date>
+    </item>
+    <item>
+      <title>Seahawks signed Joe Mixon to the practice squad.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:3e8a185545a126b54acd1e132d37205f2597bbcf715c6e5417a21a72eaf662c9</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Joe Mixon SEA Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Mixon first worked out for the Seahawks earlier this season but left without a deal as his foot injury was speculatively an issue. He returned to work out for Seattle on Tuesday and seemingly passed a physical this time around, signing to the team’s practice squad. With Jadarian Price (ACL) out for the season, we could see the veteran Mixon get some reps in the backfield behind Zach Charbonnet and Emmanuel Wilson as the Seahawks make a playoff push.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Joe Mixon</rw:player>
+      <rw:team>SEA</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 8, 2026</rw:date>
+    </item>
+    <item>
+      <title>DeMario Douglas (ankle) was limited in Tuesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:31931162f5882baa969c8d5194e4bab571b5ad7f23de761503647125c6698c07</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;DeMario Douglas NE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Douglas was listed as limited for the second straight day to open Week 14. He is still trending to play against the Vikings, though his usage is volatile week-to-week as a function of the Patriots’ offensive tendencies.&lt;/p&gt;</description>
+      <rw:player>DeMario Douglas</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 8, 2026</rw:date>
+    </item>
+    <item>
+      <title>Tommy DeVito (chest) was a full participant in Tuesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:18732e47229cf579447478d102f74f949f0b1a377122a4ce3a8ef86234d5fe2a</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tommy DeVito NE Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;DeVito is coming off back-to-back victories while keeping the Patriots in the playoff race. He now appears to be dealing with a chest injury, though he was still listed as a full participant in Tuesday’s practice. DeVito is not likely to miss Thursday’s game against the Vikings, but the new injury is one to monitor; he is in the low-end fantasy QB2 ranks for a Week 14 showdown against a tough Vikings defense.&lt;/p&gt;</description>
+      <rw:player>Tommy DeVito</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 8, 2026</rw:date>
+    </item>
+    <item>
+      <title>ESPN’s Todd Archer reports CeeDee Lamb sustained an ankle injury in Week 13 but it should not be an issue for Week 15 against the Rams.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:88be5b2567b55eadd2cfe379c1f9c336a1e870154f4abab88be39f2d6596ba52</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;CeeDee Lamb DAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lamb and Javonte Williams both sustained ankle injuries coming out of the Cowboys’ Week 13 loss to the Seahawks. The Cowboys have a Week 14 bye but Archer adds that head coach Brian Schottenheimer indicated neither player is a concern to miss Week 15 against the Rams. With the ankle issue seemingly miniscule, Lamb remains in the fantasy WR1 ranks the rest of the season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Todd Archer&lt;/p&gt;</description>
+      <rw:player>CeeDee Lamb</rw:player>
+      <rw:team>DAL</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Todd Archer</rw:source>
       <rw:author />
       <rw:date>Dec 8, 2026</rw:date>
     </item>
@@ -5893,617 +6504,6 @@
       <rw:source>Mike Reiss</rw:source>
       <rw:author />
       <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Dalton Kincaid (thumb/ankle) was limited in Wednesday’s practice.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:a9938e6609da5b9200513e25ae1aa0c0068617ad72b603c3ee61dd122270bf3b</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Dalton Kincaid BUF Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Kincaid played through the pair of injuries last week after missing one game. He will likely be on the injury report for a few more weeks as the Bills manage his practice reps. Kincaid will get another week in the TE1 ranks after a downpour on Thanksgiving night limited him to two catches for 13 yards in Week 12.&lt;/p&gt;</description>
-      <rw:player>Dalton Kincaid</rw:player>
-      <rw:team>BUF</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Giants claimed EDGE Von Miller off waivers from the Cowboys.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:f8fe3018f97f1c81b7b9ae9bef8e3846d1f5fa9df45577de648d59a7994e4568</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Von Miller NYG Outside Linebacker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Miller posted one of his best seasons of the 2020s last year in Washington with nine sacks across a healthy 17 games. He was a non-factor in Dallas, logging one sack before being waived earlier this week. He will be a depth option for a Giants team that is currently leading the NFC East race.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Tom Pelissero&lt;/p&gt;</description>
-      <rw:player>Von Miller</rw:player>
-      <rw:team>NYG</rw:team>
-      <rw:position>Outside Linebacker</rw:position>
-      <rw:source>Tom Pelissero</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Josh Jacobs (finger) was limited in Wednesday’s practice.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:f6a73df8a12de3028b1769d0dc900dfa32e787d4f3b89fcd0feba170967f13aa</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Josh Jacobs GB Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Jacobs is expected to play this week, but Packers coach Matt LaFleur said Thursday’s padded practice will give the team more info. Jacobs was also limited in practice last week before being held out of Wednesday’s game. If he does return, Jacobs will probably be wearing a rather cumbersome club to protect his injured finger. That could cost him some touches, particularly in the passing game, making him a more risky RB2 bet than usual.&lt;/p&gt;</description>
-      <rw:player>Josh Jacobs</rw:player>
-      <rw:team>GB</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Matthew Golden (ankle) was limited in Wednesay’s practice.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:985aa00a49a01b3ce388cdf171ca7a74d61c47f05fe37d8fbff760be38081032</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Matthew Golden GB Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Packers head coach Matt LaFleur told reporters on Monday that he isn’t concerned about Golden’s ankle injury. A limited session today all but confirms that. Golden should be good to go by the time we get Green Bay’s final injury report on Friday. Barring a setback, he will be somewhere on the WR1/2 border for the Week 13 fantasy ranks.&lt;/p&gt;</description>
-      <rw:player>Matthew Golden</rw:player>
-      <rw:team>GB</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Broncos designated RJ Harvey (knee) to return from injured reserve.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:3e1881081f4eb0db7084a8bea9ed9fcca2c794c9750da1c08c380440e400a9a8</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;RJ Harvey DEN Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Broncos now have 21 days to officially bring him off injured reserve, but it sounds like they won’t need long. Broncos beat Mike Klis says he is expected to play in Week 13, provided all goes well in practice. With J.K. Dobbins’ release in the works, Harvey will immediately return to the No. 2 gig in the Denver backfield. Even a change-of-pace role behind Jonah Coleman will be enough to get Harvey on the RB4 radar this week.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Mike Klis&lt;/p&gt;</description>
-      <rw:player>RJ Harvey</rw:player>
-      <rw:team>DEN</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Mike Klis</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Abdul Carter (neck) did not practice on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:bcf69cd11cf64e7854da566d6a743bfbfd4a670a58153002ebe15c1c70f26072</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Abdul Carter NYG Outside Linebacker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Carter has already played through groin and calf injuries, plus an illness, this season. Giants coach John Harbaugh made limited comments on this week’s injuries, but expressed mild optimism about Carter’s availability for this week.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Dan Salomone&lt;/p&gt;</description>
-      <rw:player>Abdul Carter</rw:player>
-      <rw:team>NYG</rw:team>
-      <rw:position>Outside Linebacker</rw:position>
-      <rw:source>Dan Salomone</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Mason Graham (shoulder) did not practice Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:c5f1bd4085797d089bf81f5611809f0797010d366213e3e802d4fa5754e5693d</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Mason Graham CLE Defensive Tackle&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The second-year defensive tackle has four sacks and 11 TFLs across nine games this season. Pro Football Focus has charted him with 18 run stops. Losing Graham would be a notable blow to the Browns’ front-seven as they prepare to take on the Bengals. We will get more info on Graham’s injury via the Browns’ next two injury reports.&lt;/p&gt;</description>
-      <rw:player>Mason Graham</rw:player>
-      <rw:team>CLE</rw:team>
-      <rw:position>Defensive Tackle</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Cam Skattebo (calf) did not practice on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:f146e72d2a61b747a93a2e05fd922f09d038c1d9b1fd2388f4614bc07d6efe4e</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Cam Skattebo NYG Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Skattebo is currently in the questionable column, having suffered a calf injury in the Giants’ Week 12 win over the Colts. With Tyrone Tracy (hamstring) potentially returning, Skattebo could lose a few touches even if he is active. Hopefully, Skattebo is good to go this weekend.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Dan Salomone&lt;/p&gt;</description>
-      <rw:player>Cam Skattebo</rw:player>
-      <rw:team>NYG</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Dan Salomone</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Malik Nabers (heel) did not practice on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:911f06a1177ecc7c01832095aa5dd983c904b3d86c4d37516ce2d393e6a5010f</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Malik Nabers NYG Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Giants coach John Harbaugh declined to share specifics on Nabers’ injury, saying only that the star wide receiver will “probably” play in Week 13 against the 49ers. Hopefully, this is only something like a contusion, and not an Achilles tendon issue. This is worth watching closely. Rookie WR Malachi Fields and TE Isaiah Likely would benefit if Nabers sits.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Connor Hughes&lt;/p&gt;</description>
-      <rw:player>Malik Nabers</rw:player>
-      <rw:team>NYG</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Connor Hughes</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Jerry Jeudy (hip) was limited in Wednesday’s practice.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:40cd99968ea10ccd6b6fe2cb383b9df72f8d25c481e0ad4415a00d67a228bf76</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jerry Jeudy CLE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Jeudy has taken a backseat to the Browns’ younger pass-catchers this year, but he stepped up in Week 12 with Denzel Boston sidelined. He turned eight targets into 70 yards and a touchdown. The limited session today is likely maintenance. With Boston unlikely to play this week, Jeudy is in line for a WR4 ranking for Week 13.&lt;/p&gt;</description>
-      <rw:player>Jerry Jeudy</rw:player>
-      <rw:team>CLE</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>KC Concepcion (hamstring) was limited in Wednesday’s practice.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:40a0ce1940afc7ee68bf196b45e2c82c9e6d9992ca70b80b911d0ad77c5bcc27</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;KC Concepcion KC Concepcion (hamstring) was limited in Wednesday’s practice.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Concepcion was on the injury report earlier this year with calf and quad issues, though that was over a month ago. A limited session today isn’t cause for much concern. Barring a setback, he should be good to go for Week 13 against the Bengals. With Denzel Boston likely out again this week, Concepcion is pushing for a WR2 ranking.&lt;/p&gt;</description>
-      <rw:player>KC Concepcion</rw:player>
-      <rw:team>KC</rw:team>
-      <rw:position>Concepcion (hamstring) was limited in Wednesday’s practice.</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Carnell Tate (shoulder/neck) was limited on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:c06a75d62ff45d79c97a64c9426d63abf9ed3818d21470d62a08e416ae03a51b</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Carnell Tate TEN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Tate has rehabbed the shoulder issue for multiple weeks, but the neck injury is new. Fortunately, his early-week participation puts him on track to play in Week 13 against the Commanders. Assuming he did not suffer this injury today, he should be good to go for borderline WR1/2 duties this week.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jim Wyatt&lt;/p&gt;</description>
-      <rw:player>Carnell Tate</rw:player>
-      <rw:team>TEN</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Jim Wyatt</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Juwan Johnson (wrist/hamstring) returned to practice Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:551d502f005ba1f597d685a1551536bdc690f7804cd27d76bdb90b5832543c29</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Juwan Johnson NO Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Johnson missed last week’s game with the pair of injuries. Even a limited session today puts him on track to return for Week 13. Johnson hasn’t topped 40 yards in a game since Week 4. He has four touchdowns this year and three came in the first three weeks. Healthy or not, he isn’t in the TE2 mix for Week 13.&lt;/p&gt;</description>
-      <rw:player>Juwan Johnson</rw:player>
-      <rw:team>NO</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Austin Ekeler (knee/ankle) was limited on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:a99a0723ca482ffab175e8b39880271b7acc9af5b28bd9edf39efdfb2eedeefa</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Austin Ekeler WAS Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Ekeler handled primary backup duties in Week 12 against the Cardinals, logging eight touches along the way. He is on track to play, though any reduction in his workload would completely remove him from PPR FLEX consideration.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Washington Commanders&lt;/p&gt;</description>
-      <rw:player>Austin Ekeler</rw:player>
-      <rw:team>WAS</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Washington Commanders</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Treylon Burks (hip/foot) was limited on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:94141f09bb29c11f792cdca72f00da3c3d9e1a73b955cf6be8ba9ac379401ce5</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Treylon Burks WAS Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Burks, the Commanders’ field stretcher, is theoretically on track to play in Week 13 against the Titans in an expanded role. Antonio Williams (knee) is sidelined for multiple weeks after undergoing surgery. Burks will likely take a backseat to Stefon Diggs and Chig Okonkwo (neck), though if he hauls in a deep pass or two, he could return FLEX value.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Washington Commanders&lt;/p&gt;</description>
-      <rw:player>Treylon Burks</rw:player>
-      <rw:team>WAS</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Washington Commanders</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Brenton Strange (concussion) did not practice Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:9d93a68d063cea15a06d01a0bc783ecb493d99a39caeca1cb0a8ee7ec407c745</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Brenton Strange&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Strange suffered the head injury in Week 12 and did not return. He will likely need a week to make it through the league’s concussion protocol. If Strange can’t go on Sunday, rookie Nate Boerkircher and Tanner Koziol will likely split his duties versus Chicago. Even as more of a blocking tight end, Boerkircher’s touchdown upside would give him the rankings advantage.&lt;/p&gt;</description>
-      <rw:player>Brenton Strange</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Chig Okonkwo (neck) is practicing in full for Week 13 against the Titans.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:ce871dbb84eb664eb9e510588781ca167c49c93b40a2793eebf9fa97101f3302</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Chig Okonkwo WAS Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Okonkwo is set to play through his neck issue this week, operating as the Commanders’ No. 2 pass catcher. He is not an elite player, but his role and matchup put him in the TE1 tier. Luke McCaffrey (neck) is sidelined.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Washington Commanders&lt;/p&gt;</description>
-      <rw:player>Chig Okonkwo</rw:player>
-      <rw:team>WAS</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source>Washington Commanders</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Bhayshul Tuten (foot/ankle) did not practice Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:67643e91a68453da1a795ca4502f498ae3af7cb45c1d15fd8f899552dd7ea394</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Bhayshul Tuten&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Tuten isn’t expected to practice much this week according to head coach Liam Coen. The team will evaluate both him and Parker Washington on Friday, at which point we expect both players to be ruled out. Chris Rodriguez will lead the way versus Chicago if Tuten can’t go. C-Rod scored three touchdowns last week, but did so while splitting work with Ameer Abdullah. He will be a low-end RB2 for Week 13.&lt;/p&gt;</description>
-      <rw:player>Bhayshul Tuten</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Parker Washington (shoulder) did not practice Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:50d3ba8b37901f110822e5b31842307164bd138b5fdb5a62f9940a6c9a95e84d</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Parker Washington&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Washington, Brenton Strange, and Bhayshul Tuten all missed today’s practice. All three look likely to miss Week 13, with Washington having the longest odds if we had to guess. Liam Coen said earlier today that Washington and Tuten won’t do much in practice this week. With their eyes set on a postseason run, we fully expect the Jags to give their top skill position players as much time as they need to get healthy. Josh Cameron and Jakobi Meyers will operate as the Jags’ top receivers if Washington is ruled out.&lt;/p&gt;</description>
-      <rw:player>Parker Washington</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Tate Ratledge (knee) did not practice on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:9a268c4268bf838b7ca2553036a170c2bc209a4d97510fdcb8d72c6a9797c502</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Tate Ratledge DET Offensive Lineman&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Lions’ right guard dealt with an elbow injury earlier this year as well. Hopefully, Ratledge can play this week. Lions LB Malcolm Rodriguez (ankle) also sat out, while S Brian Branch (shoulder) was limited.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Detroit Lions&lt;/p&gt;</description>
-      <rw:player>Tate Ratledge</rw:player>
-      <rw:team>DET</rw:team>
-      <rw:position>Offensive Lineman</rw:position>
-      <rw:source>Detroit Lions</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Isiah Pacheco (back) is practicing in full for Week 13 against the Falcons.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:bae34e687da132d4d5b5656c01c73229b25aa9f0e33b853491cd557dd0ea4c81</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Isiah Pacheco DET Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Pacheco is on track to return for the Lions’ game against the Falcons this weekend. He entered training camp as the No. 2 running back, but Sione Vaki was splitting reps with him late in July. Jahmyr Gibbs will continue operating as the team’s clear-cut featured running back, but both Vaki and Pacheco could be worth stashing in 12-team formats. For now, Vaki likely deserves de facto No. 2 running back treatment.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Detroit Lions&lt;/p&gt;</description>
-      <rw:player>Isiah Pacheco</rw:player>
-      <rw:team>DET</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Detroit Lions</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Kyler Gordon (shoulder) did not practice Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:c58e01bedfde41e98745d15a1ac9c0876f8b53da68671fbf9675ea0c7c6eb5bc</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Kyler Gordon CHI Defensive Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Gordon has already missed several weeks with the shoulder injury. A DNP today means he will likely miss at least one more game. That’s good news for a Jaguars offense that is expected to be without Parker Washington again this week.&lt;/p&gt;</description>
-      <rw:player>Kyler Gordon</rw:player>
-      <rw:team>CHI</rw:team>
-      <rw:position>Defensive Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Caleb Williams (finger) is practicing in full for Week 13 against the Jaguars.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:e248e09dc192a37891c6dd2efe9d19d910c2c70483cdd514c0b4e8e12a868689</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Caleb Williams CHI Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Williams underwent X-rays after his Week 12 win over the Lions, but that was to check on a bruise on his abdomen, per Williams himself. The finger issue is something new, though it won’t prevent him from playing in Week 13. Per usual, Williams will be a top-five fantasy option, this time in a potential shootout with Jacksonville.&lt;/p&gt;</description>
-      <rw:player>Caleb Williams</rw:player>
-      <rw:team>CHI</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Buccaneers placed Kenny Gainwell on injured reserve with a shoulder injury.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:64b65c854283226784a319307d0d2cee1ab478991fd170cdc29e86aefb4d5b82</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Kenny Gainwell TB Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;This is unfortunate. Gainwell will now miss at least four games. He will be eligible to return in Week 17, though he would likely only warrant a FLEX start if Bucky Irving is sidelined for some reason. The Buccaneers also promoted S J.J. Roberts to the active roster and signed RB Craig Reynolds to the practice squad.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Scott Smith&lt;/p&gt;</description>
-      <rw:player>Kenny Gainwell</rw:player>
-      <rw:team>TB</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Scott Smith</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Luther Burden is not on the Week 13 injury report.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:5b39295d995e0be8ebe01e483f6e22cee927cb7f0d89b958d1552d26cf33c329</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Luther Burden CHI Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Burden was not spotted at practice on Tuesday, but the Bears didn’t release their first injury report of the week until today. His name doesn’t even appear on the report. Maybe he was away for personal reasons yesterday, or perhaps it was just a clerical error. Either way, Burden is good to go as a boom/bust WR2 for Week 13.&lt;/p&gt;</description>
-      <rw:player>Luther Burden</rw:player>
-      <rw:team>CHI</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Falcons coach Kevin Stefanski said he did not want to “look past” Week 13 against the Lions when asked if Daniel Jones could play this year.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:cc522952e046666200f52b3138e21fedb9f2796af1f2ff042e13b518194bcef9</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Daniel Jones ATL Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;That isn’t exactly a “no, Jones will not start for us this year.” Starting QB Michael Penix was asked about Jones’ addition. He said Stefanski talked to him briefly about it, saying, “it’s another arm for scout team work.” If Penix continues to play poorly, the Falcons at least have the option of pivoting to Jones, though the former Colt has also played very poorly this year. Stay tuned.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Daniel Flick&lt;/p&gt;</description>
-      <rw:player>Daniel Jones</rw:player>
-      <rw:team>ATL</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Daniel Flick</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Darren Waller (knee) did not practice Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:7fe6f260ca8371044f233f524d0d83d39f4318eaef216412084bf95bc55a5f62</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Darren Waller CAR Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Today’s session was only a walkthrough, meaning Waller’s status is just an estimation from the team. Waller played through the knee issue last week, so we would expect today to be just a maintenance day for the veteran tight end. Healthy or not, Waller is not on the fantasy radar right now. He has more than three catches in just two games this year.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Steve Reed&lt;/p&gt;</description>
-      <rw:player>Darren Waller</rw:player>
-      <rw:team>CAR</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source>Steve Reed</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Steelers coach Mike McCarthy said Will Howard remains the team’s backup quarterback.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:f6c24ff12f1c6afca24bc227517383f5207f6c7f9c53ff30a0bd6bafa898b757</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Will Howard PIT Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He said there is no competition for the QB2 job. Rookie Drew Allar is on the roster, but the Steelers won’t be giving him any run this year, even if they are forced to bench Mason Rudolph.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Nick Farabaugh&lt;/p&gt;</description>
-      <rw:player>Will Howard</rw:player>
-      <rw:team>PIT</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Nick Farabaugh</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>49ers coach Kyle Shanahan said he is “hoping” De’Zhaun Stribling (ankle) returns for Week 16 against the Chiefs.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:2a875771b6e842965e85b767d4785e61f575fdb895f216016cbeb741f0ecdb9e</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;De&amp;#x27;Zhaun Stribling SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The intriguing rookie wide receiver remains on injured reserve after undergoing surgery on the deltoid ligament in his ankle earlier this year. Stribling is still worth stashing in injured reserve slots, but obviously, this is unfortunate. Hopefully, he is practicing in full whenever he returns, making him an easy FLEX start in what could be a fantasy-friendly game environment.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Niners Nation&lt;/p&gt;</description>
-      <rw:player>De'Zhaun Stribling</rw:player>
-      <rw:team>SF</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Niners Nation</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Seahawks signed QB Nick Mullens off the Jaguars’ practice squad.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:71dd0b91efb5d0c4aa48d9c109baaf6d2afbfb58639f424f584f0a4924ce2af0</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Nick Mullens SEA Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;With Drew Lock on injured reserve, Mullens joins the Seahawks as their QB3 behind Sam Darnold and Jalen Milroe. Mullens appeared in one game for the Jags this year, taking a trio of kneel-downs versus the Browns.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
-      <rw:player>Nick Mullens</rw:player>
-      <rw:team>SEA</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Adam Schefter</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>ESPN’s Adam Schefter reports the Broncos are “in the process of parting ways” with J.K. Dobbins.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:7b07fe7d740af504e12520ef9c36c269b3a3b040e28c30dcca0e1e1a30123797</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;J.K. Dobbins DEN Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Dobbins was excused from practice today and has presumably played his last snap as a Bronco after being suspended for conduct detrimental to the team last week. As Schefter notes, RJ Harvey is eligible to return this week and Dobbins’ role was already gone. Once released, Dobbins will be subject to waivers. Assuming he goes unclaimed, Dobbins will be an unrestricted free agent. He should be able to find a spot on a playoff contender as a depth option. Jonah Coleman’s RB1 renaissance will continue into the Broncos’ Week 13 game against the Dolphins.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
-      <rw:player>J.K. Dobbins</rw:player>
-      <rw:team>DEN</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Adam Schefter</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Justin Herbert (concussion) will resume practicing on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:a56bce3b0558f19ae2729453b12722b31bfe56f54ccc08be2ad51480c085972e</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Justin Herbert LAC Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Herbert has a chance to play in Week 13 against the Buccaneers, though this is not an easy matchup to return to. Herbert will likely be listed as a limited participant today. Ideally, he upgrades to full participation tomorrow. As long as he remains setback-free, he should be good to go. Stay tuned.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Noah Furtado&lt;/p&gt;</description>
-      <rw:player>Justin Herbert</rw:player>
-      <rw:team>LAC</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Noah Furtado</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Panthers activated Jonathon Brooks (groin) from injured reserve.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:baf189bd3d82398b8d05a5d832077b88292e70fe9692a6a9c24defc339f9e52b</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jonathon Brooks CAR Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Head coach Dave Canales told reporters yesterday that this would happen. Brooks’ 21-day window was about to close, so it was now or never. We don’t expect much of a role for Brooks right now. Chuba Hubbard is playing the best football of his career and Brooks has not been able to stay healthy through nearly three NFL seasons. Brooks is only worth stashing in rather deep fantasy leagues.&lt;/p&gt;</description>
-      <rw:player>Jonathon Brooks</rw:player>
-      <rw:team>CAR</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Deebo Samuel (shoulder) did not practice on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:ec515cb9116187272f2c250c7f0be4bc2343a27f5e1ca0ae7e255887c2016435</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Deebo Samuel SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Samuel still has a chance to play in Week 13 against the Giants, but he is stuck in the questionable column right now. If active, Samuel could be a reasonable FLEX starter, but it would be nice to get more info from beat reporters as the week progresses. Hopefully, he is feeling well enough to play by Friday.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Matt Maiocco&lt;/p&gt;</description>
-      <rw:player>Deebo Samuel</rw:player>
-      <rw:team>SF</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Matt Maiocco</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>49ers coach Kyle Shanahan said the team will “go with the group we have right now” when asked about signing Jauan Jennings.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:8bef23b23572dd0f8c2d401cb6b25db1d148bbbad61b067c57b7b7cd03942266</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jauan Jennings&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Jennings reportedly declined a trade back to San Francisco ahead of the deadline. The Vikings then cut him a few weeks later. He went unclaimed on waivers earlier this week and is now an unrestricted free agent. Jennings could wind up with another playoff contender, but his days as a fantasy option appear to be over.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Cam Inman&lt;/p&gt;</description>
-      <rw:player>Jauan Jennings</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source>Cam Inman</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Mike Evans (Achilles) did not practice on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:6522be90db6d8127b29430abeba6c73c55f30a13a39228e908ca072016b92327</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Mike Evans SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Evans sat out on Wednesday last week before returning to practice on Thursday. He ultimately played in Week 12 against the Seahawks’ elite defense but caught just 2-of-8 targets for 39 yards. Assuming he is good to go again this week, Evans will have a softer matchup against the Giants.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Matt Maiocco&lt;/p&gt;</description>
-      <rw:player>Mike Evans</rw:player>
-      <rw:team>SF</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Matt Maiocco</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Mac Jones (ankle) was limited on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:5a4d5b64f394e7bd1b4a6765d9f33665400d8b34493be0614f4fbd16f9433438</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Mac Jones SF Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The 49ers’ backup quarterback is evidently a little banged up, though his early-week participation puts him on track to play if Brock Purdy (ankle) cannot play. Purdy will also practice in a limited capacity today. Jones would be a borderline QB1/2 if he gets the start against the Giants this week.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
-      <rw:player>Mac Jones</rw:player>
-      <rw:team>SF</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Adam Schefter</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>ESPN’s Jordan Raanan reports Jameis Winston is dealing with a hamstring injury.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:1937629eca529871258269a7b76c4d47543c7d59c09ec2cbb3f167ecae5705a7</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jameis Winston NYG Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Though Winston is “expected to be OK,” per Raanan, it’s a potentially significant development for JJ McCarthy, whose fantasy upside has been capped thanks to Winston’s role in short-yardage tush push situations. Winston has three rushing touchdowns and one passing score in McCarthy’s Giants starts this season. The Giants activating QB Jake Haener to the active roster on Tuesday could mean Winston will miss this week’s game against the 49ers. That could boost McCarthy’s prospects. McCarthy is QB31 in expected fantasy points per game and QB24 in actual points since week 9.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jordan Raanan&lt;/p&gt;</description>
-      <rw:player>Jameis Winston</rw:player>
-      <rw:team>NYG</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Jordan Raanan</rw:source>
-      <rw:author />
-      <rw:date>Dec 2, 2026</rw:date>
-    </item>
-    <item>
-      <title>Trey Smith (ankle) did not practice Tuesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:3d74aeeaba28fa9f744829f8b60c696917ae90101e12d9303f1cf36a2e66024c</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Trey Smith KC Guard&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Smith was listed as a DNP for the second straight practice to open the week. He is trending towards missing the Chiefs’ Thursday game against the Rams due to an ankle injury. Mike Caliendo is listed as the next man up at right guard behind Smith.&lt;/p&gt;</description>
-      <rw:player>Trey Smith</rw:player>
-      <rw:team>KC</rw:team>
-      <rw:position>Guard</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>ESPN’s Courtney Cronin reports Luther Burden was not seen at Tuesday’s practice.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:d8431c7a8080748dceaa211e1f8ab654081cb3cde3678d47fa7528ffb6711bcb</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Luther Burden CHI Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Bears did not need to release an injury report on Tuesday with their Week 13 game on Sunday against the Jaguars. Still, Burden and CB Kyler Gordon were notably not seen at practice. Gordon is dealing with a shoulder injury, but it is unclear if Burden has an injury or a personal/rest day. The Bears will release the first official injury report of the week on Wednesday. If Burden cannot go this week, Zavion Thomas and Kalif Raymond are the speculative adds.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Courtney Cronin&lt;/p&gt;</description>
-      <rw:player>Luther Burden</rw:player>
-      <rw:team>CHI</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Courtney Cronin</rw:source>
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>NFL Network’s Ian Rapoport reports Joe Burrow is “dealing with a sprained ankle.”</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:c41a0edeebc77db1b733437a4d959f6c38c16bbf095b8c41d0fd8499587feb5f</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Joe Burrow CIN Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Burrow is still expected to play in Week 13 against the Browns, but as Rapoport adds, “this is one we will continue to watch.” The Bengals quarterback has downplayed the injury he suffered in Week 12 against the Saints and there seems to be no concern over his availability in a divisional matchup. Fantasy managers may want to get an insurance option lined up in case of an aggravation or late-season rest as Burrow plays through an ankle sprain.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ian Rapoport&lt;/p&gt;</description>
-      <rw:player>Joe Burrow</rw:player>
-      <rw:team>CIN</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Ian Rapoport</rw:source>
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>Bears released CB Isaac Yiadom.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:b5e9eb1659504b0c1115d446d83243c7ed70eb8ba296887c5ee080f1ac5e4e99</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Isaac Yiadom&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Yiadom played for the Commanders earlier this year before he was waived and claimed by the Bears last week. His Chicago tenure ends after seven days.&lt;/p&gt;</description>
-      <rw:player>Isaac Yiadom</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>Seahawks placed Drew Lock (elbow) on injured reserve.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:e5eb484eb8410d1baeda70277a64488766af3b2ad258597861e8864bdc813da7</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Drew Lock SEA Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lock has been battling with elbow tendinitis for the majority of the season and, now that Sam Darnold’s job security is tenuous, opts to shut it down for the next four weeks. Jalen Milroe will be Darnold’s No. 2 in the short term. Per Brady Henderson, Lock is meeting with doctors to decide the next step and it’s “not certain” that Lock will be able to return this season. Denny Carter is in shambles.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Brady Henderson&lt;/p&gt;</description>
-      <rw:player>Drew Lock</rw:player>
-      <rw:team>SEA</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Brady Henderson</rw:source>
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>49ers coach Kyle Shanahan said Brock Purdy (ankle) has “a chance of being there healthy on Wednesday.”</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:88776a542e5a1e36cd57f37893b69b809c008d08a2ea7b75d9a2e1726d55cf70</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Brock Purdy SF Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Shanahan added that this isn’t “something that is going to be a long thing” and “we’re going to be cautious and make sure he’s healthy.” NFL Network’s Ian Rapoport described this in a video earlier as a “1-3 week” injury and it sure seems like the 49ers don’t have a reason to not be cautious given how well Mac Jones played last week. Purdy’s status entering Week 13 is probably best described as questionable and fantasy managers should keep backup plans in mind as waivers run.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; ESPN&lt;/p&gt;</description>
-      <rw:player>Brock Purdy</rw:player>
-      <rw:team>SF</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>ESPN</rw:source>
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>Free agent LB Bobby Wagner is visiting the Lions on Tuesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:18b29b9d644d153467060f85aa78974b8331f604161a62f59ce5e9cb3ef6ba95</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Bobby Wagner&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The 36-year-old hasn’t had a reported visit since his contract expired with Washington last year and presumably wouldn’t have gotten off the couch if there wasn’t a real chance he’d sign. The Lions have been in some disarray at linebacker since Jack Campbell’s scary neck injury happened.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Tom Pelissero&lt;/p&gt;</description>
-      <rw:player>Bobby Wagner</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source>Tom Pelissero</rw:source>
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>Eagles waived Jaydon Blue.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:222ab53b89020cae155149f0a5a4d8951cd61f03002b7328b836d446eecd2a45</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jaydon Blue PHI Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We should really just put together a macro for this one; it’s the third time the Eagles have waived Blue. He will likely rejoin the practice squad after Elijah Mitchell was terminated from the squad this afternoon. He remains a fringe NFL player who doesn’t need to be rostered in fantasy football.&lt;/p&gt;</description>
-      <rw:player>Jaydon Blue</rw:player>
-      <rw:team>PHI</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>NFL Network’s Ian Rapoport reports Deebo Samuel (shoulder) is “day to day” and has “a good chance” to play in San Francisco’s Week 13 game against the Giants.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:87a5a972d5256bcd8d3ba77a23bfed46ac00f7c90fd58f5e598e6ca65df4bcac</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Deebo Samuel SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We won’t be surprised if Deebo misses practice time — he doesn’t really need it at this stage of his career — and it sounds like he’ll have a real chance to stay off the questionable line on Friday. If active, Deebo probably only factors into the WR3/FLEX conversation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ian Rapoport&lt;/p&gt;</description>
-      <rw:player>Deebo Samuel</rw:player>
-      <rw:team>SF</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Ian Rapoport</rw:source>
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
     </item>
   </channel>
 </rss>

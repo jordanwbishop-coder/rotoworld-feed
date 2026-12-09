@@ -4,7 +4,46 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 23:54:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:51:50 +0000</lastBuildDate>
+    <item>
+      <title>Seahawks signed Joe Mixon to the practice squad.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:3e8a185545a126b54acd1e132d37205f2597bbcf715c6e5417a21a72eaf662c9</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Joe Mixon SEA Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Mixon first worked out for the Seahawks earlier this season but left without a deal as his foot injury was speculatively an issue. He returned to work out for Seattle on Tuesday and seemingly passed a physical this time around, signing to the team’s practice squad. With Jadarian Price (ACL) out for the season, we could see the veteran Mixon get some reps in the backfield behind Zach Charbonnet and Emmanuel Wilson as the Seahawks make a playoff push.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Joe Mixon</rw:player>
+      <rw:team>SEA</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 8, 2026</rw:date>
+    </item>
+    <item>
+      <title>DeMario Douglas (ankle) was limited in Tuesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:31931162f5882baa969c8d5194e4bab571b5ad7f23de761503647125c6698c07</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;DeMario Douglas NE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Douglas was listed as limited for the second straight day to open Week 14. He is still trending to play against the Vikings, though his usage is volatile week-to-week as a function of the Patriots’ offensive tendencies.&lt;/p&gt;</description>
+      <rw:player>DeMario Douglas</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 8, 2026</rw:date>
+    </item>
+    <item>
+      <title>Tommy DeVito (chest) was a full participant in Tuesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:18732e47229cf579447478d102f74f949f0b1a377122a4ce3a8ef86234d5fe2a</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tommy DeVito NE Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;DeVito is coming off back-to-back victories while keeping the Patriots in the playoff race. He now appears to be dealing with a chest injury, though he was still listed as a full participant in Tuesday’s practice. DeVito is not likely to miss Thursday’s game against the Vikings, but the new injury is one to monitor; he is in the low-end fantasy QB2 ranks for a Week 14 showdown against a tough Vikings defense.&lt;/p&gt;</description>
+      <rw:player>Tommy DeVito</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 8, 2026</rw:date>
+    </item>
     <item>
       <title>ESPN’s Todd Archer reports CeeDee Lamb sustained an ankle injury in Week 13 but it should not be an issue for Week 15 against the Rams.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
@@ -132,6 +171,32 @@
       <rw:team>MIA</rw:team>
       <rw:position>Cornerback</rw:position>
       <rw:source>Barry Jackson</rw:source>
+      <rw:author />
+      <rw:date>Dec 8, 2026</rw:date>
+    </item>
+    <item>
+      <title>The Athletic’s Alec Lewis reports Demond Claiborne suffered a “serious” knee injury in an early November practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:4e8d0e5492013c2e5b43fca38bc476ba369d0952478a634878cbc79f396d126e</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Demond Claiborne MIN Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Claiborne has been on injured reserve for a bit, but the severity of the injury had to this point been unknown. If you were holding on to him in deeper re-draft leagues, you can feel free to cut bait.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Athletic&lt;/p&gt;</description>
+      <rw:player>Demond Claiborne</rw:player>
+      <rw:team>MIN</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>The Athletic</rw:source>
+      <rw:author />
+      <rw:date>Dec 8, 2026</rw:date>
+    </item>
+    <item>
+      <title>ESPN’s Jeremy Fowler reports Aireontae Ersery (groin) suffered a grade 2 strain and his status for the short term is “up in the air.”</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:d5e018fb4c1ac0027a278cdd5c4d8c72758add1e9b3a52deafffbb36ca0d9eca</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Aireontae Ersery HOU Tackle&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Texans will likely have either Blake Fisher or Trent Brown man left tackle this week. Ersery left Week 13’s loss to the Steelers in the second half and did not return.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jeremy Fowler&lt;/p&gt;</description>
+      <rw:player>Aireontae Ersery</rw:player>
+      <rw:team>HOU</rw:team>
+      <rw:position>Tackle</rw:position>
+      <rw:source>Jeremy Fowler</rw:source>
       <rw:author />
       <rw:date>Dec 8, 2026</rw:date>
     </item>
@@ -500,6 +565,32 @@
       <rw:date>Dec 7, 2026</rw:date>
     </item>
     <item>
+      <title>Commanders head coach Dan Quinn said Jayden Daniels (ankle) will practice heading into Week 14’s game against the Texans.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:e62d18f9b51263cae43c0a82809d342e79b83b1705c9a572104fe080cf4da1a6</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jayden Daniels WAS Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Daniels reportedly received good news from his ankle MRI. It sounds like he’ll have a chance to suit up in Week 14’s game against the Texans, which is shaping up to be a must-win for the Commanders after Sunday’s road upset loss to the Titans. Daniels has not thrown or run for a touchdown since Week 10’s win over the Giants and is in need of a bounce-back performance if active.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Nicki Jhabvala&lt;/p&gt;</description>
+      <rw:player>Jayden Daniels</rw:player>
+      <rw:team>WAS</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Nicki Jhabvala</rw:source>
+      <rw:author />
+      <rw:date>Dec 7, 2026</rw:date>
+    </item>
+    <item>
+      <title>Saints coach Kellen Moore said CJ Donaldson (knee) will have “potential time lost” but it won’t be “long term.”</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:d9021f19f4970cd9245a699831b57c1313199fbbcd45ab2f483a04a557a60135</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;CJ Donaldson NO Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Donaldson’s absence will cede more snaps to Alvin Kamara as a passing-down back, but otherwise has little effect on the fantasy landscape.&lt;/p&gt;</description>
+      <rw:player>CJ Donaldson</rw:player>
+      <rw:team>NO</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 7, 2026</rw:date>
+    </item>
+    <item>
       <title>Colts head coach Shane Steichen said the team plans to have Anthony Richardson as its QB1 for the remainder of the season.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:aff73d29ea53ae86ead8d856d5c75ec5947d5341a2f67fe83c310d37ed72dfb1</guid>
@@ -730,45 +821,6 @@
       <rw:team>WAS</rw:team>
       <rw:position>Quarterback</rw:position>
       <rw:source>Ian Rapoport</rw:source>
-      <rw:author />
-      <rw:date>Dec 7, 2026</rw:date>
-    </item>
-    <item>
-      <title>ESPN’s Jeremy Fowler reports Aireontae Ersery (groin) suffered a grade 2 strain and his status for the short term is “up in the air.”</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:d5e018fb4c1ac0027a278cdd5c4d8c72758add1e9b3a52deafffbb36ca0d9eca</guid>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Aireontae Ersery HOU Tackle&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Texans will likely have either Blake Fisher or Trent Brown man left tackle this week. Ersery left Week 13’s loss to the Steelers in the second half and did not return.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jeremy Fowler&lt;/p&gt;</description>
-      <rw:player>Aireontae Ersery</rw:player>
-      <rw:team>HOU</rw:team>
-      <rw:position>Tackle</rw:position>
-      <rw:source>Jeremy Fowler</rw:source>
-      <rw:author />
-      <rw:date>Dec 8, 2026</rw:date>
-    </item>
-    <item>
-      <title>Commanders head coach Dan Quinn said Jayden Daniels (ankle) will practice heading into Week 14’s game against the Texans.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:e62d18f9b51263cae43c0a82809d342e79b83b1705c9a572104fe080cf4da1a6</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jayden Daniels WAS Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Daniels reportedly received good news from his ankle MRI. It sounds like he’ll have a chance to suit up in Week 14’s game against the Texans, which is shaping up to be a must-win for the Commanders after Sunday’s road upset loss to the Titans. Daniels has not thrown or run for a touchdown since Week 10’s win over the Giants and is in need of a bounce-back performance if active.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Nicki Jhabvala&lt;/p&gt;</description>
-      <rw:player>Jayden Daniels</rw:player>
-      <rw:team>WAS</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Nicki Jhabvala</rw:source>
-      <rw:author />
-      <rw:date>Dec 7, 2026</rw:date>
-    </item>
-    <item>
-      <title>Saints coach Kellen Moore said CJ Donaldson (knee) will have “potential time lost” but it won’t be “long term.”</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:d9021f19f4970cd9245a699831b57c1313199fbbcd45ab2f483a04a557a60135</guid>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;CJ Donaldson NO Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Donaldson’s absence will cede more snaps to Alvin Kamara as a passing-down back, but otherwise has little effect on the fantasy landscape.&lt;/p&gt;</description>
-      <rw:player>CJ Donaldson</rw:player>
-      <rw:team>NO</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
       <rw:author />
       <rw:date>Dec 7, 2026</rw:date>
     </item>
@@ -6450,58 +6502,6 @@
       <rw:team>SF</rw:team>
       <rw:position>Wide Receiver</rw:position>
       <rw:source>Ian Rapoport</rw:source>
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>Cardinals signed WR Ke’Shawn Williams off the Bengals practice squad.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:45e71bb05c53c096e46fc2845fba16b9a2168c4b606a4a5039741d32c43f8330</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Ke&amp;#x27;Shawn Williams ARI Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Williams was active for one game with the Bengals in 2026 after being claimed off waivers from the Steelers last year. He has 11 catches for 187 yards in two preseasons between Pittsburgh and Cincinnati. Like all Cardinals receivers, he can be ignored for fantasy purposes.&lt;/p&gt;</description>
-      <rw:player>Ke'Shawn Williams</rw:player>
-      <rw:team>ARI</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>Cardinals waived WR/KR Devin Duvernay.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:36af367c943bafafb1621f01a6cf3f6eb66bc1d8fb643ed7a57e98e5ed73c6a0</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Devin Duvernay&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The state of the Cardinals offense is that you can be second on the team in targets and be let go three weeks later.&lt;/p&gt;</description>
-      <rw:player>Devin Duvernay</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>Browns signed WR Dillon Bell off Minnesota’s practice squad.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:fa60360b501ff33615d47f033d5adf58f6e9da64dfaf09ab5f2d6bc57b368d8e</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Dillon Bell CLE Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Bell had gotten some preseason buzz as the “surprise” player of the early offseason. It’s a fairly deep depth chart with the Browns, so we don’t expect an instant impact, but perhaps the 23-year-old can stick.&lt;/p&gt;</description>
-      <rw:player>Dillon Bell</rw:player>
-      <rw:team>CLE</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 1, 2026</rw:date>
-    </item>
-    <item>
-      <title>Cowboys waived EDGE Von Miller.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:0227c9f038ef522ab0c4c93838d681d02d2d8237c9a9dce66d95bcae825250f2</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Von Miller&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He was last seen chasing Christian McCaffrey in man coverage a few weeks ago. Miller had played an increased role of late, with 20 or more snaps in each of their last three games. Perhaps he’ll catch on elsewhere ahead of the playoffs.&lt;/p&gt;</description>
-      <rw:player>Von Miller</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source />
       <rw:author />
       <rw:date>Dec 1, 2026</rw:date>
     </item>

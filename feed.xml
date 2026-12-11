@@ -4,7 +4,7 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 06:23:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:38:28 +0000</lastBuildDate>
     <item>
       <title>Mack Hollins caught 2-of-9 targets for 14 yards in the Patriots’ Week 14 loss to the Vikings.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
@@ -656,6 +656,32 @@
       <rw:date>Dec 10, 2026</rw:date>
     </item>
     <item>
+      <title>Seth McGowan (hamstring) did not practice on Thursday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:4231dc35a94ae92c32be5717c4eec012caa7b90ace57dec1a72acf7926029eed</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Seth McGowan IND Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;This is a little discouraging. McGowan resumed practicing in a limited capacity yesterday. Today’s absence could be a pre-planned rest day as he returns from a multi-week injury, but it also could signal a re-injury. McGowan remains a decent stash option at this time.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Indianapolis Colts&lt;/p&gt;</description>
+      <rw:player>Seth McGowan</rw:player>
+      <rw:team>IND</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Indianapolis Colts</rw:source>
+      <rw:author />
+      <rw:date>Dec 10, 2026</rw:date>
+    </item>
+    <item>
+      <title>Rico Dowdle (concussion) was seen practicing on Thursday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:8f3ca1c792b7893eb5cd41a2e6a5d7fb781ab5e0d1c0e7b13ed1d179bc620af3</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Rico Dowdle PIT Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Dowdle suffered a concussion in Week 13 against the Texans and was ruled out for the rest of the game. Today is the Steelers’ first Week 14 practice, since they face the Jaguars on Monday. We expect to see him listed as a limited participant on today’s official injury report. ESPN’s Brooke Pryor notes Dowdle is still in the NFL’s concussion protocol.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Brooke Pryor&lt;/p&gt;</description>
+      <rw:player>Rico Dowdle</rw:player>
+      <rw:team>PIT</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Brooke Pryor</rw:source>
+      <rw:author />
+      <rw:date>Dec 10, 2026</rw:date>
+    </item>
+    <item>
       <title>Zachariah Branch (hamstring) was limited on Thursday.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:6d2eb3e9c81f5110b73ea0727ab9e3a05b2ed42c7028759a8da19c7cc6c72044</guid>
@@ -769,32 +795,6 @@
       <rw:team />
       <rw:position />
       <rw:source>Ryan O’Halloran</rw:source>
-      <rw:author />
-      <rw:date>Dec 10, 2026</rw:date>
-    </item>
-    <item>
-      <title>Seth McGowan (hamstring) did not practice on Thursday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:4231dc35a94ae92c32be5717c4eec012caa7b90ace57dec1a72acf7926029eed</guid>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Seth McGowan IND Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;This is a little discouraging. McGowan resumed practicing in a limited capacity yesterday. Today’s absence could be a pre-planned rest day as he returns from a multi-week injury, but it also could signal a re-injury. McGowan remains a decent stash option at this time.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Indianapolis Colts&lt;/p&gt;</description>
-      <rw:player>Seth McGowan</rw:player>
-      <rw:team>IND</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Indianapolis Colts</rw:source>
-      <rw:author />
-      <rw:date>Dec 10, 2026</rw:date>
-    </item>
-    <item>
-      <title>Rico Dowdle (concussion) was seen practicing on Thursday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:8f3ca1c792b7893eb5cd41a2e6a5d7fb781ab5e0d1c0e7b13ed1d179bc620af3</guid>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Rico Dowdle PIT Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Dowdle suffered a concussion in Week 13 against the Texans and was ruled out for the rest of the game. Today is the Steelers’ first Week 14 practice, since they face the Jaguars on Monday. We expect to see him listed as a limited participant on today’s official injury report. ESPN’s Brooke Pryor notes Dowdle is still in the NFL’s concussion protocol.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Brooke Pryor&lt;/p&gt;</description>
-      <rw:player>Rico Dowdle</rw:player>
-      <rw:team>PIT</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Brooke Pryor</rw:source>
       <rw:author />
       <rw:date>Dec 10, 2026</rw:date>
     </item>

@@ -4,7 +4,20 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 02:41:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:19:50 +0000</lastBuildDate>
+    <item>
+      <title>NFL Insider James Palmer reports the Buccaneers are preparing to “play without Bucky Irving” in Week 15.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:a67f8928c2aa04058f262902e8cddf3e2935105c450c098e021cf82900b54fd6</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Bucky Irving TB Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Palmer said his “understanding is the Bucs had already started to move forward in their preparation to play without Bucky Irving” in Week 15 against the Saints. Irving made an Instagram post Tuesday night saying, “7 logging off... It’s been real Tampa.” This was his second post hinting towards retirement and the Buccaneers seem to expect to miss him in Week 15. This is obviously a developing situation, one where the last word seems unlikely to come late Tuesday evening. Stay tuned, and in the mean time unfortunately prepare for a game without Irving, ideally in the form of Sean Tucker waiver claims.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; James Palmer&lt;/p&gt;</description>
+      <rw:player>Bucky Irving</rw:player>
+      <rw:team>TB</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>James Palmer</rw:source>
+      <rw:author />
+      <rw:date>Dec 15, 2026</rw:date>
+    </item>
     <item>
       <title>Abraham Lucas (knee) was limited in Tuesday’s walkthrough.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
@@ -6486,19 +6499,6 @@
       <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Tank Dell HOU Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Dell came into the game listed as questionable with a shoulder issue and reportedly appeared to aggravate the issue in pre-game warmups, ultimately deemed questionable for the remainder of the game following the team’s opening possession. He would come into the game on the next possession and play over Marvin Harrison Jr. as the most often used WR3 behind Nico Collins and Xavier Hutchinson, finishing with another unusable fantasy line while effectively sharing a situational role with MHJ. Dell is not a recommended starter for a Week 14 meeting with the Commanders.&lt;/p&gt;</description>
       <rw:player>Tank Dell</rw:player>
-      <rw:team>HOU</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 6, 2026</rw:date>
-    </item>
-    <item>
-      <title>Marvin Harrison Jr. caught 4-of-6 targets for 48 yards in the Texans’ Week 13 loss to the Steelers.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:cd5133b83e32f0a87f477c43b9d469cee4a880b683abeb146cadd4bac02e56d7</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Marvin Harrison HOU Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Harrison Jr. got off to a fast start after catching two passes for 33 yards on the team’s first two possessions but would add only 15 additional yards on two more receptions through the final 54 minutes of play, ultimately finishing second on the team in yardage while tying for third in targets behind Nico Collins and Xavier Hutchinson. He worked through a hamstring ailment this week to play against the Steelers, something that could have influenced his moderate route rate behind Collins, Hutchinson, and Tank Dell. Harrison Jr. is not a recommended fantasy starter ahead of a Week 14 meeting with the Commanders.&lt;/p&gt;</description>
-      <rw:player>Marvin Harrison</rw:player>
       <rw:team>HOU</rw:team>
       <rw:position>Wide Receiver</rw:position>
       <rw:source />

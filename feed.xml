@@ -4,7 +4,20 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 02:02:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:52:26 +0000</lastBuildDate>
+    <item>
+      <title>Seahawks corrected Zach Charbonnet’s practice status to include a knee injury Wednesday.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:2477c41943f89f5437b9f5dc316b82c8c67cc507d55336f6ba8eae815c879df4</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Zach Charbonnet SEA Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Charbonnet was initially listed as a non-injury related resting player with a limited practice participation on Wednesday. The Seahawks issued a correction to their Wednesday injury report, moving a knee injury attributed to Irvin Charles to instead be attributed to Charbonnet. His practice participation remained limited as a resting player, but it is notable the Seahawks added a knee issue to his designation. There is no reason to believe Charbonnet would miss any time yet, but fantasy managers should stay tuned for confirmation.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Brady Henderson&lt;/p&gt;</description>
+      <rw:player>Zach Charbonnet</rw:player>
+      <rw:team>SEA</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Brady Henderson</rw:source>
+      <rw:author />
+      <rw:date>Dec 16, 2026</rw:date>
+    </item>
     <item>
       <title>Bam Knight (back) was limited in Wednesday’s practice.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
@@ -6489,19 +6502,6 @@
       <rw:team>WAS</rw:team>
       <rw:position>Quarterback</rw:position>
       <rw:source>Nicki Jhabvala</rw:source>
-      <rw:author />
-      <rw:date>Dec 9, 2026</rw:date>
-    </item>
-    <item>
-      <title>Commanders head coach Dan Quinn said Brandon Aiyuk would get more practice reps this week.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:b0a6b0f0b2a05b6bc01350b05d968b6982f7c6c1863deedaf0fead4d0489b0ef</guid>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Brandon Aiyuk WAS Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Aiyuk has a real chance to suit up this week against the Texans if he sees increased practice involvement, though he would likely play a part-time role as Stefon Diggs, Treylon Burks, and Dyami Brown operate as the Commanders’ top three wideouts. Aiyuk can be rostered in deeper formats in case he emerges as a part of the Washington offense over the next few weeks.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ben Standig&lt;/p&gt;</description>
-      <rw:player>Brandon Aiyuk</rw:player>
-      <rw:team>WAS</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Ben Standig</rw:source>
       <rw:author />
       <rw:date>Dec 9, 2026</rw:date>
     </item>

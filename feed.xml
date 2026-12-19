@@ -4,7 +4,46 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 17:27:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:26:48 +0000</lastBuildDate>
+    <item>
+      <title>Falcons activated RB Brian Robinson Jr. from injured reserve.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:c2bd6b36fc32ea13edfc44bb45ac2ef7bfca945d168e78621f0ecdbc8539c2dd</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Brian Robinson ATL Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Robinson will make his way back to the active game-day roster following seven missed contests due to a hamstring injury, returning to serve as the primary change of pace option behind Bijan Robinson. Don’t expect the veteran backup to see significant work in his first game back from injury, but his presence is likely a small hit to the workload expectation of Bijan.&lt;/p&gt;</description>
+      <rw:player>Brian Robinson</rw:player>
+      <rw:team>ATL</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 19, 2026</rw:date>
+    </item>
+    <item>
+      <title>Dolphins activated QB Malik Willis (groin) from injured reserve.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:dbabc387cf7079f82d120653f19f660e9133b73ef575999bf241b07a3eb6df39</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Malik Willis MIA Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Willis will be under center against his former team after missing the previous five games with a groin and core muscle injury. The Dolphins were one of the most run-heavy teams in the league with Willis under center to start the season and we expect another ground-focused attack against the run-funnel Packers. Lead back Ollie Gordon remains questionable, potentially leaving Kaytron Allen and Jaylen Wright to split work.&lt;/p&gt;</description>
+      <rw:player>Malik Willis</rw:player>
+      <rw:team>MIA</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 19, 2026</rw:date>
+    </item>
+    <item>
+      <title>Colts signed K Spencer Shrader to a contract extension.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:a8ba03a0f884b5a8c0e85b959b7d037b90d2c8d9e011af8868c4a3c87ad006ac</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Spencer Shrader IND Kicker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Colts announced that they extended Shrader Saturday afternoon. Terms of the deal weren’t disclosed, though Shrader was previously set to be a restricted free agent in 2027. Punter Rigoberto Sanchez signed an extension earlier this year, so the Colts have two specialists locked in for the foreseeable future.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Colts&lt;/p&gt;</description>
+      <rw:player>Spencer Shrader</rw:player>
+      <rw:team>IND</rw:team>
+      <rw:position>Kicker</rw:position>
+      <rw:source>Colts</rw:source>
+      <rw:author />
+      <rw:date>Dec 19, 2026</rw:date>
+    </item>
     <item>
       <title>NFL Insider Jordan Schultz reports Bills EDGE Greg Rousseau (knee) isn’t expected to play against the Bears in Week 15.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
@@ -6463,45 +6502,6 @@
       <rw:team>NYG</rw:team>
       <rw:position>Running Back</rw:position>
       <rw:source>Ralph Vacchiano</rw:source>
-      <rw:author />
-      <rw:date>Dec 11, 2026</rw:date>
-    </item>
-    <item>
-      <title>Malik Nabers (heel/finger) is not on the Giants’ final injury report and will play in Week 14 against the Seahawks.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:c7041022f3436fed396cd76abbcf2a0f762cd8b674bd542ac227b2f645914cb6</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Malik Nabers NYG Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Nabers missed today’s practice after injuring his finger on Thursday. Both coach John Harbaugh and OC Matt Nagy acknowledge that Nabers needs to be more involved on game day, which is encouraging. He faces a tough Seahawks defense this weekend, but remains a fantasy WR1.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ralph Vacchiano&lt;/p&gt;</description>
-      <rw:player>Malik Nabers</rw:player>
-      <rw:team>NYG</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source>Ralph Vacchiano</rw:source>
-      <rw:author />
-      <rw:date>Dec 11, 2026</rw:date>
-    </item>
-    <item>
-      <title>Mike Evans (Achilles) is questionable for Week 14 against the Rams.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:4a82f6ffc58cb18bab788b02335e50485e1bf30cd1b976c1de6d4298fbeda6a6</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Mike Evans SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Evans continues to see his practice reps monitored as he manages Achilles tendinitis, playing through the ailment the previous three games after being forced to miss the prior three. Fantasy managers can expect him to take the field against a divisional opponent as the 49ers continue their push toward the lone bye out of the NFC.&lt;/p&gt;</description>
-      <rw:player>Mike Evans</rw:player>
-      <rw:team>SF</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 11, 2026</rw:date>
-    </item>
-    <item>
-      <title>Deebo Samuel (shoulder) is questionable for Week 14 against the Rams.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:eae03b44cc176428170fc9ecbc41291c30f97864dc936d418f278d870e3bb785</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Deebo Samuel SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Samuel missed Week 13 after suffering a should injury on a deep pass the week prior. He made it back to the practice field Thursday for the first time since sustaining the injury, ultimately drawing the questionable tag for the team’s divisional tilt against the Rams Sunday afternoon. He’ll be a viable Flex, if active.&lt;/p&gt;</description>
-      <rw:player>Deebo Samuel</rw:player>
-      <rw:team>SF</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
       <rw:author />
       <rw:date>Dec 11, 2026</rw:date>
     </item>

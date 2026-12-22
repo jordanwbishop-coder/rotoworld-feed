@@ -4,7 +4,98 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 19:48:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:19:54 +0000</lastBuildDate>
+    <item>
+      <title>Falcons head coach Kevin Stefanski said Daniel Jones will start for the Falcons in their Week 16 game against the Buccaneers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:81c720d546b1b00a2961e40c0cd18a22beb2b34b60a57f3d408edb7a14908a5a</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Daniel Jones ATL Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Stefanski did add that he doesn’t want to “get past this week” when asked if Jones would start the rest of the season. We’ll see how this goes, but based on how Jones played with the Colts this year he’s not a very appealing fantasy starter in Week 16 against the Buccaneers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Daniel Flick&lt;/p&gt;</description>
+      <rw:player>Daniel Jones</rw:player>
+      <rw:team>ATL</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Daniel Flick</rw:source>
+      <rw:author />
+      <rw:date>Dec 22, 2026</rw:date>
+    </item>
+    <item>
+      <title>T.J. Hockenson (chest) was limited in Tuesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:3989cf5eb95e1ed0bc01f4470f28db563504ac5c9557e4d9064ebe0b6c595fc4</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;T.J. Hockenson MIN Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;It’s an estimation. Hockenson played through a questionable listing last Sunday night with the chest designation, so the fact that he was estimated a limited participant likely means he’s on track to play against the Commanders in Week 16.&lt;/p&gt;</description>
+      <rw:player>T.J. Hockenson</rw:player>
+      <rw:team>MIN</rw:team>
+      <rw:position>Tight End</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 22, 2026</rw:date>
+    </item>
+    <item>
+      <title>Aaron Jones (knee) was limited in Tuesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:dce3fcd99e327430efb4d1a2cf6eee0ecfd5a42390589a0cf7741e99d40a930b</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Aaron Jones MIN Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;It’s an estimation, of course, but Jones took a helmet to the knee late in Sunday night’s loss to Detroit and stayed down for a few minutes. It wouldn’t be a surprise if he took it easy in practice this week.&lt;/p&gt;</description>
+      <rw:player>Aaron Jones</rw:player>
+      <rw:team>MIN</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 22, 2026</rw:date>
+    </item>
+    <item>
+      <title>Jaguars placed OT Cole Van Lanen (ankle) on injured reserve.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:ca38bdaf0b56590d92bc64c07a0cf905ddf9d92babdc4bc1254a0ed387a0f9cc</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Cole Van Lanen&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;He suffered an ankle fracture against the Texans in Week 15. The Jaguars are hopeful he’ll be back at some point in the playoffs after undergoing surgery — that sounds aggressive — but he’ll miss the remainder of the regular season. With Walker Little also on injured reserve, the remaining Jaguars tackles on the active roster were Daniel Faalele (who left Sunday’s game), Wyatt Milum, and Patrick Mekari. They also added Geron Christian off the practice squad.&lt;/p&gt;</description>
+      <rw:player>Cole Van Lanen</rw:player>
+      <rw:team />
+      <rw:position />
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 22, 2026</rw:date>
+    </item>
+    <item>
+      <title>Josh Jacobs (finger/illness) was limited in Tuesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:72fb2588f1f031cd7a4ab1a377cc52cca010aad8cf2e4cc029b36d4f624ba490</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Josh Jacobs GB Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;These are the same listings he had last week, minus a quad, when he was cleared to play on Friday after a few limited sessions. By his own admission, he lost 10 pounds dealing with the flu this past week, so this is not a surprising listing. We still expect Jacobs to go on Christmas.&lt;/p&gt;</description>
+      <rw:player>Josh Jacobs</rw:player>
+      <rw:team>GB</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 22, 2026</rw:date>
+    </item>
+    <item>
+      <title>Christian Watson (quad) was limited in Tuesday’s practice.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:f4024106c12936806e72e203e082cc650ab37c12f0531a1fb924ff92aae161f1</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Christian Watson GB Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;It is an estimation, as the Packers ran a walkthrough. But it’s a brand new injury for Watson, who hit knees with a defender against the Dolphins last week and did not appear to miss much playing time because of it. It’s possible this is just something the Packers are managing, and the limited session does point to him being available against the Bears on Christmas.&lt;/p&gt;</description>
+      <rw:player>Christian Watson</rw:player>
+      <rw:team>GB</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 22, 2026</rw:date>
+    </item>
+    <item>
+      <title>Ravens head coach Jesse Minter said Jacoby Brissett will start at quarterback against the Browns in Week 16.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:f7598afc91475b3db26fb95df9f5ba997c08e4fa111f186f35ed3c6381aaf42d</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jacoby Brissett BAL Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Minter had previously left it up in the air on Monday as to how the Ravens will approach quarterback, but Brissett will get another ride against the Ravens this week. He’ll be a lower end superflex QB2 against a Browns pass defense that has performed well at times when it can get pressure.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ryan Mink&lt;/p&gt;</description>
+      <rw:player>Jacoby Brissett</rw:player>
+      <rw:team>BAL</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Ryan Mink</rw:source>
+      <rw:author />
+      <rw:date>Dec 22, 2026</rw:date>
+    </item>
     <item>
       <title>Colts coach Shane Steichen said Alec Pierce (heel) will not practice this week.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
@@ -6411,97 +6502,6 @@
       <rw:team>MIA</rw:team>
       <rw:position>Wide Receiver</rw:position>
       <rw:source />
-      <rw:author />
-      <rw:date>Dec 16, 2026</rw:date>
-    </item>
-    <item>
-      <title>Seth McGowan (hamstring) was not seen practicing on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:52e4a388d06ce333e92276b55258dc7481b5ff7e18f3f810d544e1a6be551838</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Seth McGowan IND Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;It looks like McGowan suffered a setback last week. He was limited on Wednesday, but unable to practice on Thursday and Friday. He remains sidelined today. Jonathan Taylor will likely handle a hefty workload once again in Week 15 against the Titans.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Joel A. Erickson&lt;/p&gt;</description>
-      <rw:player>Seth McGowan</rw:player>
-      <rw:team>IND</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Joel A. Erickson</rw:source>
-      <rw:author />
-      <rw:date>Dec 16, 2026</rw:date>
-    </item>
-    <item>
-      <title>Rams coach Sean McVay said “maybe next week” when asked about Davante Adams (hamstring) returning from injured reserve.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:7e35094423a0347d96eb9ff41ba42fdd7eb71a53cf895a63fa8344b65ffa8161</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Davante Adams&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;McVay is just kicking the can down the road here. He gets asked about Adams multiple times every week. He likely won’t know when Adams is ready to practice until the day or two before that actually happens. Fantasy managers with deep benches can keep holding on to Adams, but he’s no longer a must-hold with the fantasy postseason underway.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Taylor Bisciotti&lt;/p&gt;</description>
-      <rw:player>Davante Adams</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source>Taylor Bisciotti</rw:source>
-      <rw:author />
-      <rw:date>Dec 16, 2026</rw:date>
-    </item>
-    <item>
-      <title>D’Andre Swift (knee) practiced in full on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:d9b7b5afcbd37a689f0b7d5d875729dfc0db3e71c692f5c9af3a3e2e542fd6c9</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;D&amp;#x27;Andre Swift CHI Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Swift is practicing in full this week after remaining limited in Week 14 before being ruled out on Sunday morning. The Bears’ No. 1 running back should be good to go for Saturday’s game against the Bills. He is an RB2 in what should be a high-scoring game.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Kevin Fishbain&lt;/p&gt;</description>
-      <rw:player>D'Andre Swift</rw:player>
-      <rw:team>CHI</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Kevin Fishbain</rw:source>
-      <rw:author />
-      <rw:date>Dec 16, 2026</rw:date>
-    </item>
-    <item>
-      <title>Giants coach John Harbaugh said Ben Sauls will serve as the team’s kicker in Week 15 against the Browns.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:77921afd0d1c6abdff3d1ab6bb6c74e5286c10a8025777cfc61d682c26c4266f</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Ben Sauls NYG Kicker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Dominic Zvada went 1-of-2 on Sunday, bringing him to a dismal 24-of-32 on the year. Sauls will be called up from the practice squad to take over kicking duties this week. Sauls made all eight of his kicks in a brief stint with the Giants last year.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jordan Raanan&lt;/p&gt;</description>
-      <rw:player>Ben Sauls</rw:player>
-      <rw:team>NYG</rw:team>
-      <rw:position>Kicker</rw:position>
-      <rw:source>Jordan Raanan</rw:source>
-      <rw:author />
-      <rw:date>Dec 16, 2026</rw:date>
-    </item>
-    <item>
-      <title>Steelers placed RB Travis Homer on injured reserve with an ankle injury</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:6d3f60b7de242ca5946b2398bb07dbd744eac55a31047fc52681cf317ebe8f60</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Travis Homer PIT Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Steelers’ running back depth takes a small hit, but they should be fine with Jaylen Warren and Rico Dowdle hogging touches. Homer’s absence could allow rookie Eli Heidenreich to be active on game day.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Mike DeFabo&lt;/p&gt;</description>
-      <rw:player>Travis Homer</rw:player>
-      <rw:team>PIT</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source>Mike DeFabo</rw:source>
-      <rw:author />
-      <rw:date>Dec 16, 2026</rw:date>
-    </item>
-    <item>
-      <title>Darren Waller (knee) did not practice Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:129f7ebc950cac371283cd2ff3ae80611fc4aa001e0f2ba4889c78365ffcde1d</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Darren Waller CAR Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Waller had been getting rest days because of his knee injury for a few weeks. Last week, however, the team listed him as questionable on Friday and ruled him out with inactives on Sunday. Now he appears to be on the wrong side of questionable for Week 15. Tommy Tremble saw a season-high seven targets last week. He caught five of them for 87 yards and two scores. While we aren’t expecting him to find the end zone twice in Week 15, Tremble would at least be in the TE2 mix if Waller doesn’t play.&lt;/p&gt;</description>
-      <rw:player>Darren Waller</rw:player>
-      <rw:team>CAR</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 16, 2026</rw:date>
-    </item>
-    <item>
-      <title>Tommy DeVito (ribs) returned to practice on Wednesday.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:255d4ef6f4b25314df6cc871ab29056731bb6d46b8d354c09bbf7f56a79fb512</guid>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Tommy DeVito NE Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;DeVito did not practice on Tuesday. The Patriots play on Monday, meaning we won’t get their first injury report until tomorrow. He will likely be limited throughout the week before being cleared for his Week 15 matchup versus the Chiefs. After getting picked apart by the Vikings’ defense last week, any streamer hype for DeVito can be called off for the time being.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Nicole Menner&lt;/p&gt;</description>
-      <rw:player>Tommy DeVito</rw:player>
-      <rw:team>NE</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>Nicole Menner</rw:source>
       <rw:author />
       <rw:date>Dec 16, 2026</rw:date>
     </item>

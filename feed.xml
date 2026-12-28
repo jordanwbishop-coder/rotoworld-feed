@@ -4,13 +4,104 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 09:28:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:20:57 +0000</lastBuildDate>
+    <item>
+      <title>Patriots head coach Mike Vrabel said Drake Maye (fibula) will not practice this week.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:26383c448e1a6375d2155cd3e279ba9645377355747ffabac0f95ae69e91ade3</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Drake Maye NE Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;It was reported by NFL Network’s Ian Rapoport on Sunday that Maye was “likely to begin practicing in some form or fashion” this week, but just hours after saying those reports were “not true” on Monday, head coach Mike Vrabel confirmed his QB1 would remain sidelined for this week of practice ahead of Week 17’s game against the Broncos. The Patriots, who are fresh off a 34-0 loss to the Jets, will again start Tommy DeVito, who threw for an abysmal 49 yards on 13 pass attempts while taking three sacks in the defeat.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Albert Breer&lt;/p&gt;</description>
+      <rw:player>Drake Maye</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Albert Breer</rw:source>
+      <rw:author />
+      <rw:date>Dec 28, 2026</rw:date>
+    </item>
+    <item>
+      <title>Eagles LB Jeremiah Trotter Jr. suffered a torn ACL in Week 16’s loss to the Texans, ending his season.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:17af6335f3f47f7aa56ad2dadc19918322e0414accde380e10448e01408acac2</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Jeremiah Trotter PHI Linebacker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The third-year linebacker turned in his best season as a pro this year, tallying a career-high 97 tackles and five TFLs while starting in eight of the 14 games he appeared in. Trotter has one year left on the rookie contract he signed in 2024 and could be in line to earn a starting role next offseason in what will likely be a contract year for him.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Mike Garafolo&lt;/p&gt;</description>
+      <rw:player>Jeremiah Trotter</rw:player>
+      <rw:team>PHI</rw:team>
+      <rw:position>Linebacker</rw:position>
+      <rw:source>Mike Garafolo</rw:source>
+      <rw:author />
+      <rw:date>Dec 28, 2026</rw:date>
+    </item>
+    <item>
+      <title>Buccaneers head coach Todd Bowles said Kenny Gainwell (shoulder) is unlikely to return this season.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:8a3dec4ececeea9f97bd8ec5dba69121b618bb6d8a907116f02cb8c4d3225c87</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Kenny Gainwell TB Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We’ll go ahead and assume Gainwell will be done for the season. The Bucs are 6-9 and out of the playoff picture, and there’s little reason to force Gainwell back on the field at anything less than 100 percent. The 27-year-old running back signed a two-year, $14 million contract with the Bucs this offseason after a strong 2025 season with the Steelers in which he totaled 1,023 yards from scrimmage and eight touchdowns — both of which were career highs. Gainwell is under contract for next season, but can be cut for a dead cap hit of just $3 million. While he felt a bit underutilized during his first season with the Bucs, the uncertainty surrounding Bucky Irving (personal) could make Gainwell a valuable player to hold onto next season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Greg Auman&lt;/p&gt;</description>
+      <rw:player>Kenny Gainwell</rw:player>
+      <rw:team>TB</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source>Greg Auman</rw:source>
+      <rw:author />
+      <rw:date>Dec 28, 2026</rw:date>
+    </item>
+    <item>
+      <title>Jets head coach Aaron Glenn said Geno Smith (knee) will start in Week 17 against the Vikings if he is healthy.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:534a14923a6b4257a0acf0375351b92b0786c58f2debcebc146dfd0866497a47</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Geno Smith NYJ Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;That’s a big “if” for Smith, who was seen limping to the locker room in Sunday’s win over the Patriots after going down. Rookie Cade Klubnik took over in Smith’s absence and torched the Patriots for 260 yards and two touchdowns in the shutout win, and has generated some excitement among the fanbase after his strong performance. Whether its Smith or Klubnik under center in Week 17, the Jets will face a tough defensive matchup against the Vikings, who have allowed the second-fewest passing yards per game (172.0) this season and are tied for the fifth-most sacks as a team (57).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Ralph Vacchiano&lt;/p&gt;</description>
+      <rw:player>Geno Smith</rw:player>
+      <rw:team>NYJ</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>Ralph Vacchiano</rw:source>
+      <rw:author />
+      <rw:date>Dec 28, 2026</rw:date>
+    </item>
+    <item>
+      <title>Browns DL Maliek Collins suffered a torn Achilles in Week 16’s loss to the Ravens, ending his season.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:4fb3d239fafa63ce4ce1740becf37647b3b613748c5c3207f0c12f043237e5a1</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Maliek Collins CLE Defensive Tackle&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Collins went down late in Sunday’s loss to the Ravens. Head coach Todd Monken confirmed after the game that it was an injury to his Achilles that didn’t look good, but now we know the exact severity of the injury. The veteran lineman who signed a two-year, $30 million contract extension in October will now miss the remainder of the season, but should be on track to return for training camp next year if his recovery goes well. Collins, 31, has totaled 13 sacks in 26 games with the Browns since joining them in 2025 and tallied a career-high 11 TFLs this season. A key member along the Browns’ defensive front, Collins’ injury could not have come at a worse time for Cleveland, which still finds itself in the thick of the playoff race with two games left to go in the season.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Adam Schefter&lt;/p&gt;</description>
+      <rw:player>Maliek Collins</rw:player>
+      <rw:team>CLE</rw:team>
+      <rw:position>Defensive Tackle</rw:position>
+      <rw:source>Adam Schefter</rw:source>
+      <rw:author />
+      <rw:date>Dec 28, 2026</rw:date>
+    </item>
+    <item>
+      <title>Speaking on The Greg Hill Show, Patriots head coach Mike Vrabel said reports of Drake Maye possibly practicing this week are “not true.”</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:f88b25f2e0cc1276754ace6e5466144ace43ef42edf5ce5a8bf8c49d1119caa1</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Drake Maye NE Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;For what it’s worth, Vrabel didn’t say Maye wouldn’t return to practice this week, but said he doesn’t “know what his practice availability is” at this time. Maye hasn’t played since suffering a fractured fibula in Week 10 against the Lions, but could be in a position to help the Patriots secure a playoff spot, even if he doesn’t return until Week 18. With games against the Broncos and Dolphins still on tap, New England currently holds the No. 7 seed in the AFC and has an 82 percent chance at making the postseason, according to&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; The Greg Hill Show&lt;/p&gt;</description>
+      <rw:player>Drake Maye</rw:player>
+      <rw:team>NE</rw:team>
+      <rw:position>Quarterback</rw:position>
+      <rw:source>The Greg Hill Show</rw:source>
+      <rw:author />
+      <rw:date>Dec 28, 2026</rw:date>
+    </item>
+    <item>
+      <title>Cowboys head coach Brian Schottenheimer said CeeDee Lamb is in the league’s concussion protocol.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:31ea388ec37723d3e73179ee50aaf28654be078950608a7c13b7c4a4bc589890</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;CeeDee Lamb DAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lamb was placed in the league’s concussion protocol after the game and will now need to clear several hurdles if he hopes to suit up for Week 17’s game against the Giants. The Cowboys’ star receiver posted a 4-72-0 line on eight targets in Sunday’s loss to the Jaguars and has performed well below expectations for fantasy managers through the first two weeks of the fantasy playoffs. Despite this, he remains a must-start in Week 17 if active, but his status will be one to track throughout the week. The Cowboys, already eliminated from the playoffs, could play this one carefully if they wanted to.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Tommy Yarrish&lt;/p&gt;</description>
+      <rw:player>CeeDee Lamb</rw:player>
+      <rw:team>DAL</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source>Tommy Yarrish</rw:source>
+      <rw:author />
+      <rw:date>Dec 28, 2026</rw:date>
+    </item>
     <item>
       <title>Parker Washington caught 1-of-7 targets for four yards in the Jaguars’ Week 16 win over the Cowboys.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:eb6656b9be3b368b241422532b1478baa80e72ba92b17f7e00a207bc5c5a3fb4</guid>
+      <guid isPermaLink="false">urn:sha256:6f283bec5bcdec9c6859b547ceb4886d09e513ebb2188219317e44fac9340aab</guid>
       <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Parker Washington&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Washington had numerous narrow misses including a ball that went off his hands in the end zone where his contorted body could not come down with the reception. We’ve seen the veteran ascending receiver come down with difficult catches throughout the season but that was not the case in the fantasy semi-finals. Although the alpha of the Jacksonville receiving corps, modest volume continues to haunt Washington on nights he’s held out of the end zone. Perhaps the pass-funnel Commanders can help him right the ship in Week 17.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Parker Washington&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Washington had numerous narrow misses, including a ball that went off his hands in the end zone where he contorted his body but could not come down with the reception. We’ve seen the ascending receiver come down with difficult catches throughout the season but that was not the case in the fantasy semi-finals. Although the alpha of the Jacksonville receiving corps, modest volume continues to haunt Washington on nights he’s held out of the end zone. Perhaps the pass-funnel Commanders can help him right the ship in Week 17.&lt;/p&gt;</description>
       <rw:player>Parker Washington</rw:player>
       <rw:team />
       <rw:position />
@@ -36,7 +127,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:d363294a773f6c72300dd21acc78c6704da62460cc73a3c98d5b0368c657d5b8</guid>
       <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Jakobi Meyers&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Meyers somehow led the team in receiving on his four targets on a night quarterback Trevor Lawrence completed only 12 passes on 24 attempts, a startling outcome against the sieve-like Dallas secondary. Jumping out to a 14-point lead on their first two possessions didn’t help passing volume moving forward, although Lawrence struggled with consistency on the throws he did attempt. Meyers continues to perform well when his number is called but remains unlikely to see significant weekly volume while playing in an offense not afraid to hit the brakes when playing with a lead, also playing behind one of the top up-and-coming receivers in the league in Parker Washington. Pass volume could be more plentiful when the Jaguars face the Commanders in Week 17, where Meyers will be a viable Flex option for fantasy championship week.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Jakobi Meyers&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Meyers somehow led the team in receiving on his four targets on a night quarterback Trevor Lawrence completed only 12 passes on 24 attempts, a startling outcome against the sieve-like Dallas secondary. Jumping out to a 14-point lead on their first two possessions didn’t help passing volume moving forward, although Lawrence struggled with consistency on the throws he did attempt. Meyers continues to perform well when his number is called but remains unlikely to see significant weekly volume while playing in an offense not afraid to hit the brakes when playing with a lead. Pass volume could be more plentiful when the Jaguars face the Commanders in Week 17, where Meyers will be a viable Flex option for fantasy championship week.&lt;/p&gt;</description>
       <rw:player>Jakobi Meyers</rw:player>
       <rw:team />
       <rw:position />
@@ -49,7 +140,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:a5140db311ae1b5df2f9e59b0e8dff3e1dbde405f83e88ffd794c91acfe1108f</guid>
       <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Bhayshul Tuten&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Tuten saw just one more opportunity than newcomer J.K. Dobbins, the latter of whom has forced a strict timeshare in the Jacksonville backfield since joining the team at the beginning of December. The incumbent’s continued presence on the injury report could have something to do with the recent workload split as the Jaguars prepare for the postseason having clinched a playoff berth, but it is maddening to fantasy owners that rode an elite middle of the season, nonetheless. Up next are the pass-funnel Commanders in Week 17, where Tuten will be relegated to Flex status for fantasy championship week.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Bhayshul Tuten&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Tuten saw just one more opportunity than newcomer J.K. Dobbins, the latter of whom has forced a strict timeshare in the Jacksonville backfield since joining the team at the beginning of December. The incumbent’s continued presence on the injury report could have something to do with the recent workload split as the Jaguars prepare for the postseason having clinched a playoff berth, but it is maddening to fantasy owners that rode an elite middle of the season, nonetheless. Up next are the pass-funnel Commanders in Week 17. Tuten’s declining workload makes him a shaky RB2 at best for fantasy championship week.&lt;/p&gt;</description>
       <rw:player>Bhayshul Tuten</rw:player>
       <rw:team />
       <rw:position />
@@ -75,7 +166,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:84d3024a7dbb42e20f653835fe84c1edc75acc4b766f39ffc40572a9314a323d</guid>
       <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Trevor Lawrence&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lawrence was handily out-performed by Dak Prescott on the other side but managed to emerge victorious due to questionable situational decision-making from Dallas head coach Brian Schottenheimer, who chose to go for it on fourth-and-one from the Jacksonville 19 at the end of the third quarter while up four points. That would come back to haunt the Cowboys when they were trailing by six late in the fourth quarter in the red zone considering they would have been able to kick a field goal to tie the game late had they took the points earlier. Either way, the win sends the Jaguars to 11-4 with an outside shot at the No. 1 seed in the AFC still technically possible. Lawrence remains an upside QB2 ahead of a meeting with the Commanders for fantasy championship week.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Trevor Lawrence&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lawrence was handily out-performed by Dak Prescott on the other side but managed to emerge victorious due to questionable situational decision-making from Dallas head coach Brian Schottenheimer, who chose to go for it on fourth-and-one from the Jacksonville 19 at the end of the third quarter while up four points. That would come back to haunt the Cowboys when they were trailing by six late in the fourth quarter in the red zone considering they would have been able to kick a field goal to tie the game late had they took the points earlier. Staked to a 14-0 lead, Lawrence went 3-of-9 for 31 yards and a touchdown after halftime, taking two sacks behind a banged-up Jaguars line. Lawrence remains an upside QB2 ahead of a meeting with the Commanders for fantasy championship week.&lt;/p&gt;</description>
       <rw:player>Trevor Lawrence</rw:player>
       <rw:team />
       <rw:position />
@@ -88,7 +179,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:81a78a46286e5284c47f1824515fc281a95a26a2cbd60fb87cd9e9c6b7d3352c</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Brevyn Spann-Ford DAL Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Spann-Ford finally took full advantage of the absence of Jake Ferguson, the latter of whom underwent season-ending surgery earlier in the week. The young tight end finished third on the team in targets behind co-alpha receivers CeeDee Lamb and George Pickens, but made the most of his six looks with consistent YAC and a trip to paint on the team’s first possession of the second half. Spann-Ford could see additional volume against the Giants in Week 17 after Lamb was placed in concussion protocol following the game. He would be a TE1 should Lamb be forced to sit.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Brevyn Spann-Ford DAL Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Spann-Ford finally took full advantage of the absence of Jake Ferguson, the latter of whom underwent season-ending surgery earlier in the week. The young tight end finished third on the team in targets behind co-alpha receivers CeeDee Lamb and George Pickens, but made the most of his six looks with consistent YAC and a trip to paint on the team’s first possession of the second half. Spann-Ford could see additional volume against the Giants in Week 17 after Lamb was placed in concussion protocol following the game. He would be a plausible TE1 streamer should Lamb be forced to sit.&lt;/p&gt;</description>
       <rw:player>Brevyn Spann-Ford</rw:player>
       <rw:team>DAL</rw:team>
       <rw:position>Tight End</rw:position>
@@ -99,9 +190,9 @@
     <item>
       <title>CeeDee Lamb caught 4-of-8 targets for 72 yards in the Cowboys’ Week 16 loss to the Jaguars.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:719888d07da0ac9dde4eafae36c64d39b43ad303f008279f5536eae6e966712d</guid>
+      <guid isPermaLink="false">urn:sha256:194e78ed192c9b0677b487804a44d7789878297b7e740ab7ad59500d9eeb06f9</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;CeeDee Lamb DAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lamb fought through primary coverage throughout as George Pickens took full advantage of secondary coverage in the absence of Travis Hunter on the other side. He was then forced from the game on the team’s final possession before being placed in the league’s concussion protocol following the game. Fantasy managers will want to monitor his situation closely in the coming week to gauge his potential availability for a divisional tilt against the Giants in Week 17, where he would remain a clear WR1, if active. Pickens stands to benefit should Lamb sit.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;CeeDee Lamb DAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lamb was the focal point of Jacksonville’s defensive game plan as George Pickens took full advantage of backup cornerbacks in the absence of Travis Hunter on the other side. He was then forced from the game on the team’s final possession — after what would have been a 50-ish yard near-touchdown clanked off his chest — before being placed in the league’s concussion protocol following the game. Fantasy managers will want to monitor his situation closely in the coming week to gauge his potential availability for a divisional tilt against the Giants in Week 17, where he would remain a clear WR1, if active. Pickens stands to benefit should Lamb sit.&lt;/p&gt;</description>
       <rw:player>CeeDee Lamb</rw:player>
       <rw:team>DAL</rw:team>
       <rw:position>Wide Receiver</rw:position>
@@ -125,9 +216,9 @@
     <item>
       <title>Javonte Williams rushed 11 times for 42 yards in the Cowboys’ Week 16 loss to the Jaguars, adding seven yards on one reception.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:525d8bfbc630622e980c25380acf886e8387b3dfa7440e009d823b0c12915537</guid>
+      <guid isPermaLink="false">urn:sha256:b9a9deb0f7dbe9baeb97650f06cd2973c24b39085c838efc53d27dba85e0663d</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Javonte Williams DAL Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The league’s third-ranked run defense came into Week 16 allowing just 57.7 yards per carry over their previous three games, handily holding the Cowboys’ lead back in check while forcing Dallas to largely abandon the run. Williams was also held out of the end zone for the second straight week, leading to an unusable fantasy outing for the semi-finals. He’ll get a more middling matchup on the ground against the Giants in Week 17, where he’ll remain a touchdown-dependent RB2 for championship week.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Javonte Williams DAL Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The league’s third-ranked run defense came into Week 16 allowing just 57.7 rushing yards per game over their previous three contests. So it was little surprise that they handily held the Cowboys’ lead back in check while forcing Dallas to largely abandon the run. Williams was also held out of the end zone for the second straight week, leading to an unusable fantasy outing for the semi-finals. He’ll get a more middling matchup on the ground against the Giants in Week 17, where he’ll remain a touchdown-dependent RB2 for championship week.&lt;/p&gt;</description>
       <rw:player>Javonte Williams</rw:player>
       <rw:team>DAL</rw:team>
       <rw:position>Running Back</rw:position>
@@ -140,7 +231,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:9c8469ef8cba0a5a4bb6b212300160307949122db5a9294b765d27f886efe1d1</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Dak Prescott DAL Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Cowboys fell into a quick 14-point hole in the first quarter but made a methodical comeback to eventually grab a four-point lead to start the third quarter. Following an interception toward the end of the third frame deep in Jacksonville territory, the team decided to go for it on fourth down well within field goal range up three, failing to convert while taking three points off the board. Those three points would come back to haunt the team as they were eventually forced to go for it on fourth down in the red zone down six on their final possession, which would have been an easy chip shot field goal to tie the game had they simply kicked the field goal a quarter earlier. The head-scratching loss sends the team to 5-10 ahead of a divisional tilt against the Giants in Week 17. Prescott will remain a fantasy QB1 in championship week, although that could be influence by the status of CeeDee Lamb, who was forced from the game on the team’s final drive.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Dak Prescott DAL Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Cowboys fell into a quick 14-point hole in the first quarter but made a methodical comeback to eventually grab a four-point lead to start the third quarter. Following an interception toward the end of the third frame deep in Jacksonville territory, the team decided to go for it on fourth down well within field goal range up three, failing to convert while taking three points off the board. Those three points would come back to haunt the team as they were eventually forced to go for it on fourth down in the red zone down six on their final possession, which would have been an easy chip shot field goal to tie the game had they simply kicked the field goal a quarter earlier. The head-scratching loss sends the team to 5-10 ahead of a divisional tilt against the Giants in Week 17. Prescott will remain a fantasy QB1 in championship week, although that could be influenced by the status of CeeDee Lamb, who was forced from the game on the team’s final drive.&lt;/p&gt;</description>
       <rw:player>Dak Prescott</rw:player>
       <rw:team>DAL</rw:team>
       <rw:position>Quarterback</rw:position>
@@ -166,7 +257,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:48dee5d3511028355dacfa257ab1008a025718f83800b83747f8c7deb6e9bd55</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Christian McCaffrey SF Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The 49ers and Chiefs exchanged quick drives, typically resulting in punts or field goals, throughout the first half. McCaffrey’s box score suffered as a result, and things didn’t get any better in the second half. The ground game was effectively nonexistent, and the 49ers instead relied on Demarcus Robinson and Keenana Allen for short-to-intermediate gains. McCaffrey has a winnable matchup next week against the Eagles. The 12-3 49ers have not yet locked up the NFC’s No. 1 playoff seed.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Christian McCaffrey SF Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The 49ers and Chiefs exchanged quick drives, typically resulting in punts or field goals, throughout the first half. McCaffrey’s box score suffered as a result, and things didn’t get any better in the second half. The ground game was effectively nonexistent, and the 49ers instead relied on Demarcus Robinson and Keenan Allen for short-to-intermediate gains. McCaffrey has a better matchup next week against the Eagles. The 12-3 49ers have not yet locked up the NFC’s No. 1 playoff seed and should be going all-out next Sunday.&lt;/p&gt;</description>
       <rw:player>Christian McCaffrey</rw:player>
       <rw:team>SF</rw:team>
       <rw:position>Running Back</rw:position>
@@ -205,7 +296,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:aca7962be5ff7144610ce9cb339fe7d34324fd717ef217aaa34eb43c8268a314</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Demarcus Robinson SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Robinson served as Brock Purdy’s go-to pass catcher early on, catching 3-of-4 targets on the opening drive. The incompletion was, unfortunately, an end zone target. Robinson nearly scored a 50-yard touchdown on the following drive, but Purdy’s throw was off-target, allowing Nohl Williams to intercept it. The duo had another missed connection on what could have been a 20-yard gain on the 49ers’ sixth, but they made up for it with a 23-yard play on 1st-and-20 to keep the chains moving on the seventh drive. Robinson will be a WR3 against the Eagles next week if Mike Evans (Achilles) and Deebo Samuel (shoulder) remain sidelined.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Demarcus Robinson SF Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Robinson served as Brock Purdy’s go-to pass catcher early on, catching 3-of-4 targets on the opening drive. The incompletion was, unfortunately, an end zone target. Robinson nearly scored a 50-yard touchdown on the following drive, but Purdy’s throw was off-target, allowing Nohl Williams to intercept it. The duo had another missed connection on what could have been a 20-yard gain on the 49ers’ sixth drive, but they made up for it with a 23-yard play on 1st-and-20 to keep the chains moving on the seventh drive. Robinson will be a plausible WR3 against the Eagles next week if Mike Evans (Achilles) and Deebo Samuel (shoulder) remain sidelined.&lt;/p&gt;</description>
       <rw:player>Demarcus Robinson</rw:player>
       <rw:team>SF</rw:team>
       <rw:position>Wide Receiver</rw:position>
@@ -231,7 +322,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:dc8d7ad9b0072481470e8b1c6930dca19898a0efadff4faa79818333bff64eb3</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Shavon Revel DAL Cornerback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Revel sustained a serious ankle injury in the first quarter of Week 16 against the Jaguars, requiring an air cast and cart to remove him from the field. He entered the league in 2025 while recovering from a torn ACL suffered in college, now forced to undergo another long road of recovery early in his professional career.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Shavon Revel DAL Cornerback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Revel sustained a serious ankle injury in the first quarter of Week 16 against the Jaguars, requiring an air cast and cart to remove him from the field. He entered the league in 2025 while recovering from a torn ACL suffered in college. It looks likely he’ll now be forced to undergo another long road of recovery early in his professional career.&lt;/p&gt;</description>
       <rw:player>Shavon Revel</rw:player>
       <rw:team>DAL</rw:team>
       <rw:position>Cornerback</rw:position>
@@ -307,9 +398,9 @@
     <item>
       <title>Travis Kelce caught 6-of-10 targets for 60 yards in the Chiefs’ Week 16 win over the 49ers.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:e5a7e741104bd8c985dcae3da4b5dfe2928e55e8536889365c97bdf83bc619e6</guid>
+      <guid isPermaLink="false">urn:sha256:7e4dcfe1248493dbe226f0c59f64aef78c3110210b5c8e85066a81b1e2f4c7e1</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Travis Kelce KC Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Kelce turned in a solid box score, but he probably wishes he could take two plays back. Upton Stout forced an incompletion against him on what could have been a 15-yard play on the Chiefs’ fifth drive. Two drives later, Kelce tipped a pass which then bounced off Jaden Dugger’s shoulder and hands before clanging off Kelce’s helmet and into Fred Warner’s hands for an interception. Kelce seemingly took a knee to the thigh late in the game and walked off the field gingerly, but did not appear to actually be injured. Aside from all of that, Kelce remains a reliable short-to-intermediate target for Patrick Mahomes. He’s a TE1 next week against the Chargers as the Chiefs vye for a playoff spot.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Travis Kelce KC Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Kelce turned in a solid box score, but he probably wishes he could have two plays back. Upton Stout forced an incompletion against him on what could have been a 15-yard play on the Chiefs’ fifth drive. Two drives later, Kelce tipped a pass which then bounced off Jaden Hicks’ shoulder and hands before clanging off Kelce’s helmet and into Fred Warner’s hands for an interception. Kelce seemingly took a knee to the thigh late in the game and walked off the field gingerly, but did not appear to actually be injured. Aside from all of that, Kelce remains a reliable short-to-intermediate target for Patrick Mahomes. He’s a TE1 next week against the Chargers as the Chiefs vie for a playoff spot.&lt;/p&gt;</description>
       <rw:player>Travis Kelce</rw:player>
       <rw:team>KC</rw:team>
       <rw:position>Tight End</rw:position>
@@ -361,7 +452,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:8ef0b5da4510b2e43c9fbb1ee4c96c1a21c05cc519efde2add9b04c53f6a3fee</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Xavier Restrepo TEN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Restrepo was third among Titans wideouts in snaps, with the fourth-highest wide receiver getting just six snaps on the day. He operated out of the slot and caught short-area targets from Cam Ward. Restrepo was tackled at the one-yard line on a fourth quarter drive and failed to haul in an endzone target on the next play, capping his day at four receptions for 30 yards. He does not need to be in fantasy lineups ahead of a tough Week 17 game against the Steelers.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Xavier Restrepo TEN Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Restrepo was third among Titans wideouts in snaps, with the fourth-highest wide receiver getting just six snaps on the day. He operated out of the slot and caught short-area targets from Cam Ward. Restrepo was tackled at the one-yard line on a fourth quarter drive and failed to haul in an endzone target on the next play, capping his day at four receptions for 30 yards. He does not need to be in fantasy lineups for a tough Week 17 game against the Steelers.&lt;/p&gt;</description>
       <rw:player>Xavier Restrepo</rw:player>
       <rw:team>TEN</rw:team>
       <rw:position>Wide Receiver</rw:position>
@@ -385,9 +476,9 @@
     <item>
       <title>Tony Pollard rushed 19 times for 51 yards and a touchdown in the Titans’ Week 16 loss to the Raiders, adding five receptions for 44 yards.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:e46baf4b277e7faf9223dfe1bae8dde0d86e40801a0255b75d66544f043bbcde</guid>
+      <guid isPermaLink="false">urn:sha256:d74c1f9e165ef8a0d423e74ad9027a5a3a4370b7b7dd31360930dd70b0df4650</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Tony Pollard TEN Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Pollard saw 24 touches on the day, though he was bottled up early on the ground. The Raiders stuffed him on a fourth-and-one in the third quarter, though Pollard was able to string together chunk plays in the fourth quarter. He took a direct snap at the one-yard line to score the Titans’ sole touchdown of the day. As a workhorse back in a middling offense, Pollard’s fantasy utility comes from volume and touchdowns. With the Titans losing pass-catchers throughout the season, he has seen more passing-game involvement as well. Pollard is a high-end RB2 for a Week 17 matchup against the Steelers.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Tony Pollard TEN Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Pollard saw 24 touches on the day, though he was bottled up early on the ground. The Raiders stuffed him on a fourth-and-one in the third quarter, but Pollard was able to string together chunk plays in the fourth quarter. He took a direct snap at the one-yard line to score the Titans’ sole touchdown of the day. As a workhorse back in a middling offense, Pollard’s fantasy utility comes from volume and touchdowns. With the Titans losing pass-catchers and Tyjae Spears while failing to field a real backup back, Pollard has seen more passing-game involvement as well. Pollard is a high-end RB2 for a Week 17 matchup against the Steelers.&lt;/p&gt;</description>
       <rw:player>Tony Pollard</rw:player>
       <rw:team>TEN</rw:team>
       <rw:position>Running Back</rw:position>
@@ -400,7 +491,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:7377de6fc0da1587e34a3b0d1780667bfeced3c835f0c46dc1615b2071f7eb8f</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Tre Tucker LV Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Wide receivers are all but phased out of the Raiders offense, with Brock Bowers operating as the de facto alpha wide receiver. Tucker saw just two targets, catching one for eight yards. Fellow wideout Jalen Nailor caught 1-of-2 targets for five yards, Neither Tucker nor Nailor are fantasy relevant for Week 16 against the Cardinals.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Tre Tucker LV Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Wide receivers are all but phased out of the Raiders offense, with Brock Bowers operating as the de facto alpha wide receiver. Tucker saw just two targets, catching one for eight yards. Fellow wideout Jalen Nailor caught 1-of-2 targets for five yards, Neither Tucker nor Nailor are fantasy relevant for Week 17’s game against the Cardinals.&lt;/p&gt;</description>
       <rw:player>Tre Tucker</rw:player>
       <rw:team>LV</rw:team>
       <rw:position>Wide Receiver</rw:position>
@@ -439,7 +530,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:18bd002e3a5b7f7750d81d541766ef881a18510ffc956a01a89754985a10978d</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Brock Bowers LV Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Bowers was the Raiders’ leading receiver, something fantasy managers are used to seeing in an offense that does not have impactful wide receivers. Though Ian Thomas took much of the middle-of-the-field looks, Bowers was both a safety valve and explosive play receiver for rookie Fernando Mendoza. His third quarter touchdown catch was called back for holding in the third quarter, preventing this from becoming an even bigger fantasy day. He also had a one-yard reception stat-corrected into a one-yard rush. Mendoza also connected with Bowers for a fourth down conversion to seal the game in the fourth quarter. Bowers remains the focal point of the Raiders offense and should help fantasy managers push for championships as a fantasy TE1 in Week 17 against the Cardinals.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Brock Bowers LV Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Bowers was the Raiders’ leading receiver, something fantasy managers are used to seeing in an offense that does not have impactful wide receivers. Though Ian Thomas took much of the middle-of-the-field looks, Bowers was both a safety valve and explosive play receiver for rookie Fernando Mendoza. A touchdown catch was called back for holding in the third quarter, preventing this from becoming an even bigger fantasy day. He also had a one-yard reception stat-corrected into a one-yard rush. Mendoza connected with Bowers for a fourth-down conversion to seal the game in the fourth quarter. Bowers remains the focal point of the Raiders offense and should help fantasy managers push for championships as a fantasy TE1 in Week 17 against the Cardinals.&lt;/p&gt;</description>
       <rw:player>Brock Bowers</rw:player>
       <rw:team>LV</rw:team>
       <rw:position>Tight End</rw:position>
@@ -450,9 +541,9 @@
     <item>
       <title>Ashton Jeanty rushed 19 times for 101 yards, a touchdown, and a fumble in the Raiders’ Week 16 win over the Titans, adding six receptions for 56 yards.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:68495af973a11de54879869df1d2652a5f22c7a5a4bfd5fb1abd5f79be4792b5</guid>
+      <guid isPermaLink="false">urn:sha256:874a4ef217f8e1e0456086c9b2139e35f7ed6d4b1a1df7f9ddfcd46036147a13</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Ashton Jeanty LV Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Raiders continued to use Jeanty heavily through the air, totaling 56 receiving yards while seeing the third-most targets on the team. He rushed for just his second rushing touchdown of the season on a seven-yard run in the second quarter. Jeanty got more carries when Mike Washington (concussion) exited the game at halftime, hitting 19 carries for the first time since Week 3. It was also Jeanty’s first game totaling 100 rushing yards since Week 1. A third quarter fumble dampens his day slightly, but fantasy managers will be happy with 157 total yards and a touchdown. Jeanty gets a high floor due to his passing game usage and a potential Washington absence means his rushing opportunities will increase and put him in the high-end RB1 conversation for Week 17 against the Cardinals.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Ashton Jeanty LV Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Raiders continued to use Jeanty heavily through the air, with the back totaling 56 receiving yards while seeing the third-most targets on the team. He rmanaged just his second rushing touchdown of the season on a seven-yard run in the second quarter. Jeanty got more carries when Mike Washington (concussion) exited the game at halftime, hitting 19 carries for the first time since Week 3. It was also Jeanty’s first game totaling 100 rushing yards since Week 1. A third-quarter fumble dampens his day slightly, but fantasy managers will be happy with 157 total yards and a touchdown. Jeanty has a high floor due to his passing game usage, and a potential Washington absence means his rushing opportunities will increase and put him in the high-end RB1 conversation for Week 17 against the Cardinals.&lt;/p&gt;</description>
       <rw:player>Ashton Jeanty</rw:player>
       <rw:team>LV</rw:team>
       <rw:position>Running Back</rw:position>
@@ -489,9 +580,9 @@
     <item>
       <title>Omar Cooper caught all four of his targets for 64 yards and a touchdown in the Jets’ Week 16 win against the Dolphins.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:49cba88e9021c12130d7838cf8bb04712627c932c12d5c5ad3a9c3958bb490e2</guid>
+      <guid isPermaLink="false">urn:sha256:04a2b4dc73a36b31226b43d2a167f2a6f50a8e345941267a5d2ad18b8c39d7d7</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Omar Cooper NYJ Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Cooper, whose playing time has been limited of late, run a route on 28 of the Jets’ 39 drop backs on the day and was third on the team in targets. He took advantage of a matchup against a New England secondary that has been generous to slot receivers for most of the season. Cooper caught his touchdown from Cade Klubnik, who was shockingly efficient and exciting over the final three quarters of the game, following Geno Smith’s first quarter knee injury. Cooper could have some fantasy appeal next week against the Vikings in deeper formats.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Omar Cooper NYJ Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Cooper, whose playing time has been limited of late, ran a route on 28 of the Jets’ 39 drop backs on the day and was third on the team in targets. He took advantage of a matchup against a New England secondary that has been generous to slot receivers for most of the season. Cooper caught his touchdown from Cade Klubnik, who was shockingly efficient and exciting over the final three quarters of the game, following Geno Smith’s first quarter knee injury. Cooper could have some fantasy appeal next week against the Vikings in deeper formats.&lt;/p&gt;</description>
       <rw:player>Omar Cooper</rw:player>
       <rw:team>NYJ</rw:team>
       <rw:position>Wide Receiver</rw:position>
@@ -530,7 +621,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:f1c4601450d6dd0b21233b45197e333bbc9abea8e16f7b0744476f3e3d882bef</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Keaton Mitchell LAC Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Kimani Vidal (knee) was active for the first time in a month, but Mitchell remained the clear-cut No. 2 back. Not that he did anything with the work. Neither Mitchell nor Vidal will find themselves in the top 50 for Week 17 against the Bills.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Keaton Mitchell LAC Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Kimani Vidal (knee) was active for the first time in a month, but Mitchell remained the clear-cut No. 2 back. Not that he did anything with the work. Neither Mitchell nor Vidal will find themselves in the top 50 for Week 17 against the Chiefs.&lt;/p&gt;</description>
       <rw:player>Keaton Mitchell</rw:player>
       <rw:team>LAC</rw:team>
       <rw:position>Running Back</rw:position>
@@ -543,7 +634,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:b91ab13c07cee5c185f06857a951c9dd1f3e598309c475738315f8568c784123</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;David Njoku LAC Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Njoku has now gone at least 2/20 in four straight games but has not established a ceiling to go along with that exceedingly-modest floor. He won’t be of particular TE2 interest for Week 17 against the Bills.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;David Njoku LAC Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Njoku has now gone at least 2/20 in four straight games but has not established a ceiling to go along with that exceedingly-modest floor. He won’t be of particular TE2 interest for Week 17 against the Chiefs.&lt;/p&gt;</description>
       <rw:player>David Njoku</rw:player>
       <rw:team>LAC</rw:team>
       <rw:position>Tight End</rw:position>
@@ -621,7 +712,7 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:ff60bf28244c7a656feed61b65c3196bf3b9dedc1bbc34a89d284e690b6603d2</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Tyler Linderbaum LV Center&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Linderbaum suffered an elbow injury on a Raiders red zone drive in the third quarter. He promptly left for the locker room and was quickly ruled out for the rest of the game. The severity of his injury will certainly be tested after the game, but it is a key loss as Fernando Mendoza loses his starting center.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Tyler Linderbaum LV Center&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Linderbaum suffered an elbow injury on a Raiders red zone drive in the third quarter. He promptly left for the locker room and was quickly ruled out for the rest of the game. The severity of his injury will certainly be tested after the game, but it is a key loss as Fernando Mendoza will have to operate without his $81 million linchpin at center.&lt;/p&gt;</description>
       <rw:player>Tyler Linderbaum</rw:player>
       <rw:team>LV</rw:team>
       <rw:position>Center</rw:position>
@@ -686,9 +777,100 @@
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
       <guid isPermaLink="false">urn:sha256:32d234750886baddc9282c0308b6f86e077e7d3164fae28d2f018e49fdf28940</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Ladd McConkey LAC Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;McConkey also drew a 12-yard DPI in the second quarter. His missed connection was a pass that was jarred loose following a bone-jarring hit. McConkey’s scoreless 5/52 was at least a better line than he managed in Week 15 against the 49ers, but his fantasy numbers have been hurt by the re-emergence of Quentin Johnston following the firing of former OC Mike McDaniel. You should not be terribly excited about McConkey was a WR3 heading into fantasy finals week against the Chiefs’ solid pass defense.&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;Ladd McConkey LAC Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;McConkey also drew a 12-yard DPI in the second quarter. His missed connection was a pass that was jarred loose following a bone-jarring hit. McConkey’s scoreless 5/52 was at least a better line than he managed in Week 15 against the 49ers, but his fantasy numbers have been hurt by the re-emergence of Quentin Johnston following the firing of former OC Mike McDaniel. You should not be terribly excited about McConkey as a WR3 heading into fantasy finals week against the Chiefs’ solid pass defense.&lt;/p&gt;</description>
       <rw:player>Ladd McConkey</rw:player>
       <rw:team>LAC</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 27, 2026</rw:date>
+    </item>
+    <item>
+      <title>Parker Washington caught 1-of-7 targets for four yards in the Jaguars’ Week 16 win over the Cowboys.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:eb6656b9be3b368b241422532b1478baa80e72ba92b17f7e00a207bc5c5a3fb4</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Parker Washington&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Washington had numerous narrow misses including a ball that went off his hands in the end zone where his contorted body could not come down with the reception. We’ve seen the veteran ascending receiver come down with difficult catches throughout the season but that was not the case in the fantasy semi-finals. Although the alpha of the Jacksonville receiving corps, modest volume continues to haunt Washington on nights he’s held out of the end zone. Perhaps the pass-funnel Commanders can help him right the ship in Week 17.&lt;/p&gt;</description>
+      <rw:player>Parker Washington</rw:player>
+      <rw:team />
+      <rw:position />
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 28, 2026</rw:date>
+    </item>
+    <item>
+      <title>CeeDee Lamb caught 4-of-8 targets for 72 yards in the Cowboys’ Week 16 loss to the Jaguars.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:719888d07da0ac9dde4eafae36c64d39b43ad303f008279f5536eae6e966712d</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;CeeDee Lamb DAL Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Lamb fought through primary coverage throughout as George Pickens took full advantage of secondary coverage in the absence of Travis Hunter on the other side. He was then forced from the game on the team’s final possession before being placed in the league’s concussion protocol following the game. Fantasy managers will want to monitor his situation closely in the coming week to gauge his potential availability for a divisional tilt against the Giants in Week 17, where he would remain a clear WR1, if active. Pickens stands to benefit should Lamb sit.&lt;/p&gt;</description>
+      <rw:player>CeeDee Lamb</rw:player>
+      <rw:team>DAL</rw:team>
+      <rw:position>Wide Receiver</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 27, 2026</rw:date>
+    </item>
+    <item>
+      <title>Javonte Williams rushed 11 times for 42 yards in the Cowboys’ Week 16 loss to the Jaguars, adding seven yards on one reception.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:525d8bfbc630622e980c25380acf886e8387b3dfa7440e009d823b0c12915537</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Javonte Williams DAL Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The league’s third-ranked run defense came into Week 16 allowing just 57.7 yards per carry over their previous three games, handily holding the Cowboys’ lead back in check while forcing Dallas to largely abandon the run. Williams was also held out of the end zone for the second straight week, leading to an unusable fantasy outing for the semi-finals. He’ll get a more middling matchup on the ground against the Giants in Week 17, where he’ll remain a touchdown-dependent RB2 for championship week.&lt;/p&gt;</description>
+      <rw:player>Javonte Williams</rw:player>
+      <rw:team>DAL</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 27, 2026</rw:date>
+    </item>
+    <item>
+      <title>Travis Kelce caught 6-of-10 targets for 60 yards in the Chiefs’ Week 16 win over the 49ers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:e5a7e741104bd8c985dcae3da4b5dfe2928e55e8536889365c97bdf83bc619e6</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Travis Kelce KC Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Kelce turned in a solid box score, but he probably wishes he could take two plays back. Upton Stout forced an incompletion against him on what could have been a 15-yard play on the Chiefs’ fifth drive. Two drives later, Kelce tipped a pass which then bounced off Jaden Dugger’s shoulder and hands before clanging off Kelce’s helmet and into Fred Warner’s hands for an interception. Kelce seemingly took a knee to the thigh late in the game and walked off the field gingerly, but did not appear to actually be injured. Aside from all of that, Kelce remains a reliable short-to-intermediate target for Patrick Mahomes. He’s a TE1 next week against the Chargers as the Chiefs vye for a playoff spot.&lt;/p&gt;</description>
+      <rw:player>Travis Kelce</rw:player>
+      <rw:team>KC</rw:team>
+      <rw:position>Tight End</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 27, 2026</rw:date>
+    </item>
+    <item>
+      <title>Tony Pollard rushed 19 times for 51 yards and a touchdown in the Titans’ Week 16 loss to the Raiders, adding five receptions for 44 yards.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:e46baf4b277e7faf9223dfe1bae8dde0d86e40801a0255b75d66544f043bbcde</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Tony Pollard TEN Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Pollard saw 24 touches on the day, though he was bottled up early on the ground. The Raiders stuffed him on a fourth-and-one in the third quarter, though Pollard was able to string together chunk plays in the fourth quarter. He took a direct snap at the one-yard line to score the Titans’ sole touchdown of the day. As a workhorse back in a middling offense, Pollard’s fantasy utility comes from volume and touchdowns. With the Titans losing pass-catchers throughout the season, he has seen more passing-game involvement as well. Pollard is a high-end RB2 for a Week 17 matchup against the Steelers.&lt;/p&gt;</description>
+      <rw:player>Tony Pollard</rw:player>
+      <rw:team>TEN</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 27, 2026</rw:date>
+    </item>
+    <item>
+      <title>Ashton Jeanty rushed 19 times for 101 yards, a touchdown, and a fumble in the Raiders’ Week 16 win over the Titans, adding six receptions for 56 yards.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:68495af973a11de54879869df1d2652a5f22c7a5a4bfd5fb1abd5f79be4792b5</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Ashton Jeanty LV Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Raiders continued to use Jeanty heavily through the air, totaling 56 receiving yards while seeing the third-most targets on the team. He rushed for just his second rushing touchdown of the season on a seven-yard run in the second quarter. Jeanty got more carries when Mike Washington (concussion) exited the game at halftime, hitting 19 carries for the first time since Week 3. It was also Jeanty’s first game totaling 100 rushing yards since Week 1. A third quarter fumble dampens his day slightly, but fantasy managers will be happy with 157 total yards and a touchdown. Jeanty gets a high floor due to his passing game usage and a potential Washington absence means his rushing opportunities will increase and put him in the high-end RB1 conversation for Week 17 against the Cardinals.&lt;/p&gt;</description>
+      <rw:player>Ashton Jeanty</rw:player>
+      <rw:team>LV</rw:team>
+      <rw:position>Running Back</rw:position>
+      <rw:source />
+      <rw:author />
+      <rw:date>Dec 27, 2026</rw:date>
+    </item>
+    <item>
+      <title>Omar Cooper caught all four of his targets for 64 yards and a touchdown in the Jets’ Week 16 win against the Dolphins.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:49cba88e9021c12130d7838cf8bb04712627c932c12d5c5ad3a9c3958bb490e2</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Omar Cooper NYJ Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Cooper, whose playing time has been limited of late, run a route on 28 of the Jets’ 39 drop backs on the day and was third on the team in targets. He took advantage of a matchup against a New England secondary that has been generous to slot receivers for most of the season. Cooper caught his touchdown from Cade Klubnik, who was shockingly efficient and exciting over the final three quarters of the game, following Geno Smith’s first quarter knee injury. Cooper could have some fantasy appeal next week against the Vikings in deeper formats.&lt;/p&gt;</description>
+      <rw:player>Omar Cooper</rw:player>
+      <rw:team>NYJ</rw:team>
       <rw:position>Wide Receiver</rw:position>
       <rw:source />
       <rw:author />
@@ -6319,188 +6501,6 @@
       <rw:player>Michael Mayer</rw:player>
       <rw:team>LV</rw:team>
       <rw:position>Tight End</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Zonovan Knight had six rushes for 18 yards in the Cardinals’ Week 15 loss against the Jets, adding one catch for six yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:22b09d8f02bef5abe8160d7e68d4e1f151ea00da8f7d9f882a1117b1e15c44d2</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Zonovan Knight ARI Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Neither Knight nor Tyler Allgeier got anything going against a bad Jets run defense. Knight, used mostly as a breather back, should remain on waiver wires ahead of Arizona’s Week 16 game against the Saints.&lt;/p&gt;</description>
-      <rw:player>Zonovan Knight</rw:player>
-      <rw:team>ARI</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Tre Tucker caught 2-of-2 targets for 10 yards and one touchdown in the Raiders’ Week 15 loss to the Broncos, adding one rush for five yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:5fe778b885e85029af20deebaf5b40c75719f4ca82eb717f5a709cf6010b9ce0</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Tre Tucker LV Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Tucker benefitted from Brock Bowers losing his footing while running a route at the goal line. Fortunately for Tucker, he was streaking across the back of the end zone while Fernando Mendoza was waiting for Bowers to find his footing. Mendoza opted for the open receiver instead, salvaging Tucker’s day. Right place, right time. Tucker remains a terribly volatile FLEX next week against the Titans.&lt;/p&gt;</description>
-      <rw:player>Tre Tucker</rw:player>
-      <rw:team>LV</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Harrison Wallace III caught 5-of-10 targets for 84 yards and a touchdown in the Cardinals’ Week 15 loss to the Jets.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:c7865966587bc138f6a3902e77de9bf3c74dfe2d0ee701b4b6c389e67a45be62</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Harrison Wallace ARI Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Wallace, who in the Cards’ last game had 114 yards on ten catches, stayed hot in this one. He caught a 42-yard score from Carson Beck in the second half. Trey McBride was the only Arizona pass catcher to see more targets than Wallace. His emergence as a viable deep threat in a Cardinals offense that’s constantly pushed into pass-heavy game scripts has made Wallace a viable weekly fantasy play, especially in deeper formats. Wallace will be in a good spot next week against a Saints defense that has been burned on downfield passes for much of the 2026 season.&lt;/p&gt;</description>
-      <rw:player>Harrison Wallace</rw:player>
-      <rw:team>ARI</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Colby Parkinson caught 8-of-10 targets for 71 yards in the Rams’ Week 15 win over the Cowboys.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:72dd5e286a54c53ec0061a42b931a330501b31c6779ecd48957c30b01a1efd7b</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Colby Parkinson&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Parkinson led the Rams in all major receiving categories. Of the 71 yards he posted, more than half of those yards came on gains of 21 and 29 yards. Parkinson also hauled in a 10-yard reception on the Rams’ fifth drive on a game, which set up wide receiver Xavier Smith to score on a handoff on the following play. Parkinson now has back-to-back weeks of six-plus targets, but he’ll be hard to trust for fantasy purposes in next week’s road game against the Seahawks.&lt;/p&gt;</description>
-      <rw:player>Colby Parkinson</rw:player>
-      <rw:team />
-      <rw:position />
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Brock Bowers caught 9-of-10 targets for 110 yards in the Raiders’ Week 15 loss to the Broncos.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:ca4c69fcd0052995e75ae08be1cce7cde2aca6738bbf2ddfad9f9563499e9ba9</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Brock Bowers LV Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Bowers played very well against the Broncos today, turning in a fantasy-friendly stat line despite missing a little time while going through a concussion evaluation. Broncos defenders had a hard time covering Bowers on out routes — they even tried Pat Surtain on Bowers — allowing the stud tight end to regularly pick up first downs via chunk gains. Fernando Mendoza is encouragingly beginning to rely on him in crunch time and was clearly locking onto Bowers during their red zone trips, though the two were unable to link up for a score today. Bowers nearly had a long catch-and-run touchdown, but Talanoa Hufanga brought him down along the right sideline with an unabashed facemask penalty, limiting Bowers to a 51-yard gain. Bowers is an elite TE1 next week in what should be a high-scoring game against the Titans.&lt;/p&gt;</description>
-      <rw:player>Brock Bowers</rw:player>
-      <rw:team>LV</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Omar Cooper Jr. caught his only target for 14 yards in the Jets’ Week 15 win against the Cardinals.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:62225c68c1e4c1d61767753bc07ef951a67da57fc206ae8f934c65804b1a47a9</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Omar Cooper NYJ Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;It was another quiet one for Cooper on an efficient day for Geno Smith and the New York passing offense. The Jets’ increasing usage of two tight end sets leaves Cooper without much playing time. He ran a route on 43 percent of the team’s drop backs against the Cardinals. Cooper won’t be fantasy viable next week against the Patriots.&lt;/p&gt;</description>
-      <rw:player>Omar Cooper</rw:player>
-      <rw:team>NYJ</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Fernando Mendoza completed 17-of-24 passes for 224 yards, two touchdowns and one interception in the Raiders’ 30-31, Week 15 loss to the Broncos, adding four rushes for 70 yards and one touchdown.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:b413576f119cf21b8095397ce2c48ae514b115d2d042ef259c04a604a3d13dfc</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Fernando Mendoza LV Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Sacks continue to be a problem for the Raiders’ rookie quarterback, playing behind a so-so offensive line. On the plus side, it was Tyler Linderbaum who raced down the field to throw a helpful block near the goal line on Mendoza’s winding 56-yard touchdown scramble, and Mendoza’s connection with Brock Bowers is improving. The Raiders probably should have come away with a touchdown on their second drive, but Ashton Jeanty was stuffed on the Raiders’ first try from the five-yard line, and Mendoza was unable to get the ball to Michael Mayer and Bowers on the ensuing plays. Mendoza will be a borderline QB1/2 against the Titans next week.&lt;/p&gt;</description>
-      <rw:player>Fernando Mendoza</rw:player>
-      <rw:team>LV</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Commanders coach Dan Quinn said Drew Stevens (hamstring) has a strain and won’t kick in Week 16.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:54deb316f3031a0515f9ed8d379091a9786c726fa078be49683f50bb542c1cb1</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Drew Stevens WAS Kicker&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Commanders will likely hold a kicking workout over the next few days to find a replacement. Stevens has been reasonably reliable this year, hitting 29-of-34 field goals and 25-of-29 extra points.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; John Keim&lt;/p&gt;</description>
-      <rw:player>Drew Stevens</rw:player>
-      <rw:team>WAS</rw:team>
-      <rw:position>Kicker</rw:position>
-      <rw:source>John Keim</rw:source>
-      <rw:author />
-      <rw:date>Dec 21, 2026</rw:date>
-    </item>
-    <item>
-      <title>Mason Taylor caught all three of his targets for 47 yards and a touchdown in the Jets’ Week 15 win against the Cardinals.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:41b1699dab3b57d3f4bb41b98241c4d59600938ac8b1add0f49fdbfb95b9fe90</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Mason Taylor NYJ Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Jets’ three tight ends combined for 19 catches, 143 yards, and two touchdowns on the day against an Arizona coverage unit that has struggled against the position all season. Taylor led the team’s tight ends in pass routes, as he usually does. Entering Week 15 with TE30 usage, Taylor will be a borderline fantasy option in Week 16 against the Patriots.&lt;/p&gt;</description>
-      <rw:player>Mason Taylor</rw:player>
-      <rw:team>NYJ</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Geno Smith completed 18-of-23 attempts for 261 yards, two touchdowns, and one interception in the Jets’ 35-14, Week 15 win against the Cardinals.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:3eed7a74f379985690272d8f26a33aa1b437025547a0c145a308c7cc08e5082e</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Geno Smith NYJ Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Geno made quick work of the Arizona secondary. He connected with both Kenyon Sadiq and Mason Taylor for red zone scores in a game that saw New York tight ends combine for 143 yards on nine receptions. Geno also connected with Adonai Mitchell for a 44-yard gain on a nicely-thrown sideline deep shot. When Smith was removed from the game for a concussion evaluation, Cade Klubnik entered and immediately threw a touchdown to Garrett Wilson. It seems Smith cleared concussion protocol and should be good to go for next week. Smith’s Week 16 matchup against New England will be decidedly less friendly for fantasy purposes.&lt;/p&gt;</description>
-      <rw:player>Geno Smith</rw:player>
-      <rw:team>NYJ</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Breece Hall had 13 rushes for 40 yards in the Jets’ Week 15 win against the Cardinals, adding one catch for nine yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:6e055881769c21ef8afc849f0c846b8ecb5a0193fbeda50883454497d229c3b9</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Breece Hall NYJ Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Hall had another down game despite decent usage. He played behind Braelon Allen as Allen had 86 yards and a score on 24 carries. Hall and Allen split pass routes and Allen out-targeted Hall on the day. There’s not much reason to expect anything different from Hall next week against New England. Allen had 104 total yards the last time he faced the Pats, with Hall sidelined with injury.&lt;/p&gt;</description>
-      <rw:player>Breece Hall</rw:player>
-      <rw:team>NYJ</rw:team>
-      <rw:position>Running Back</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Kenyon Sadiq caught all four of his targets for 48 yards and a touchdown in the Jets’ Week 15 win against the Cardinals.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:cd87cc7a6af92620b0cf5ac9ee28d7fc47e231c5e7f3b7a2096b52b332706165</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Kenyon Sadiq NYJ Tight End&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;It was Sadiq’s second touchdown grab of the season, and it came on a wide-open red zone reception early in the game. Jets tight ends combined for 143 yards and two scores against an Arizona defense that has bled fantasy production to tight ends all season. Mason Taylor had 47 yards and a touchdown on four receptions, and Jeremy Ruckert had two grabs for 49 yards. Taylor ran 17 routes to 15 routes for Sadiq. Sadiq came into Week 15 with TE35 usage, with only three games of more than 30 receiving yards. He won’t be an option in Week 16 against the Patriots.&lt;/p&gt;</description>
-      <rw:player>Kenyon Sadiq</rw:player>
-      <rw:team>NYJ</rw:team>
-      <rw:position>Tight End</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>Adonai Mitchell caught both of his targets for 49 yards in the Jets’ Week 15 win against the Cardinals.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:8a76fb6dfe27e443f3033346efbab94728af2b452916f71e1a4ab1e2ddcca4b2</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Adonai Mitchell NYJ Wide Receiver&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Mitchell retained his WR2 role behind Garrett Wilson, who had 77 yards and a score, and came down with Geno Smith’s longest completion of the day — a 44-yard sideline ball that Mitchell reeled in over an Arizona defender. It was an otherwise quiet day for Mitchell, who leads the Jets this season with a 42 percent air yards share. Mitchell will be a WR3 play next week against a Patriots secondary that has struggled of late against boundary wideouts.&lt;/p&gt;</description>
-      <rw:player>Adonai Mitchell</rw:player>
-      <rw:team>NYJ</rw:team>
-      <rw:position>Wide Receiver</rw:position>
-      <rw:source />
-      <rw:author />
-      <rw:date>Dec 20, 2026</rw:date>
-    </item>
-    <item>
-      <title>RJ Harvey rushed six times for 18 yards in the Broncos’ Week 15 win over the Raiders, adding six receptions for 39 yards.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:d986dbce78582903e2e4251a11e70d2c813b6f143296fb760f9add64f4427f9d</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;RJ Harvey DEN Running Back&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Harvey continues to chip in as a rotational rusher and featured receiver. He bagged a five-yard run and a 10-yard run on the Broncos’ third drive, but mostly ran in place after that. As a receiver, Bo Nix clearly trusts him. The Broncos scored their game-winning touchdown on their 11th drive, which Harvey kicked off with a 15-yard reception that included a 5.5-yard hurdle over Eric Stokes. Harvey will be FLEX-viable next week against the Bills.&lt;/p&gt;</description>
-      <rw:player>RJ Harvey</rw:player>
-      <rw:team>DEN</rw:team>
-      <rw:position>Running Back</rw:position>
       <rw:source />
       <rw:author />
       <rw:date>Dec 20, 2026</rw:date>

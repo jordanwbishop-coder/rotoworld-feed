@@ -4,7 +4,20 @@
     <title>NBC Sports Rotoworld NFL Player News</title>
     <link>https://www.nbcsports.com/fantasy/football/player-news</link>
     <description>Unofficial personal Rotoworld NFL player-news feed.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 02:26:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:46:30 +0000</lastBuildDate>
+    <item>
+      <title>ESPN’s Jordan Raanan reports the Giants are considering signing Aaron Rodgers.</title>
+      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
+      <guid isPermaLink="false">urn:sha256:99975c736f07907715be344139040ca029d704b9862714761c751eed5f8119ce</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;strong&gt;Aaron Rodgers&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Giants, following JJ McCarthy’s potentially season-ending thumb injury in Week 16, are “looking at all potential options,” including the 42-year-old Rodgers, who was released by the Steelers this month. “It doesn’t appear likely to happen but it was at least considered as they look for an additional contingency,” Raanan added. It’s unclear whether Rodgers would be the team’s starter, as head coach John Harbaugh said Tuesday that Jameis Winston would operate as the team’s starter for the remainder of the regular season. Rodgers ranked 36th out of 45 qualifying QBs in EPA per drop back before his falling out with the Steelers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; Jordan Raanan&lt;/p&gt;</description>
+      <rw:player>Aaron Rodgers</rw:player>
+      <rw:team />
+      <rw:position />
+      <rw:source>Jordan Raanan</rw:source>
+      <rw:author />
+      <rw:date>Dec 30, 2026</rw:date>
+    </item>
     <item>
       <title>Travis Hunter (thumb) was limited in Tuesday’s walkthrough.</title>
       <link>https://www.nbcsports.com/fantasy/football/player-news</link>
@@ -6489,19 +6502,6 @@
       <rw:team>DET</rw:team>
       <rw:position>Wide Receiver</rw:position>
       <rw:source>Freep.com</rw:source>
-      <rw:author />
-      <rw:date>Dec 22, 2026</rw:date>
-    </item>
-    <item>
-      <title>Eagles head coach Nick Sirianni said QB Tanner McKee will start in Week 16 against the Texans.</title>
-      <link>https://www.nbcsports.com/fantasy/football/player-news</link>
-      <guid isPermaLink="false">urn:sha256:2bb0b328e6fec3bf5e6ad1c5f7ce878ebffecac63efa454cb1d08f56c45b99ff</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;strong&gt;Tanner McKee PHI Quarterback&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;McKee will be under center for Philly on Christmas Even against a tough Houston defense after Joe Milton suffered a season-ending ankle injury in Week 15 against the Seahawks. McKee this season ranks 41st out of 43 qualifying quarterbacks in EPA per drop back and 29th in accuracy. He is a marked downgrade for Devonta Smith and the rest of the Eagles pass catchers. Over his three starts this season, McKee ranked 28th in expected QB fantasy points and 29th in actual points. He should be considered a desperation option in superflex formats.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Source:&lt;/strong&gt; James Palmer&lt;/p&gt;</description>
-      <rw:player>Tanner McKee</rw:player>
-      <rw:team>PHI</rw:team>
-      <rw:position>Quarterback</rw:position>
-      <rw:source>James Palmer</rw:source>
       <rw:author />
       <rw:date>Dec 22, 2026</rw:date>
     </item>
